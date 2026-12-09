@@ -1,0 +1,3166 @@
+{
+  "actual": [
+    {
+      "route": "/productos",
+      "width": 390,
+      "overflow": false,
+      "documentHeight": 6847,
+      "mainY": 81,
+      "firstCardY": 680.375,
+      "firstPhotoY": 681.375,
+      "directoryY": 4747.125,
+      "placeholders": 6,
+      "cards": [
+        {
+          "title": "Remeras Personalizadas",
+          "y": 680.375,
+          "width": 343,
+          "height": 464.25,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 341,
+            "height": 254.75,
+            "naturalWidth": 1800,
+            "naturalHeight": 790,
+            "fit": "contain"
+          }
+        },
+        {
+          "title": "Camperas",
+          "y": 1164.625,
+          "width": 343,
+          "height": 379,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Conjuntos Deportivos",
+          "y": 1563.625,
+          "width": 343,
+          "height": 379,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Bolsos Botineros",
+          "y": 2050.625,
+          "width": 343,
+          "height": 379,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Banderas",
+          "y": 2449.625,
+          "width": 343,
+          "height": 464.25,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 341,
+            "height": 254.75,
+            "naturalWidth": 659,
+            "naturalHeight": 824,
+            "fit": "contain"
+          }
+        },
+        {
+          "title": "Regalos Empresariales",
+          "y": 2933.875,
+          "width": 343,
+          "height": 379,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Banners y Roll Ups",
+          "y": 3420.875,
+          "width": 343,
+          "height": 379,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Ploteo de Vidrieras",
+          "y": 3819.875,
+          "width": 343,
+          "height": 464.25,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 341,
+            "height": 254.75,
+            "naturalWidth": 1400,
+            "naturalHeight": 1050,
+            "fit": "contain"
+          }
+        },
+        {
+          "title": "Marquesinas",
+          "y": 4304.125,
+          "width": 343,
+          "height": 379,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        }
+      ],
+      "nav": [
+        {
+          "text": "Inicio",
+          "height": 32,
+          "href": "/"
+        },
+        {
+          "text": "Indumentaria",
+          "height": 36,
+          "href": "/productos/indumentaria"
+        },
+        {
+          "text": "Merchandising",
+          "height": 36,
+          "href": "/productos/merchandising"
+        },
+        {
+          "text": "Gráfica",
+          "height": 36,
+          "href": "/productos/grafica"
+        },
+        {
+          "text": "Ver todos los productos",
+          "height": 36,
+          "href": "#todos-los-productos"
+        }
+      ],
+      "links": [
+        "/",
+        "/productos/indumentaria",
+        "/productos/merchandising",
+        "/productos/grafica",
+        "#todos-los-productos",
+        "/productos/indumentaria/remeras-personalizadas",
+        "/productos/ficha/camperas",
+        "/productos/ficha/conjuntos-deportivos",
+        "/productos/ficha/botineros",
+        "/productos/ficha/banderas",
+        "/productos/ficha/regalos-empresariales",
+        "/productos/ficha/banners",
+        "/productos/ficha/vidrieras",
+        "/productos/ficha/marquesinas",
+        "/productos/indumentaria",
+        "/productos/indumentaria/remeras-personalizadas",
+        "/productos/ficha/camperas",
+        "/productos/ficha/conjuntos-deportivos",
+        "/productos/merchandising",
+        "/productos/ficha/gorras",
+        "/productos/ficha/tazas",
+        "/productos/ficha/buzos-y-hoodies",
+        "/productos/ficha/llaveros",
+        "/productos/ficha/neceseres",
+        "/productos/ficha/botineros",
+        "/productos/ficha/mochilas",
+        "/productos/ficha/toallones",
+        "/productos/ficha/banderas-deportivas",
+        "/productos/ficha/banderas",
+        "/productos/ficha/regalos-empresariales",
+        "/productos/grafica",
+        "/productos/ficha/lonas",
+        "/productos/ficha/banners",
+        "/productos/ficha/vinilos",
+        "/productos/ficha/microperforados",
+        "/productos/ficha/backlite",
+        "/productos/ficha/marquesinas",
+        "/productos/ficha/vidrieras",
+        "/productos/ficha/ploteo-vehicular",
+        "/productos/ficha/stands-y-carteleria"
+      ],
+      "headings": [
+        {
+          "level": "H1",
+          "text": "Catálogo"
+        },
+        {
+          "level": "H2",
+          "text": "Productos destacados"
+        },
+        {
+          "level": "H3",
+          "text": "Indumentaria"
+        },
+        {
+          "level": "H4",
+          "text": "Remeras Personalizadas"
+        },
+        {
+          "level": "H4",
+          "text": "Camperas"
+        },
+        {
+          "level": "H4",
+          "text": "Conjuntos Deportivos"
+        },
+        {
+          "level": "H3",
+          "text": "Merchandising"
+        },
+        {
+          "level": "H4",
+          "text": "Bolsos Botineros"
+        },
+        {
+          "level": "H4",
+          "text": "Banderas"
+        },
+        {
+          "level": "H4",
+          "text": "Regalos Empresariales"
+        },
+        {
+          "level": "H3",
+          "text": "Gráfica"
+        },
+        {
+          "level": "H4",
+          "text": "Banners y Roll Ups"
+        },
+        {
+          "level": "H4",
+          "text": "Ploteo de Vidrieras"
+        },
+        {
+          "level": "H4",
+          "text": "Marquesinas"
+        },
+        {
+          "level": "H2",
+          "text": "Todos los productos"
+        },
+        {
+          "level": "H3",
+          "text": "Indumentaria"
+        },
+        {
+          "level": "H3",
+          "text": "Merchandising"
+        },
+        {
+          "level": "H3",
+          "text": "Gráfica"
+        }
+      ],
+      "mainText": "Inicio\n/\nProductos\nCATÁLOGO\n\nExplorá nuestras líneas de indumentaria, merchandising y gráfica de gran formato. Producción 100% propia.\n\nPara preparar un presupuesto, abrí una ficha, indicá la cantidad y agregá el producto a Mi consulta. Allí podrás completar tus datos y revisar el resumen antes de compartirlo.\n\nIndumentaria\nMerchandising\nGráfica\nVer todos los productos\nPRODUCTOS DESTACADOS\nINDUMENTARIA\nINDUMENTARIA\nREMERAS PERSONALIZADAS\n\nRemeras personalizadas con tu logo o diseño para uniformes, egresados y eventos.\n\nVER FICHA\n→\nSin imagen disponible\nINDUMENTARIA\nCAMPERAS\n\nCamperas de abrigo y rompevientos con logo bordado o estampado.\n\nVER FICHA\n→\nSin imagen disponible\nINDUMENTARIA\nCONJUNTOS DEPORTIVOS\n\nCamisetas y shorts diseñados a medida para clubes y equipos.\n\nVER FICHA\n→\nMERCHANDISING\nSin imagen disponible\nMERCHANDISING\nBOLSOS BOTINEROS\n\nBolsos resistentes personalizados para clubes y delegaciones.\n\nVER FICHA\n→\nMERCHANDISING\nBANDERAS\n\nTelas sublimadas full color de alta resistencia para exterior e interior.\n\nVER FICHA\n→\nSin imagen disponible\nMERCHANDISING\nREGALOS EMPRESARIALES\n\nTazas, mates, libretas y bolígrafos personalizados con tu marca.\n\nVER FICHA\n→\nGRÁFICA\nSin imagen disponible\nGRÁFICA\nBANNERS Y ROLL UPS\n\nLona frontlit impresa en alta definición. Ideal para eventos y puntos de venta.\n\nVER FICHA\n→\nGRÁFICA\nPLOTEO DE VIDRIERAS\n\nVinilos de corte e impresos para frentes comerciales y señalética.\n\nVER FICHA\n→\nSin imagen disponible\nGRÁFICA\nMARQUESINAS\n\nCartelería exterior luminosa, frentes y estructuras a medida.\n\nVER FICHA\n→\nTODOS LOS PRODUCTOS\nINDUMENTARIA\nRemeras Personalizadas\nCamperas\nConjuntos Deportivos\nMERCHANDISING\nGorras\nTazas\nBuzos y Hoodies\nLlaveros\nNeceseres\nBotineros\nMochilas\nToallones\nBanderas · Artículos para clubes\nBanderas · Artículos generales\nRegalos Empresariales\nGRÁFICA\nLonas\nBanners\nVinilos\nMicroperforados\nBacklite\nMarquesinas\nVidrieras\nPloteo Vehicular\nStands y Cartelería"
+    },
+    {
+      "route": "/productos",
+      "width": 1440,
+      "overflow": false,
+      "documentHeight": 3376,
+      "mainY": 89,
+      "firstCardY": 595,
+      "firstPhotoY": 596,
+      "directoryY": 2402,
+      "placeholders": 6,
+      "cards": [
+        {
+          "title": "Remeras Personalizadas",
+          "y": 595,
+          "width": 392,
+          "height": 509,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 390,
+            "height": 291.5,
+            "naturalWidth": 1800,
+            "naturalHeight": 790,
+            "fit": "contain"
+          }
+        },
+        {
+          "title": "Camperas",
+          "y": 595,
+          "width": 392,
+          "height": 509,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Conjuntos Deportivos",
+          "y": 595,
+          "width": 392,
+          "height": 509,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Bolsos Botineros",
+          "y": 1212,
+          "width": 392,
+          "height": 509,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Banderas",
+          "y": 1212,
+          "width": 392,
+          "height": 509,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 390,
+            "height": 291.5,
+            "naturalWidth": 659,
+            "naturalHeight": 824,
+            "fit": "contain"
+          }
+        },
+        {
+          "title": "Regalos Empresariales",
+          "y": 1212,
+          "width": 392,
+          "height": 509,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Banners y Roll Ups",
+          "y": 1829,
+          "width": 392,
+          "height": 509,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Ploteo de Vidrieras",
+          "y": 1829,
+          "width": 392,
+          "height": 509,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 390,
+            "height": 291.5,
+            "naturalWidth": 1400,
+            "naturalHeight": 1050,
+            "fit": "contain"
+          }
+        },
+        {
+          "title": "Marquesinas",
+          "y": 1829,
+          "width": 392,
+          "height": 509,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        }
+      ],
+      "nav": [
+        {
+          "text": "Inicio",
+          "height": 32,
+          "href": "/"
+        },
+        {
+          "text": "Indumentaria",
+          "height": 36,
+          "href": "/productos/indumentaria"
+        },
+        {
+          "text": "Merchandising",
+          "height": 36,
+          "href": "/productos/merchandising"
+        },
+        {
+          "text": "Gráfica",
+          "height": 36,
+          "href": "/productos/grafica"
+        },
+        {
+          "text": "Ver todos los productos",
+          "height": 36,
+          "href": "#todos-los-productos"
+        }
+      ],
+      "links": [
+        "/",
+        "/productos/indumentaria",
+        "/productos/merchandising",
+        "/productos/grafica",
+        "#todos-los-productos",
+        "/productos/indumentaria/remeras-personalizadas",
+        "/productos/ficha/camperas",
+        "/productos/ficha/conjuntos-deportivos",
+        "/productos/ficha/botineros",
+        "/productos/ficha/banderas",
+        "/productos/ficha/regalos-empresariales",
+        "/productos/ficha/banners",
+        "/productos/ficha/vidrieras",
+        "/productos/ficha/marquesinas",
+        "/productos/indumentaria",
+        "/productos/indumentaria/remeras-personalizadas",
+        "/productos/ficha/camperas",
+        "/productos/ficha/conjuntos-deportivos",
+        "/productos/merchandising",
+        "/productos/ficha/gorras",
+        "/productos/ficha/tazas",
+        "/productos/ficha/buzos-y-hoodies",
+        "/productos/ficha/llaveros",
+        "/productos/ficha/neceseres",
+        "/productos/ficha/botineros",
+        "/productos/ficha/mochilas",
+        "/productos/ficha/toallones",
+        "/productos/ficha/banderas-deportivas",
+        "/productos/ficha/banderas",
+        "/productos/ficha/regalos-empresariales",
+        "/productos/grafica",
+        "/productos/ficha/lonas",
+        "/productos/ficha/banners",
+        "/productos/ficha/vinilos",
+        "/productos/ficha/microperforados",
+        "/productos/ficha/backlite",
+        "/productos/ficha/marquesinas",
+        "/productos/ficha/vidrieras",
+        "/productos/ficha/ploteo-vehicular",
+        "/productos/ficha/stands-y-carteleria"
+      ],
+      "headings": [
+        {
+          "level": "H1",
+          "text": "Catálogo"
+        },
+        {
+          "level": "H2",
+          "text": "Productos destacados"
+        },
+        {
+          "level": "H3",
+          "text": "Indumentaria"
+        },
+        {
+          "level": "H4",
+          "text": "Remeras Personalizadas"
+        },
+        {
+          "level": "H4",
+          "text": "Camperas"
+        },
+        {
+          "level": "H4",
+          "text": "Conjuntos Deportivos"
+        },
+        {
+          "level": "H3",
+          "text": "Merchandising"
+        },
+        {
+          "level": "H4",
+          "text": "Bolsos Botineros"
+        },
+        {
+          "level": "H4",
+          "text": "Banderas"
+        },
+        {
+          "level": "H4",
+          "text": "Regalos Empresariales"
+        },
+        {
+          "level": "H3",
+          "text": "Gráfica"
+        },
+        {
+          "level": "H4",
+          "text": "Banners y Roll Ups"
+        },
+        {
+          "level": "H4",
+          "text": "Ploteo de Vidrieras"
+        },
+        {
+          "level": "H4",
+          "text": "Marquesinas"
+        },
+        {
+          "level": "H2",
+          "text": "Todos los productos"
+        },
+        {
+          "level": "H3",
+          "text": "Indumentaria"
+        },
+        {
+          "level": "H3",
+          "text": "Merchandising"
+        },
+        {
+          "level": "H3",
+          "text": "Gráfica"
+        }
+      ],
+      "mainText": "Inicio\n/\nProductos\nCATÁLOGO\n\nExplorá nuestras líneas de indumentaria, merchandising y gráfica de gran formato. Producción 100% propia.\n\nPara preparar un presupuesto, abrí una ficha, indicá la cantidad y agregá el producto a Mi consulta. Allí podrás completar tus datos y revisar el resumen antes de compartirlo.\n\nIndumentaria\nMerchandising\nGráfica\nVer todos los productos\nPRODUCTOS DESTACADOS\nINDUMENTARIA\nINDUMENTARIA\nREMERAS PERSONALIZADAS\n\nRemeras personalizadas con tu logo o diseño para uniformes, egresados y eventos.\n\nVER FICHA\n→\nSin imagen disponible\nINDUMENTARIA\nCAMPERAS\n\nCamperas de abrigo y rompevientos con logo bordado o estampado.\n\nVER FICHA\n→\nSin imagen disponible\nINDUMENTARIA\nCONJUNTOS DEPORTIVOS\n\nCamisetas y shorts diseñados a medida para clubes y equipos.\n\nVER FICHA\n→\nMERCHANDISING\nSin imagen disponible\nMERCHANDISING\nBOLSOS BOTINEROS\n\nBolsos resistentes personalizados para clubes y delegaciones.\n\nVER FICHA\n→\nMERCHANDISING\nBANDERAS\n\nTelas sublimadas full color de alta resistencia para exterior e interior.\n\nVER FICHA\n→\nSin imagen disponible\nMERCHANDISING\nREGALOS EMPRESARIALES\n\nTazas, mates, libretas y bolígrafos personalizados con tu marca.\n\nVER FICHA\n→\nGRÁFICA\nSin imagen disponible\nGRÁFICA\nBANNERS Y ROLL UPS\n\nLona frontlit impresa en alta definición. Ideal para eventos y puntos de venta.\n\nVER FICHA\n→\nGRÁFICA\nPLOTEO DE VIDRIERAS\n\nVinilos de corte e impresos para frentes comerciales y señalética.\n\nVER FICHA\n→\nSin imagen disponible\nGRÁFICA\nMARQUESINAS\n\nCartelería exterior luminosa, frentes y estructuras a medida.\n\nVER FICHA\n→\nTODOS LOS PRODUCTOS\nINDUMENTARIA\nRemeras Personalizadas\nCamperas\nConjuntos Deportivos\nMERCHANDISING\nGorras\nTazas\nBuzos y Hoodies\nLlaveros\nNeceseres\nBotineros\nMochilas\nToallones\nBanderas · Artículos para clubes\nBanderas · Artículos generales\nRegalos Empresariales\nGRÁFICA\nLonas\nBanners\nVinilos\nMicroperforados\nBacklite\nMarquesinas\nVidrieras\nPloteo Vehicular\nStands y Cartelería"
+    },
+    {
+      "route": "/productos/indumentaria",
+      "width": 390,
+      "overflow": false,
+      "documentHeight": 4685,
+      "mainY": 81,
+      "firstCardY": 901.375,
+      "firstPhotoY": 1328.125,
+      "directoryY": null,
+      "placeholders": 2,
+      "cards": [
+        {
+          "title": "Egresados",
+          "y": 901.375,
+          "width": 343,
+          "height": 401.75,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Deportiva",
+          "y": 1327.125,
+          "width": 343,
+          "height": 509.75,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 341,
+            "height": 254.75,
+            "naturalWidth": 1350,
+            "naturalHeight": 1800,
+            "fit": "contain"
+          }
+        },
+        {
+          "title": "Empresarial",
+          "y": 1860.875,
+          "width": 343,
+          "height": 487,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 341,
+            "height": 254.75,
+            "naturalWidth": 1800,
+            "naturalHeight": 1350,
+            "fit": "contain"
+          }
+        },
+        {
+          "title": "Bandas",
+          "y": 2371.875,
+          "width": 343,
+          "height": 424.5,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Personalizada",
+          "y": 2820.375,
+          "width": 343,
+          "height": 509.75,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 341,
+            "height": 254.75,
+            "naturalWidth": 1800,
+            "naturalHeight": 790,
+            "fit": "contain"
+          }
+        }
+      ],
+      "nav": [
+        {
+          "text": "Inicio",
+          "height": 32,
+          "href": "/"
+        },
+        {
+          "text": "Productos",
+          "height": 32,
+          "href": "/productos"
+        },
+        {
+          "text": "Remeras Personalizadas",
+          "height": 36,
+          "href": "/productos/indumentaria/remeras-personalizadas"
+        },
+        {
+          "text": "Camperas",
+          "height": 36,
+          "href": "/productos/ficha/camperas"
+        },
+        {
+          "text": "Conjuntos Deportivos",
+          "height": 36,
+          "href": "/productos/ficha/conjuntos-deportivos"
+        }
+      ],
+      "links": [
+        "/",
+        "/productos",
+        "/productos/indumentaria/remeras-personalizadas",
+        "/productos/ficha/camperas",
+        "/productos/ficha/conjuntos-deportivos",
+        "/productos/ficha/egresados",
+        "/productos/ficha/deportiva",
+        "/productos/ficha/empresarial",
+        "/productos/ficha/bandas",
+        "/productos/ficha/personalizada",
+        "/contacto"
+      ],
+      "headings": [
+        {
+          "level": "H1",
+          "text": "Indumentaria"
+        },
+        {
+          "level": "H2",
+          "text": "Productos disponibles"
+        },
+        {
+          "level": "H2",
+          "text": "SUBCATEGORÍAS"
+        },
+        {
+          "level": "H3",
+          "text": "Egresados"
+        },
+        {
+          "level": "H3",
+          "text": "Deportiva"
+        },
+        {
+          "level": "H3",
+          "text": "Empresarial"
+        },
+        {
+          "level": "H3",
+          "text": "Bandas"
+        },
+        {
+          "level": "H3",
+          "text": "Personalizada"
+        },
+        {
+          "level": "H2",
+          "text": "¿Buscás indumentaria para tu grupo o empresa?"
+        }
+      ],
+      "mainText": "Inicio\n/\nProductos\n/\nIndumentaria\nINDUMENTARIA\n\nPrendas confeccionadas y estampadas en nuestro taller para colegios, clubes, empresas y proyectos independientes. Producción directa sin intermediarios.\n\nCATÁLOGO TEXTIL\nCONFECCIÓN Y ESTAMPADO PROPIO\n\nPara preparar un presupuesto, abrí una ficha y agregá el producto a Mi consulta con la cantidad y las observaciones que necesites.\n\nPRODUCTOS DISPONIBLES\nRemeras Personalizadas\nCamperas\nConjuntos Deportivos\nSUBCATEGORÍAS\n\n5 LÍNEAS DE PRODUCCIÓN\n\nSin imagen disponible\nINDUMENTARIA\nEGRESADOS\n\nBuzos, camperas, remeras y chombas para egresados de todos los niveles. Diseños exclusivos con bordado y serigrafía.\n\nVER LÍNEA\n→\nINDUMENTARIA\nDEPORTIVA\n\nCamisetas, shorts y conjuntos técnicos para clubes y equipos. Confección en Dry Fit y telas de alto rendimiento con sublimación full color.\n\nVER LÍNEA\n→\nINDUMENTARIA\nEMPRESARIAL\n\nUniformes de trabajo, chombas, remeras de staff y ropa de abrigo corporativa con identificación duradera de marca.\n\nVER LÍNEA\n→\nSin imagen disponible\nINDUMENTARIA\nBANDAS\n\nRemeras, buzos y merchandising textil para bandas, músicos y eventos culturales. Estampados de alta resolución y fidelidad de color.\n\nVER LÍNEA\n→\nINDUMENTARIA\nPERSONALIZADA\n\nPrendas personalizadas a medida para marcas independientes, promociones o diseños propios con variedad de técnicas de estampado.\n\nVER LÍNEA\n→\n¿BUSCÁS INDUMENTARIA PARA TU GRUPO O EMPRESA?\n\nTe asesoramos sobre telas, moldería, tablas de talles y técnicas de estampado ideales para tu volumen y presupuesto.\n\nCONSULTA GENERAL\n→"
+    },
+    {
+      "route": "/productos/indumentaria",
+      "width": 1440,
+      "overflow": false,
+      "documentHeight": 2574,
+      "mainY": 89,
+      "firstCardY": 726,
+      "firstPhotoY": 727,
+      "directoryY": null,
+      "placeholders": 2,
+      "cards": [
+        {
+          "title": "Egresados",
+          "y": 726,
+          "width": 389.328125,
+          "height": 529.75,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Deportiva",
+          "y": 726,
+          "width": 389.328125,
+          "height": 529.75,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 387.328125,
+            "height": 289.484375,
+            "naturalWidth": 1350,
+            "naturalHeight": 1800,
+            "fit": "contain"
+          }
+        },
+        {
+          "title": "Empresarial",
+          "y": 726,
+          "width": 389.34375,
+          "height": 529.75,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 387.34375,
+            "height": 289.5,
+            "naturalWidth": 1800,
+            "naturalHeight": 1350,
+            "fit": "contain"
+          }
+        },
+        {
+          "title": "Bandas",
+          "y": 1279.75,
+          "width": 389.328125,
+          "height": 529.734375,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Personalizada",
+          "y": 1279.75,
+          "width": 389.328125,
+          "height": 529.734375,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 387.328125,
+            "height": 289.484375,
+            "naturalWidth": 1800,
+            "naturalHeight": 790,
+            "fit": "contain"
+          }
+        }
+      ],
+      "nav": [
+        {
+          "text": "Inicio",
+          "height": 32,
+          "href": "/"
+        },
+        {
+          "text": "Productos",
+          "height": 32,
+          "href": "/productos"
+        },
+        {
+          "text": "Remeras Personalizadas",
+          "height": 36,
+          "href": "/productos/indumentaria/remeras-personalizadas"
+        },
+        {
+          "text": "Camperas",
+          "height": 36,
+          "href": "/productos/ficha/camperas"
+        },
+        {
+          "text": "Conjuntos Deportivos",
+          "height": 36,
+          "href": "/productos/ficha/conjuntos-deportivos"
+        }
+      ],
+      "links": [
+        "/",
+        "/productos",
+        "/productos/indumentaria/remeras-personalizadas",
+        "/productos/ficha/camperas",
+        "/productos/ficha/conjuntos-deportivos",
+        "/productos/ficha/egresados",
+        "/productos/ficha/deportiva",
+        "/productos/ficha/empresarial",
+        "/productos/ficha/bandas",
+        "/productos/ficha/personalizada",
+        "/contacto"
+      ],
+      "headings": [
+        {
+          "level": "H1",
+          "text": "Indumentaria"
+        },
+        {
+          "level": "H2",
+          "text": "Productos disponibles"
+        },
+        {
+          "level": "H2",
+          "text": "SUBCATEGORÍAS"
+        },
+        {
+          "level": "H3",
+          "text": "Egresados"
+        },
+        {
+          "level": "H3",
+          "text": "Deportiva"
+        },
+        {
+          "level": "H3",
+          "text": "Empresarial"
+        },
+        {
+          "level": "H3",
+          "text": "Bandas"
+        },
+        {
+          "level": "H3",
+          "text": "Personalizada"
+        },
+        {
+          "level": "H2",
+          "text": "¿Buscás indumentaria para tu grupo o empresa?"
+        }
+      ],
+      "mainText": "Inicio\n/\nProductos\n/\nIndumentaria\nINDUMENTARIA\n\nPrendas confeccionadas y estampadas en nuestro taller para colegios, clubes, empresas y proyectos independientes. Producción directa sin intermediarios.\n\nCATÁLOGO TEXTIL\nCONFECCIÓN Y ESTAMPADO PROPIO\n\nPara preparar un presupuesto, abrí una ficha y agregá el producto a Mi consulta con la cantidad y las observaciones que necesites.\n\nPRODUCTOS DISPONIBLES\nRemeras Personalizadas\nCamperas\nConjuntos Deportivos\nSUBCATEGORÍAS\n\n5 LÍNEAS DE PRODUCCIÓN\n\nSin imagen disponible\nINDUMENTARIA\nEGRESADOS\n\nBuzos, camperas, remeras y chombas para egresados de todos los niveles. Diseños exclusivos con bordado y serigrafía.\n\nVER LÍNEA\n→\nINDUMENTARIA\nDEPORTIVA\n\nCamisetas, shorts y conjuntos técnicos para clubes y equipos. Confección en Dry Fit y telas de alto rendimiento con sublimación full color.\n\nVER LÍNEA\n→\nINDUMENTARIA\nEMPRESARIAL\n\nUniformes de trabajo, chombas, remeras de staff y ropa de abrigo corporativa con identificación duradera de marca.\n\nVER LÍNEA\n→\nSin imagen disponible\nINDUMENTARIA\nBANDAS\n\nRemeras, buzos y merchandising textil para bandas, músicos y eventos culturales. Estampados de alta resolución y fidelidad de color.\n\nVER LÍNEA\n→\nINDUMENTARIA\nPERSONALIZADA\n\nPrendas personalizadas a medida para marcas independientes, promociones o diseños propios con variedad de técnicas de estampado.\n\nVER LÍNEA\n→\n¿BUSCÁS INDUMENTARIA PARA TU GRUPO O EMPRESA?\n\nTe asesoramos sobre telas, moldería, tablas de talles y técnicas de estampado ideales para tu volumen y presupuesto.\n\nCONSULTA GENERAL\n→"
+    },
+    {
+      "route": "/productos/merchandising",
+      "width": 390,
+      "overflow": false,
+      "documentHeight": 7061,
+      "mainY": 81,
+      "firstCardY": 696.875,
+      "firstPhotoY": 697.875,
+      "directoryY": null,
+      "placeholders": 8,
+      "cards": [
+        {
+          "title": "Gorras",
+          "y": 696.875,
+          "width": 343,
+          "height": 487,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 341,
+            "height": 254.75,
+            "naturalWidth": 1200,
+            "naturalHeight": 1200,
+            "fit": "contain"
+          }
+        },
+        {
+          "title": "Tazas",
+          "y": 1207.875,
+          "width": 343,
+          "height": 487,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 341,
+            "height": 254.75,
+            "naturalWidth": 1800,
+            "naturalHeight": 790,
+            "fit": "contain"
+          }
+        },
+        {
+          "title": "Buzos y Hoodies",
+          "y": 1718.875,
+          "width": 343,
+          "height": 401.75,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Llaveros",
+          "y": 2144.625,
+          "width": 343,
+          "height": 401.75,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Neceseres",
+          "y": 2570.375,
+          "width": 343,
+          "height": 401.75,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Banderas",
+          "y": 2996.125,
+          "width": 343,
+          "height": 464.25,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 341,
+            "height": 254.75,
+            "naturalWidth": 659,
+            "naturalHeight": 824,
+            "fit": "contain"
+          }
+        },
+        {
+          "title": "Regalos Empresariales",
+          "y": 3484.375,
+          "width": 343,
+          "height": 379,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Botineros",
+          "y": 4050.5625,
+          "width": 343,
+          "height": 379,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Mochilas",
+          "y": 4453.5625,
+          "width": 343,
+          "height": 401.75,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Toallones",
+          "y": 4879.3125,
+          "width": 343,
+          "height": 401.75,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Banderas",
+          "y": 5305.0625,
+          "width": 343,
+          "height": 401.75,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        }
+      ],
+      "nav": [
+        {
+          "text": "Inicio",
+          "height": 32,
+          "href": "/"
+        },
+        {
+          "text": "Productos",
+          "height": 32,
+          "href": "/productos"
+        }
+      ],
+      "links": [
+        "/",
+        "/productos",
+        "/productos/ficha/gorras",
+        "/productos/ficha/tazas",
+        "/productos/ficha/buzos-y-hoodies",
+        "/productos/ficha/llaveros",
+        "/productos/ficha/neceseres",
+        "/productos/ficha/banderas",
+        "/productos/ficha/regalos-empresariales",
+        "/productos/ficha/botineros",
+        "/productos/ficha/mochilas",
+        "/productos/ficha/toallones",
+        "/productos/ficha/banderas-deportivas",
+        "/contacto"
+      ],
+      "headings": [
+        {
+          "level": "H1",
+          "text": "Merchandising"
+        },
+        {
+          "level": "H2",
+          "text": "ARTÍCULOS GENERALES"
+        },
+        {
+          "level": "H3",
+          "text": "Gorras"
+        },
+        {
+          "level": "H3",
+          "text": "Tazas"
+        },
+        {
+          "level": "H3",
+          "text": "Buzos y Hoodies"
+        },
+        {
+          "level": "H3",
+          "text": "Llaveros"
+        },
+        {
+          "level": "H3",
+          "text": "Neceseres"
+        },
+        {
+          "level": "H3",
+          "text": "Banderas"
+        },
+        {
+          "level": "H3",
+          "text": "Regalos Empresariales"
+        },
+        {
+          "level": "H2",
+          "text": "ARTÍCULOS PARA CLUBES"
+        },
+        {
+          "level": "H3",
+          "text": "Botineros"
+        },
+        {
+          "level": "H3",
+          "text": "Mochilas"
+        },
+        {
+          "level": "H3",
+          "text": "Toallones"
+        },
+        {
+          "level": "H3",
+          "text": "Banderas"
+        },
+        {
+          "level": "H2",
+          "text": "¿Buscás merchandising para tu marca o club?"
+        }
+      ],
+      "mainText": "Inicio\n/\nProductos\n/\nMerchandising\nMERCHANDISING\n\nDesarrollo y producción de artículos promocionales y accesorios personalizados para empresas, eventos, marcas y entidades deportivas.\n\nMERCHANDISING INTEGRAL\nARTÍCULOS Y ACCESORIOS PERSONALIZADOS\n\nPara preparar un presupuesto, abrí una ficha y agregá el producto a Mi consulta con la cantidad y las observaciones que necesites.\n\nARTÍCULOS GENERALES\n\nPROMOCIONALES, EMPRESAS Y EVENTOS\n\nMERCHANDISING\nGORRAS\n\nGorras personalizadas con estampado o bordado para marcas, eventos o merchandising promocional.\n\nVER FICHA\n→\nMERCHANDISING\nTAZAS\n\nTazas personalizadas con logo o diseño full color. Ideales para regalos empresariales, souvenirs o venta.\n\nVER FICHA\n→\nSin imagen disponible\nMERCHANDISING\nBUZOS Y HOODIES\n\nBuzos clásicos y hoodies con capucha, personalizados con estampado o bordado para marcas o eventos.\n\nVER FICHA\n→\nSin imagen disponible\nMERCHANDISING\nLLAVEROS\n\nLlaveros personalizados para promociones, souvenirs y difusión de marca en diversos formatos.\n\nVER FICHA\n→\nSin imagen disponible\nMERCHANDISING\nNECESERES\n\nOrganizadores y neceseres multiuso personalizados para kits de bienvenida, viajes o regalos.\n\nVER FICHA\n→\nMERCHANDISING\nBANDERAS\n\nTelas sublimadas full color de alta resistencia para exterior e interior.\n\nVER FICHA\n→\nSin imagen disponible\nMERCHANDISING\nREGALOS EMPRESARIALES\n\nTazas, mates, libretas y bolígrafos personalizados con tu marca.\n\nVER FICHA\n→\nARTÍCULOS PARA CLUBES\n\nLÍNEA DEPORTIVA E INSTITUCIONAL\n\nSin imagen disponible\nMERCHANDISING\nBOTINEROS\n\nBolsos botineros personalizados con escudo y colores para planteles, socios y torneos.\n\nVER FICHA\n→\nSin imagen disponible\nMERCHANDISING\nMOCHILAS\n\nMochilas deportivas personalizadas para traslados, entrenamientos y delegaciones de clubes.\n\nVER FICHA\n→\nSin imagen disponible\nMERCHANDISING\nTOALLONES\n\nToallones deportivos estampados a medida para disciplinas acuáticas, vestuarios y gimnasios.\n\nVER FICHA\n→\nSin imagen disponible\nMERCHANDISING\nBANDERAS\n\nBanderas, tirantes y estandartes sublimados full color para clubes, hinchadas y eventos deportivos.\n\nVER FICHA\n→\n¿BUSCÁS MERCHANDISING PARA TU MARCA O CLUB?\n\nProducimos accesorios y artículos personalizados en volumen con entregas coordinadas y asesoramiento directo.\n\nCONSULTA GENERAL\n→"
+    },
+    {
+      "route": "/productos/merchandising",
+      "width": 1440,
+      "overflow": false,
+      "documentHeight": 3650,
+      "mainY": 89,
+      "firstCardY": 598,
+      "firstPhotoY": 599,
+      "directoryY": null,
+      "placeholders": 8,
+      "cards": [
+        {
+          "title": "Gorras",
+          "y": 598,
+          "width": 389.328125,
+          "height": 529.75,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 387.328125,
+            "height": 289.484375,
+            "naturalWidth": 1200,
+            "naturalHeight": 1200,
+            "fit": "contain"
+          }
+        },
+        {
+          "title": "Tazas",
+          "y": 598,
+          "width": 389.328125,
+          "height": 529.75,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 387.328125,
+            "height": 289.484375,
+            "naturalWidth": 1800,
+            "naturalHeight": 790,
+            "fit": "contain"
+          }
+        },
+        {
+          "title": "Buzos y Hoodies",
+          "y": 598,
+          "width": 389.34375,
+          "height": 529.75,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Llaveros",
+          "y": 1151.75,
+          "width": 389.328125,
+          "height": 529.734375,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Neceseres",
+          "y": 1151.75,
+          "width": 389.328125,
+          "height": 529.734375,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Banderas",
+          "y": 1151.75,
+          "width": 389.34375,
+          "height": 529.734375,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 387.34375,
+            "height": 289.5,
+            "naturalWidth": 659,
+            "naturalHeight": 824,
+            "fit": "contain"
+          }
+        },
+        {
+          "title": "Regalos Empresariales",
+          "y": 1705.484375,
+          "width": 389.328125,
+          "height": 506.984375,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Botineros",
+          "y": 2410.75,
+          "width": 286,
+          "height": 475,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Mochilas",
+          "y": 2410.75,
+          "width": 286,
+          "height": 475,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Toallones",
+          "y": 2410.75,
+          "width": 286,
+          "height": 475,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Banderas",
+          "y": 2410.75,
+          "width": 286,
+          "height": 475,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        }
+      ],
+      "nav": [
+        {
+          "text": "Inicio",
+          "height": 32,
+          "href": "/"
+        },
+        {
+          "text": "Productos",
+          "height": 32,
+          "href": "/productos"
+        }
+      ],
+      "links": [
+        "/",
+        "/productos",
+        "/productos/ficha/gorras",
+        "/productos/ficha/tazas",
+        "/productos/ficha/buzos-y-hoodies",
+        "/productos/ficha/llaveros",
+        "/productos/ficha/neceseres",
+        "/productos/ficha/banderas",
+        "/productos/ficha/regalos-empresariales",
+        "/productos/ficha/botineros",
+        "/productos/ficha/mochilas",
+        "/productos/ficha/toallones",
+        "/productos/ficha/banderas-deportivas",
+        "/contacto"
+      ],
+      "headings": [
+        {
+          "level": "H1",
+          "text": "Merchandising"
+        },
+        {
+          "level": "H2",
+          "text": "ARTÍCULOS GENERALES"
+        },
+        {
+          "level": "H3",
+          "text": "Gorras"
+        },
+        {
+          "level": "H3",
+          "text": "Tazas"
+        },
+        {
+          "level": "H3",
+          "text": "Buzos y Hoodies"
+        },
+        {
+          "level": "H3",
+          "text": "Llaveros"
+        },
+        {
+          "level": "H3",
+          "text": "Neceseres"
+        },
+        {
+          "level": "H3",
+          "text": "Banderas"
+        },
+        {
+          "level": "H3",
+          "text": "Regalos Empresariales"
+        },
+        {
+          "level": "H2",
+          "text": "ARTÍCULOS PARA CLUBES"
+        },
+        {
+          "level": "H3",
+          "text": "Botineros"
+        },
+        {
+          "level": "H3",
+          "text": "Mochilas"
+        },
+        {
+          "level": "H3",
+          "text": "Toallones"
+        },
+        {
+          "level": "H3",
+          "text": "Banderas"
+        },
+        {
+          "level": "H2",
+          "text": "¿Buscás merchandising para tu marca o club?"
+        }
+      ],
+      "mainText": "Inicio\n/\nProductos\n/\nMerchandising\nMERCHANDISING\n\nDesarrollo y producción de artículos promocionales y accesorios personalizados para empresas, eventos, marcas y entidades deportivas.\n\nMERCHANDISING INTEGRAL\nARTÍCULOS Y ACCESORIOS PERSONALIZADOS\n\nPara preparar un presupuesto, abrí una ficha y agregá el producto a Mi consulta con la cantidad y las observaciones que necesites.\n\nARTÍCULOS GENERALES\n\nPROMOCIONALES, EMPRESAS Y EVENTOS\n\nMERCHANDISING\nGORRAS\n\nGorras personalizadas con estampado o bordado para marcas, eventos o merchandising promocional.\n\nVER FICHA\n→\nMERCHANDISING\nTAZAS\n\nTazas personalizadas con logo o diseño full color. Ideales para regalos empresariales, souvenirs o venta.\n\nVER FICHA\n→\nSin imagen disponible\nMERCHANDISING\nBUZOS Y HOODIES\n\nBuzos clásicos y hoodies con capucha, personalizados con estampado o bordado para marcas o eventos.\n\nVER FICHA\n→\nSin imagen disponible\nMERCHANDISING\nLLAVEROS\n\nLlaveros personalizados para promociones, souvenirs y difusión de marca en diversos formatos.\n\nVER FICHA\n→\nSin imagen disponible\nMERCHANDISING\nNECESERES\n\nOrganizadores y neceseres multiuso personalizados para kits de bienvenida, viajes o regalos.\n\nVER FICHA\n→\nMERCHANDISING\nBANDERAS\n\nTelas sublimadas full color de alta resistencia para exterior e interior.\n\nVER FICHA\n→\nSin imagen disponible\nMERCHANDISING\nREGALOS EMPRESARIALES\n\nTazas, mates, libretas y bolígrafos personalizados con tu marca.\n\nVER FICHA\n→\nARTÍCULOS PARA CLUBES\n\nLÍNEA DEPORTIVA E INSTITUCIONAL\n\nSin imagen disponible\nMERCHANDISING\nBOTINEROS\n\nBolsos botineros personalizados con escudo y colores para planteles, socios y torneos.\n\nVER FICHA\n→\nSin imagen disponible\nMERCHANDISING\nMOCHILAS\n\nMochilas deportivas personalizadas para traslados, entrenamientos y delegaciones de clubes.\n\nVER FICHA\n→\nSin imagen disponible\nMERCHANDISING\nTOALLONES\n\nToallones deportivos estampados a medida para disciplinas acuáticas, vestuarios y gimnasios.\n\nVER FICHA\n→\nSin imagen disponible\nMERCHANDISING\nBANDERAS\n\nBanderas, tirantes y estandartes sublimados full color para clubes, hinchadas y eventos deportivos.\n\nVER FICHA\n→\n¿BUSCÁS MERCHANDISING PARA TU MARCA O CLUB?\n\nProducimos accesorios y artículos personalizados en volumen con entregas coordinadas y asesoramiento directo.\n\nCONSULTA GENERAL\n→"
+    },
+    {
+      "route": "/productos/grafica",
+      "width": 390,
+      "overflow": false,
+      "documentHeight": 6800,
+      "mainY": 81,
+      "firstCardY": 749.375,
+      "firstPhotoY": 3883.25,
+      "directoryY": null,
+      "placeholders": 6,
+      "cards": [
+        {
+          "title": "Lonas",
+          "y": 749.375,
+          "width": 343,
+          "height": 401.75,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Banners",
+          "y": 1175.125,
+          "width": 343,
+          "height": 401.75,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Vinilos",
+          "y": 1600.875,
+          "width": 343,
+          "height": 401.75,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Microperforados",
+          "y": 2026.625,
+          "width": 343,
+          "height": 401.75,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Backlite",
+          "y": 2452.375,
+          "width": 343,
+          "height": 401.75,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Marquesinas",
+          "y": 3456.5,
+          "width": 343,
+          "height": 401.75,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Vidrieras",
+          "y": 3882.25,
+          "width": 343,
+          "height": 487,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 341,
+            "height": 254.75,
+            "naturalWidth": 1400,
+            "naturalHeight": 1050,
+            "fit": "contain"
+          }
+        },
+        {
+          "title": "Ploteo Vehicular",
+          "y": 4393.25,
+          "width": 343,
+          "height": 487,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 341,
+            "height": 254.75,
+            "naturalWidth": 1600,
+            "naturalHeight": 900,
+            "fit": "contain"
+          }
+        },
+        {
+          "title": "Stands y Cartelería",
+          "y": 4904.25,
+          "width": 343,
+          "height": 487,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 341,
+            "height": 254.75,
+            "naturalWidth": 1800,
+            "naturalHeight": 1350,
+            "fit": "contain"
+          }
+        }
+      ],
+      "nav": [
+        {
+          "text": "Inicio",
+          "height": 32,
+          "href": "/"
+        },
+        {
+          "text": "Productos",
+          "height": 32,
+          "href": "/productos"
+        }
+      ],
+      "links": [
+        "/",
+        "/productos",
+        "/productos/ficha/lonas",
+        "/productos/ficha/banners",
+        "/productos/ficha/vinilos",
+        "/productos/ficha/microperforados",
+        "/productos/ficha/backlite",
+        "/productos/ficha/marquesinas",
+        "/productos/ficha/vidrieras",
+        "/productos/ficha/ploteo-vehicular",
+        "/productos/ficha/stands-y-carteleria",
+        "/contacto"
+      ],
+      "headings": [
+        {
+          "level": "H1",
+          "text": "Gráfica"
+        },
+        {
+          "level": "H2",
+          "text": "IMPRESIÓN ECOSOLVENTE"
+        },
+        {
+          "level": "H3",
+          "text": "Lonas"
+        },
+        {
+          "level": "H3",
+          "text": "Banners"
+        },
+        {
+          "level": "H3",
+          "text": "Vinilos"
+        },
+        {
+          "level": "H3",
+          "text": "Microperforados"
+        },
+        {
+          "level": "H3",
+          "text": "Backlite"
+        },
+        {
+          "level": "H2",
+          "text": "TECNOLOGÍA DE IMPRESIÓN"
+        },
+        {
+          "level": "H2",
+          "text": "Plotter ecosolvente"
+        },
+        {
+          "level": "H2",
+          "text": "CARTELERÍA Y SERVICIOS"
+        },
+        {
+          "level": "H3",
+          "text": "Marquesinas"
+        },
+        {
+          "level": "H3",
+          "text": "Vidrieras"
+        },
+        {
+          "level": "H3",
+          "text": "Ploteo Vehicular"
+        },
+        {
+          "level": "H3",
+          "text": "Stands y Cartelería"
+        },
+        {
+          "level": "H2",
+          "text": "¿Tenés un proyecto de cartelería o impresión en gran formato?"
+        }
+      ],
+      "mainText": "Inicio\n/\nProductos\n/\nGráfica\nGRÁFICA\n\nImpresión gráfica de gran formato, cartelería y señalética comercial con tecnología de plotter ecosolvente. Soluciones a medida para locales, vía pública, vehículos y eventos.\n\nGRÁFICA Y GRAN FORMATO\nPRODUCCIÓN DIRECTA EN TALLER\n\nPara preparar un presupuesto, abrí una ficha y agregá el producto a Mi consulta con la cantidad y las observaciones que necesites.\n\nIMPRESIÓN ECOSOLVENTE\n\nSUSTRATOS Y SOPORTES DE GRAN FORMATO\n\nSin imagen disponible\nIMPRESIÓN ECOSOLVENTE\nLONAS\n\nLonas frontlit, blackout y mesh impresas en alta resolución para cartelería exterior, fondos y cerramientos.\n\nVER FICHA\n→\nSin imagen disponible\nIMPRESIÓN ECOSOLVENTE\nBANNERS\n\nBanners con portabanner o soporte roll-up, resistentes y fáciles de trasladar para ferias, presentaciones y eventos.\n\nVER FICHA\n→\nSin imagen disponible\nIMPRESIÓN ECOSOLVENTE\nVINILOS\n\nVinilos impresos brillantes o mate, y vinilos de corte para señalización, calcos y decoración de superficies lisas.\n\nVER FICHA\n→\nSin imagen disponible\nIMPRESIÓN ECOSOLVENTE\nMICROPERFORADOS\n\nVinilo microperforado para vidrios de locales o lunetas vehiculares. Permite visión exterior manteniendo privacidad interna.\n\nVER FICHA\n→\nSin imagen disponible\nIMPRESIÓN ECOSOLVENTE\nBACKLITE\n\nSoportes traslúcidos diseñados especialmente para carteles luminosos, cajas de luz y retroiluminación uniforme.\n\nVER FICHA\n→\nTECNOLOGÍA DE IMPRESIÓN\n\nPRODUCCIÓN DIRECTA\n\nPLOTTER ECOSOLVENTE\n\nImpresión gráfica de gran formato para lonas, vinilos y otros soportes del catálogo.\n\nCARTELERÍA Y SERVICIOS\n\nINSTALACIONES COMERCIALES Y VEHICULARES\n\nSin imagen disponible\nCARTELERÍA Y SERVICIOS\nMARQUESINAS\n\nEstructuras exteriores de gran impacto visual, frentes comerciales metálicos y marquesinas con o sin iluminación.\n\nVER FICHA\n→\nCARTELERÍA Y SERVICIOS\nVIDRIERAS\n\nPloteo integral de frentes comerciales, vinilo esmerilado, promocional y de corte para vidrieras y accesos.\n\nVER FICHA\n→\nCARTELERÍA Y SERVICIOS\nPLOTEO VEHICULAR\n\nRotulación gráfica de utilitarios, camionetas y flotas comerciales para difusión de marca en vía pública.\n\nVER FICHA\n→\nCARTELERÍA Y SERVICIOS\nSTANDS Y CARTELERÍA\n\nArmado de cartelería corpórea, cuadros, tótems y elementos gráficos para stands de ferias y eventos.\n\nVER FICHA\n→\n¿TENÉS UN PROYECTO DE CARTELERÍA O IMPRESIÓN EN GRAN FORMATO?\n\nRealizamos presupuestos según medidas, materiales y tipo de colocación requerida. Consultanos por asesoramiento directo.\n\nCONSULTA GENERAL\n→"
+    },
+    {
+      "route": "/productos/grafica",
+      "width": 1440,
+      "overflow": false,
+      "documentHeight": 3547,
+      "mainY": 89,
+      "firstCardY": 630.5,
+      "firstPhotoY": 2283.546875,
+      "directoryY": null,
+      "placeholders": 6,
+      "cards": [
+        {
+          "title": "Lonas",
+          "y": 630.5,
+          "width": 389.328125,
+          "height": 529.75,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Banners",
+          "y": 630.5,
+          "width": 389.328125,
+          "height": 529.75,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Vinilos",
+          "y": 630.5,
+          "width": 389.34375,
+          "height": 529.75,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Microperforados",
+          "y": 1184.25,
+          "width": 389.328125,
+          "height": 529.734375,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Backlite",
+          "y": 1184.25,
+          "width": 389.328125,
+          "height": 529.734375,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Marquesinas",
+          "y": 2282.546875,
+          "width": 286,
+          "height": 500,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        },
+        {
+          "title": "Vidrieras",
+          "y": 2282.546875,
+          "width": 286,
+          "height": 500,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 284,
+            "height": 212,
+            "naturalWidth": 1400,
+            "naturalHeight": 1050,
+            "fit": "contain"
+          }
+        },
+        {
+          "title": "Ploteo Vehicular",
+          "y": 2282.546875,
+          "width": 286,
+          "height": 500,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 284,
+            "height": 212,
+            "naturalWidth": 1600,
+            "naturalHeight": 900,
+            "fit": "contain"
+          }
+        },
+        {
+          "title": "Stands y Cartelería",
+          "y": 2282.546875,
+          "width": 286,
+          "height": 500,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 284,
+            "height": 212,
+            "naturalWidth": 1800,
+            "naturalHeight": 1350,
+            "fit": "contain"
+          }
+        }
+      ],
+      "nav": [
+        {
+          "text": "Inicio",
+          "height": 32,
+          "href": "/"
+        },
+        {
+          "text": "Productos",
+          "height": 32,
+          "href": "/productos"
+        }
+      ],
+      "links": [
+        "/",
+        "/productos",
+        "/productos/ficha/lonas",
+        "/productos/ficha/banners",
+        "/productos/ficha/vinilos",
+        "/productos/ficha/microperforados",
+        "/productos/ficha/backlite",
+        "/productos/ficha/marquesinas",
+        "/productos/ficha/vidrieras",
+        "/productos/ficha/ploteo-vehicular",
+        "/productos/ficha/stands-y-carteleria",
+        "/contacto"
+      ],
+      "headings": [
+        {
+          "level": "H1",
+          "text": "Gráfica"
+        },
+        {
+          "level": "H2",
+          "text": "IMPRESIÓN ECOSOLVENTE"
+        },
+        {
+          "level": "H3",
+          "text": "Lonas"
+        },
+        {
+          "level": "H3",
+          "text": "Banners"
+        },
+        {
+          "level": "H3",
+          "text": "Vinilos"
+        },
+        {
+          "level": "H3",
+          "text": "Microperforados"
+        },
+        {
+          "level": "H3",
+          "text": "Backlite"
+        },
+        {
+          "level": "H2",
+          "text": "TECNOLOGÍA DE IMPRESIÓN"
+        },
+        {
+          "level": "H2",
+          "text": "Plotter ecosolvente"
+        },
+        {
+          "level": "H2",
+          "text": "CARTELERÍA Y SERVICIOS"
+        },
+        {
+          "level": "H3",
+          "text": "Marquesinas"
+        },
+        {
+          "level": "H3",
+          "text": "Vidrieras"
+        },
+        {
+          "level": "H3",
+          "text": "Ploteo Vehicular"
+        },
+        {
+          "level": "H3",
+          "text": "Stands y Cartelería"
+        },
+        {
+          "level": "H2",
+          "text": "¿Tenés un proyecto de cartelería o impresión en gran formato?"
+        }
+      ],
+      "mainText": "Inicio\n/\nProductos\n/\nGráfica\nGRÁFICA\n\nImpresión gráfica de gran formato, cartelería y señalética comercial con tecnología de plotter ecosolvente. Soluciones a medida para locales, vía pública, vehículos y eventos.\n\nGRÁFICA Y GRAN FORMATO\nPRODUCCIÓN DIRECTA EN TALLER\n\nPara preparar un presupuesto, abrí una ficha y agregá el producto a Mi consulta con la cantidad y las observaciones que necesites.\n\nIMPRESIÓN ECOSOLVENTE\n\nSUSTRATOS Y SOPORTES DE GRAN FORMATO\n\nSin imagen disponible\nIMPRESIÓN ECOSOLVENTE\nLONAS\n\nLonas frontlit, blackout y mesh impresas en alta resolución para cartelería exterior, fondos y cerramientos.\n\nVER FICHA\n→\nSin imagen disponible\nIMPRESIÓN ECOSOLVENTE\nBANNERS\n\nBanners con portabanner o soporte roll-up, resistentes y fáciles de trasladar para ferias, presentaciones y eventos.\n\nVER FICHA\n→\nSin imagen disponible\nIMPRESIÓN ECOSOLVENTE\nVINILOS\n\nVinilos impresos brillantes o mate, y vinilos de corte para señalización, calcos y decoración de superficies lisas.\n\nVER FICHA\n→\nSin imagen disponible\nIMPRESIÓN ECOSOLVENTE\nMICROPERFORADOS\n\nVinilo microperforado para vidrios de locales o lunetas vehiculares. Permite visión exterior manteniendo privacidad interna.\n\nVER FICHA\n→\nSin imagen disponible\nIMPRESIÓN ECOSOLVENTE\nBACKLITE\n\nSoportes traslúcidos diseñados especialmente para carteles luminosos, cajas de luz y retroiluminación uniforme.\n\nVER FICHA\n→\nTECNOLOGÍA DE IMPRESIÓN\n\nPRODUCCIÓN DIRECTA\n\nPLOTTER ECOSOLVENTE\n\nImpresión gráfica de gran formato para lonas, vinilos y otros soportes del catálogo.\n\nCARTELERÍA Y SERVICIOS\n\nINSTALACIONES COMERCIALES Y VEHICULARES\n\nSin imagen disponible\nCARTELERÍA Y SERVICIOS\nMARQUESINAS\n\nEstructuras exteriores de gran impacto visual, frentes comerciales metálicos y marquesinas con o sin iluminación.\n\nVER FICHA\n→\nCARTELERÍA Y SERVICIOS\nVIDRIERAS\n\nPloteo integral de frentes comerciales, vinilo esmerilado, promocional y de corte para vidrieras y accesos.\n\nVER FICHA\n→\nCARTELERÍA Y SERVICIOS\nPLOTEO VEHICULAR\n\nRotulación gráfica de utilitarios, camionetas y flotas comerciales para difusión de marca en vía pública.\n\nVER FICHA\n→\nCARTELERÍA Y SERVICIOS\nSTANDS Y CARTELERÍA\n\nArmado de cartelería corpórea, cuadros, tótems y elementos gráficos para stands de ferias y eventos.\n\nVER FICHA\n→\n¿TENÉS UN PROYECTO DE CARTELERÍA O IMPRESIÓN EN GRAN FORMATO?\n\nRealizamos presupuestos según medidas, materiales y tipo de colocación requerida. Consultanos por asesoramiento directo.\n\nCONSULTA GENERAL\n→"
+    },
+    {
+      "route": "/productos/ficha/egresados",
+      "width": 390,
+      "overflow": false,
+      "documentHeight": 1838,
+      "mainY": 81,
+      "firstCardY": 494.375,
+      "firstPhotoY": 495.375,
+      "directoryY": null,
+      "placeholders": 0,
+      "cards": [
+        {
+          "title": "Remeras Personalizadas",
+          "y": 494.375,
+          "width": 343,
+          "height": 464.25,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 341,
+            "height": 254.75,
+            "naturalWidth": 1800,
+            "naturalHeight": 790,
+            "fit": "contain"
+          }
+        }
+      ],
+      "nav": [
+        {
+          "text": "Inicio",
+          "height": 32,
+          "href": "/"
+        },
+        {
+          "text": "Productos",
+          "height": 32,
+          "href": "/productos"
+        },
+        {
+          "text": "Indumentaria",
+          "height": 32,
+          "href": "/productos/indumentaria"
+        }
+      ],
+      "links": [
+        "/",
+        "/productos",
+        "/productos/indumentaria",
+        "/productos/indumentaria/remeras-personalizadas",
+        "/contacto"
+      ],
+      "headings": [
+        {
+          "level": "H1",
+          "text": "Egresados"
+        },
+        {
+          "level": "H2",
+          "text": "Productos de la línea"
+        },
+        {
+          "level": "H3",
+          "text": "Remeras Personalizadas"
+        }
+      ],
+      "mainText": "Inicio\n/\nProductos\n/\nIndumentaria\n/\nEgresados\nEGRESADOS\n\nBuzos, camperas, remeras y chombas para egresados de todos los niveles. Diseños exclusivos con bordado y serigrafía.\n\nPRODUCTOS DE LA LÍNEA\nINDUMENTARIA\nREMERAS PERSONALIZADAS\n\nRemeras personalizadas con tu logo o diseño para uniformes, egresados y eventos.\n\nVER FICHA\n→\nCONSULTAR POR ESTA LÍNEA\n→"
+    },
+    {
+      "route": "/productos/ficha/egresados",
+      "width": 1440,
+      "overflow": false,
+      "documentHeight": 1405,
+      "mainY": 89,
+      "firstCardY": 488,
+      "firstPhotoY": 489,
+      "directoryY": null,
+      "placeholders": 0,
+      "cards": [
+        {
+          "title": "Remeras Personalizadas",
+          "y": 488,
+          "width": 389.328125,
+          "height": 506.984375,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 387.328125,
+            "height": 289.484375,
+            "naturalWidth": 1800,
+            "naturalHeight": 790,
+            "fit": "contain"
+          }
+        }
+      ],
+      "nav": [
+        {
+          "text": "Inicio",
+          "height": 32,
+          "href": "/"
+        },
+        {
+          "text": "Productos",
+          "height": 32,
+          "href": "/productos"
+        },
+        {
+          "text": "Indumentaria",
+          "height": 32,
+          "href": "/productos/indumentaria"
+        }
+      ],
+      "links": [
+        "/",
+        "/productos",
+        "/productos/indumentaria",
+        "/productos/indumentaria/remeras-personalizadas",
+        "/contacto"
+      ],
+      "headings": [
+        {
+          "level": "H1",
+          "text": "Egresados"
+        },
+        {
+          "level": "H2",
+          "text": "Productos de la línea"
+        },
+        {
+          "level": "H3",
+          "text": "Remeras Personalizadas"
+        }
+      ],
+      "mainText": "Inicio\n/\nProductos\n/\nIndumentaria\n/\nEgresados\nEGRESADOS\n\nBuzos, camperas, remeras y chombas para egresados de todos los niveles. Diseños exclusivos con bordado y serigrafía.\n\nPRODUCTOS DE LA LÍNEA\nINDUMENTARIA\nREMERAS PERSONALIZADAS\n\nRemeras personalizadas con tu logo o diseño para uniformes, egresados y eventos.\n\nVER FICHA\n→\nCONSULTAR POR ESTA LÍNEA\n→"
+    },
+    {
+      "route": "/productos/ficha/deportiva",
+      "width": 390,
+      "overflow": false,
+      "documentHeight": 1785,
+      "mainY": 81,
+      "firstCardY": 526.875,
+      "firstPhotoY": null,
+      "directoryY": null,
+      "placeholders": 1,
+      "cards": [
+        {
+          "title": "Conjuntos Deportivos",
+          "y": 526.875,
+          "width": 343,
+          "height": 379,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        }
+      ],
+      "nav": [
+        {
+          "text": "Inicio",
+          "height": 32,
+          "href": "/"
+        },
+        {
+          "text": "Productos",
+          "height": 32,
+          "href": "/productos"
+        },
+        {
+          "text": "Indumentaria",
+          "height": 32,
+          "href": "/productos/indumentaria"
+        }
+      ],
+      "links": [
+        "/",
+        "/productos",
+        "/productos/indumentaria",
+        "/productos/ficha/conjuntos-deportivos",
+        "/contacto"
+      ],
+      "headings": [
+        {
+          "level": "H1",
+          "text": "Deportiva"
+        },
+        {
+          "level": "H2",
+          "text": "Productos de la línea"
+        },
+        {
+          "level": "H3",
+          "text": "Conjuntos Deportivos"
+        }
+      ],
+      "mainText": "Inicio\n/\nProductos\n/\nIndumentaria\n/\nDeportiva\nDEPORTIVA\n\nCamisetas, shorts y conjuntos técnicos para clubes y equipos. Confección en Dry Fit y telas de alto rendimiento con sublimación full color.\n\nPRODUCTOS DE LA LÍNEA\nSin imagen disponible\nINDUMENTARIA\nCONJUNTOS DEPORTIVOS\n\nCamisetas y shorts diseñados a medida para clubes y equipos.\n\nVER FICHA\n→\nCONSULTAR POR ESTA LÍNEA\n→"
+    },
+    {
+      "route": "/productos/ficha/deportiva",
+      "width": 1440,
+      "overflow": false,
+      "documentHeight": 1405,
+      "mainY": 89,
+      "firstCardY": 488,
+      "firstPhotoY": null,
+      "directoryY": null,
+      "placeholders": 1,
+      "cards": [
+        {
+          "title": "Conjuntos Deportivos",
+          "y": 488,
+          "width": 389.328125,
+          "height": 506.984375,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        }
+      ],
+      "nav": [
+        {
+          "text": "Inicio",
+          "height": 32,
+          "href": "/"
+        },
+        {
+          "text": "Productos",
+          "height": 32,
+          "href": "/productos"
+        },
+        {
+          "text": "Indumentaria",
+          "height": 32,
+          "href": "/productos/indumentaria"
+        }
+      ],
+      "links": [
+        "/",
+        "/productos",
+        "/productos/indumentaria",
+        "/productos/ficha/conjuntos-deportivos",
+        "/contacto"
+      ],
+      "headings": [
+        {
+          "level": "H1",
+          "text": "Deportiva"
+        },
+        {
+          "level": "H2",
+          "text": "Productos de la línea"
+        },
+        {
+          "level": "H3",
+          "text": "Conjuntos Deportivos"
+        }
+      ],
+      "mainText": "Inicio\n/\nProductos\n/\nIndumentaria\n/\nDeportiva\nDEPORTIVA\n\nCamisetas, shorts y conjuntos técnicos para clubes y equipos. Confección en Dry Fit y telas de alto rendimiento con sublimación full color.\n\nPRODUCTOS DE LA LÍNEA\nSin imagen disponible\nINDUMENTARIA\nCONJUNTOS DEPORTIVOS\n\nCamisetas y shorts diseñados a medida para clubes y equipos.\n\nVER FICHA\n→\nCONSULTAR POR ESTA LÍNEA\n→"
+    },
+    {
+      "route": "/productos/ficha/empresarial",
+      "width": 390,
+      "overflow": false,
+      "documentHeight": 1838,
+      "mainY": 81,
+      "firstCardY": 494.375,
+      "firstPhotoY": 495.375,
+      "directoryY": null,
+      "placeholders": 0,
+      "cards": [
+        {
+          "title": "Remeras Personalizadas",
+          "y": 494.375,
+          "width": 343,
+          "height": 464.25,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 341,
+            "height": 254.75,
+            "naturalWidth": 1800,
+            "naturalHeight": 790,
+            "fit": "contain"
+          }
+        }
+      ],
+      "nav": [
+        {
+          "text": "Inicio",
+          "height": 32,
+          "href": "/"
+        },
+        {
+          "text": "Productos",
+          "height": 32,
+          "href": "/productos"
+        },
+        {
+          "text": "Indumentaria",
+          "height": 32,
+          "href": "/productos/indumentaria"
+        }
+      ],
+      "links": [
+        "/",
+        "/productos",
+        "/productos/indumentaria",
+        "/productos/indumentaria/remeras-personalizadas",
+        "/contacto"
+      ],
+      "headings": [
+        {
+          "level": "H1",
+          "text": "Empresarial"
+        },
+        {
+          "level": "H2",
+          "text": "Productos de la línea"
+        },
+        {
+          "level": "H3",
+          "text": "Remeras Personalizadas"
+        }
+      ],
+      "mainText": "Inicio\n/\nProductos\n/\nIndumentaria\n/\nEmpresarial\nEMPRESARIAL\n\nUniformes de trabajo, chombas, remeras de staff y ropa de abrigo corporativa con identificación duradera de marca.\n\nPRODUCTOS DE LA LÍNEA\nINDUMENTARIA\nREMERAS PERSONALIZADAS\n\nRemeras personalizadas con tu logo o diseño para uniformes, egresados y eventos.\n\nVER FICHA\n→\nCONSULTAR POR ESTA LÍNEA\n→"
+    },
+    {
+      "route": "/productos/ficha/empresarial",
+      "width": 1440,
+      "overflow": false,
+      "documentHeight": 1405,
+      "mainY": 89,
+      "firstCardY": 488,
+      "firstPhotoY": 489,
+      "directoryY": null,
+      "placeholders": 0,
+      "cards": [
+        {
+          "title": "Remeras Personalizadas",
+          "y": 488,
+          "width": 389.328125,
+          "height": 506.984375,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 387.328125,
+            "height": 289.484375,
+            "naturalWidth": 1800,
+            "naturalHeight": 790,
+            "fit": "contain"
+          }
+        }
+      ],
+      "nav": [
+        {
+          "text": "Inicio",
+          "height": 32,
+          "href": "/"
+        },
+        {
+          "text": "Productos",
+          "height": 32,
+          "href": "/productos"
+        },
+        {
+          "text": "Indumentaria",
+          "height": 32,
+          "href": "/productos/indumentaria"
+        }
+      ],
+      "links": [
+        "/",
+        "/productos",
+        "/productos/indumentaria",
+        "/productos/indumentaria/remeras-personalizadas",
+        "/contacto"
+      ],
+      "headings": [
+        {
+          "level": "H1",
+          "text": "Empresarial"
+        },
+        {
+          "level": "H2",
+          "text": "Productos de la línea"
+        },
+        {
+          "level": "H3",
+          "text": "Remeras Personalizadas"
+        }
+      ],
+      "mainText": "Inicio\n/\nProductos\n/\nIndumentaria\n/\nEmpresarial\nEMPRESARIAL\n\nUniformes de trabajo, chombas, remeras de staff y ropa de abrigo corporativa con identificación duradera de marca.\n\nPRODUCTOS DE LA LÍNEA\nINDUMENTARIA\nREMERAS PERSONALIZADAS\n\nRemeras personalizadas con tu logo o diseño para uniformes, egresados y eventos.\n\nVER FICHA\n→\nCONSULTAR POR ESTA LÍNEA\n→"
+    },
+    {
+      "route": "/productos/ficha/bandas",
+      "width": 390,
+      "overflow": false,
+      "documentHeight": 1268,
+      "mainY": 81,
+      "firstCardY": null,
+      "firstPhotoY": null,
+      "directoryY": null,
+      "placeholders": 0,
+      "cards": [],
+      "nav": [
+        {
+          "text": "Inicio",
+          "height": 32,
+          "href": "/"
+        },
+        {
+          "text": "Productos",
+          "height": 32,
+          "href": "/productos"
+        },
+        {
+          "text": "Indumentaria",
+          "height": 32,
+          "href": "/productos/indumentaria"
+        }
+      ],
+      "links": [
+        "/",
+        "/productos",
+        "/productos/indumentaria",
+        "/contacto"
+      ],
+      "headings": [
+        {
+          "level": "H1",
+          "text": "Bandas"
+        }
+      ],
+      "mainText": "Inicio\n/\nProductos\n/\nIndumentaria\n/\nBandas\nBANDAS\n\nRemeras, buzos y merchandising textil para bandas, músicos y eventos culturales. Estampados de alta resolución y fidelidad de color.\n\nCONSULTAR POR ESTA LÍNEA\n→"
+    },
+    {
+      "route": "/productos/ficha/bandas",
+      "width": 1440,
+      "overflow": false,
+      "documentHeight": 1000,
+      "mainY": 89,
+      "firstCardY": null,
+      "firstPhotoY": null,
+      "directoryY": null,
+      "placeholders": 0,
+      "cards": [],
+      "nav": [
+        {
+          "text": "Inicio",
+          "height": 32,
+          "href": "/"
+        },
+        {
+          "text": "Productos",
+          "height": 32,
+          "href": "/productos"
+        },
+        {
+          "text": "Indumentaria",
+          "height": 32,
+          "href": "/productos/indumentaria"
+        }
+      ],
+      "links": [
+        "/",
+        "/productos",
+        "/productos/indumentaria",
+        "/contacto"
+      ],
+      "headings": [
+        {
+          "level": "H1",
+          "text": "Bandas"
+        }
+      ],
+      "mainText": "Inicio\n/\nProductos\n/\nIndumentaria\n/\nBandas\nBANDAS\n\nRemeras, buzos y merchandising textil para bandas, músicos y eventos culturales. Estampados de alta resolución y fidelidad de color.\n\nCONSULTAR POR ESTA LÍNEA\n→"
+    },
+    {
+      "route": "/productos/ficha/personalizada",
+      "width": 390,
+      "overflow": false,
+      "documentHeight": 2273,
+      "mainY": 81,
+      "firstCardY": 526.875,
+      "firstPhotoY": 527.875,
+      "directoryY": null,
+      "placeholders": 1,
+      "cards": [
+        {
+          "title": "Remeras Personalizadas",
+          "y": 526.875,
+          "width": 343,
+          "height": 464.25,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 341,
+            "height": 254.75,
+            "naturalWidth": 1800,
+            "naturalHeight": 790,
+            "fit": "contain"
+          }
+        },
+        {
+          "title": "Camperas",
+          "y": 1015.125,
+          "width": 343,
+          "height": 379,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        }
+      ],
+      "nav": [
+        {
+          "text": "Inicio",
+          "height": 32,
+          "href": "/"
+        },
+        {
+          "text": "Productos",
+          "height": 32,
+          "href": "/productos"
+        },
+        {
+          "text": "Indumentaria",
+          "height": 32,
+          "href": "/productos/indumentaria"
+        }
+      ],
+      "links": [
+        "/",
+        "/productos",
+        "/productos/indumentaria",
+        "/productos/indumentaria/remeras-personalizadas",
+        "/productos/ficha/camperas",
+        "/contacto"
+      ],
+      "headings": [
+        {
+          "level": "H1",
+          "text": "Personalizada"
+        },
+        {
+          "level": "H2",
+          "text": "Productos de la línea"
+        },
+        {
+          "level": "H3",
+          "text": "Remeras Personalizadas"
+        },
+        {
+          "level": "H3",
+          "text": "Camperas"
+        }
+      ],
+      "mainText": "Inicio\n/\nProductos\n/\nIndumentaria\n/\nPersonalizada\nPERSONALIZADA\n\nPrendas personalizadas a medida para marcas independientes, promociones o diseños propios con variedad de técnicas de estampado.\n\nPRODUCTOS DE LA LÍNEA\nINDUMENTARIA\nREMERAS PERSONALIZADAS\n\nRemeras personalizadas con tu logo o diseño para uniformes, egresados y eventos.\n\nVER FICHA\n→\nSin imagen disponible\nINDUMENTARIA\nCAMPERAS\n\nCamperas de abrigo y rompevientos con logo bordado o estampado.\n\nVER FICHA\n→\nCONSULTAR POR ESTA LÍNEA\n→"
+    },
+    {
+      "route": "/productos/ficha/personalizada",
+      "width": 1440,
+      "overflow": false,
+      "documentHeight": 1405,
+      "mainY": 89,
+      "firstCardY": 488,
+      "firstPhotoY": 489,
+      "directoryY": null,
+      "placeholders": 1,
+      "cards": [
+        {
+          "title": "Remeras Personalizadas",
+          "y": 488,
+          "width": 389.328125,
+          "height": 506.984375,
+          "hasPhoto": true,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": {
+            "width": 387.328125,
+            "height": 289.484375,
+            "naturalWidth": 1800,
+            "naturalHeight": 790,
+            "fit": "contain"
+          }
+        },
+        {
+          "title": "Camperas",
+          "y": 488,
+          "width": 389.328125,
+          "height": 506.984375,
+          "hasPhoto": false,
+          "imageClickable": false,
+          "linkHeight": 44,
+          "photo": null
+        }
+      ],
+      "nav": [
+        {
+          "text": "Inicio",
+          "height": 32,
+          "href": "/"
+        },
+        {
+          "text": "Productos",
+          "height": 32,
+          "href": "/productos"
+        },
+        {
+          "text": "Indumentaria",
+          "height": 32,
+          "href": "/productos/indumentaria"
+        }
+      ],
+      "links": [
+        "/",
+        "/productos",
+        "/productos/indumentaria",
+        "/productos/indumentaria/remeras-personalizadas",
+        "/productos/ficha/camperas",
+        "/contacto"
+      ],
+      "headings": [
+        {
+          "level": "H1",
+          "text": "Personalizada"
+        },
+        {
+          "level": "H2",
+          "text": "Productos de la línea"
+        },
+        {
+          "level": "H3",
+          "text": "Remeras Personalizadas"
+        },
+        {
+          "level": "H3",
+          "text": "Camperas"
+        }
+      ],
+      "mainText": "Inicio\n/\nProductos\n/\nIndumentaria\n/\nPersonalizada\nPERSONALIZADA\n\nPrendas personalizadas a medida para marcas independientes, promociones o diseños propios con variedad de técnicas de estampado.\n\nPRODUCTOS DE LA LÍNEA\nINDUMENTARIA\nREMERAS PERSONALIZADAS\n\nRemeras personalizadas con tu logo o diseño para uniformes, egresados y eventos.\n\nVER FICHA\n→\nSin imagen disponible\nINDUMENTARIA\nCAMPERAS\n\nCamperas de abrigo y rompevientos con logo bordado o estampado.\n\nVER FICHA\n→\nCONSULTAR POR ESTA LÍNEA\n→"
+    }
+  ],
+  "proposals": [
+    {
+      "option": "a",
+      "mainY": 214.40625,
+      "width": 390,
+      "overflow": false,
+      "firstCardY": 674.484375,
+      "firstPhotoY": 675.484375,
+      "cards": 9,
+      "uniqueProducts": 9,
+      "cardLinks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "brokenImages": [],
+      "fonts": [],
+      "linkTargets": [
+        "http://localhost:3000/productos/indumentaria",
+        "http://localhost:3000/productos/merchandising",
+        "http://localhost:3000/productos/grafica",
+        "#listado-completo",
+        "http://localhost:3000/productos/indumentaria",
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/merchandising",
+        "http://localhost:3000/productos/ficha/botineros",
+        "http://localhost:3000/productos/ficha/banderas",
+        "http://localhost:3000/productos/ficha/regalos-empresariales",
+        "http://localhost:3000/productos/grafica",
+        "http://localhost:3000/productos/ficha/banners",
+        "http://localhost:3000/productos/ficha/vidrieras",
+        "http://localhost:3000/productos/ficha/marquesinas",
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/ficha/gorras",
+        "http://localhost:3000/productos/ficha/tazas",
+        "http://localhost:3000/productos/ficha/buzos-y-hoodies",
+        "http://localhost:3000/productos/ficha/llaveros",
+        "http://localhost:3000/productos/ficha/neceseres",
+        "http://localhost:3000/productos/ficha/botineros",
+        "http://localhost:3000/productos/ficha/mochilas",
+        "http://localhost:3000/productos/ficha/toallones",
+        "http://localhost:3000/productos/ficha/banderas-deportivas",
+        "http://localhost:3000/productos/ficha/banderas",
+        "http://localhost:3000/productos/ficha/regalos-empresariales",
+        "http://localhost:3000/productos/ficha/lonas",
+        "http://localhost:3000/productos/ficha/banners",
+        "http://localhost:3000/productos/ficha/vinilos",
+        "http://localhost:3000/productos/ficha/microperforados",
+        "http://localhost:3000/productos/ficha/backlite",
+        "http://localhost:3000/productos/ficha/marquesinas",
+        "http://localhost:3000/productos/ficha/vidrieras",
+        "http://localhost:3000/productos/ficha/ploteo-vehicular",
+        "http://localhost:3000/productos/ficha/stands-y-carteleria"
+      ]
+    },
+    {
+      "option": "a",
+      "mainY": 168.40625,
+      "width": 768,
+      "overflow": false,
+      "firstCardY": 501.71875,
+      "firstPhotoY": 502.71875,
+      "cards": 9,
+      "uniqueProducts": 9,
+      "cardLinks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "brokenImages": [],
+      "fonts": [],
+      "linkTargets": [
+        "http://localhost:3000/productos/indumentaria",
+        "http://localhost:3000/productos/merchandising",
+        "http://localhost:3000/productos/grafica",
+        "#listado-completo",
+        "http://localhost:3000/productos/indumentaria",
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/merchandising",
+        "http://localhost:3000/productos/ficha/botineros",
+        "http://localhost:3000/productos/ficha/banderas",
+        "http://localhost:3000/productos/ficha/regalos-empresariales",
+        "http://localhost:3000/productos/grafica",
+        "http://localhost:3000/productos/ficha/banners",
+        "http://localhost:3000/productos/ficha/vidrieras",
+        "http://localhost:3000/productos/ficha/marquesinas",
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/ficha/gorras",
+        "http://localhost:3000/productos/ficha/tazas",
+        "http://localhost:3000/productos/ficha/buzos-y-hoodies",
+        "http://localhost:3000/productos/ficha/llaveros",
+        "http://localhost:3000/productos/ficha/neceseres",
+        "http://localhost:3000/productos/ficha/botineros",
+        "http://localhost:3000/productos/ficha/mochilas",
+        "http://localhost:3000/productos/ficha/toallones",
+        "http://localhost:3000/productos/ficha/banderas-deportivas",
+        "http://localhost:3000/productos/ficha/banderas",
+        "http://localhost:3000/productos/ficha/regalos-empresariales",
+        "http://localhost:3000/productos/ficha/lonas",
+        "http://localhost:3000/productos/ficha/banners",
+        "http://localhost:3000/productos/ficha/vinilos",
+        "http://localhost:3000/productos/ficha/microperforados",
+        "http://localhost:3000/productos/ficha/backlite",
+        "http://localhost:3000/productos/ficha/marquesinas",
+        "http://localhost:3000/productos/ficha/vidrieras",
+        "http://localhost:3000/productos/ficha/ploteo-vehicular",
+        "http://localhost:3000/productos/ficha/stands-y-carteleria"
+      ]
+    },
+    {
+      "option": "a",
+      "mainY": 168.40625,
+      "width": 1440,
+      "overflow": false,
+      "firstCardY": 533.09375,
+      "firstPhotoY": 534.09375,
+      "cards": 9,
+      "uniqueProducts": 9,
+      "cardLinks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "brokenImages": [],
+      "fonts": [],
+      "linkTargets": [
+        "http://localhost:3000/productos/indumentaria",
+        "http://localhost:3000/productos/merchandising",
+        "http://localhost:3000/productos/grafica",
+        "#listado-completo",
+        "http://localhost:3000/productos/indumentaria",
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/merchandising",
+        "http://localhost:3000/productos/ficha/botineros",
+        "http://localhost:3000/productos/ficha/banderas",
+        "http://localhost:3000/productos/ficha/regalos-empresariales",
+        "http://localhost:3000/productos/grafica",
+        "http://localhost:3000/productos/ficha/banners",
+        "http://localhost:3000/productos/ficha/vidrieras",
+        "http://localhost:3000/productos/ficha/marquesinas",
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/ficha/gorras",
+        "http://localhost:3000/productos/ficha/tazas",
+        "http://localhost:3000/productos/ficha/buzos-y-hoodies",
+        "http://localhost:3000/productos/ficha/llaveros",
+        "http://localhost:3000/productos/ficha/neceseres",
+        "http://localhost:3000/productos/ficha/botineros",
+        "http://localhost:3000/productos/ficha/mochilas",
+        "http://localhost:3000/productos/ficha/toallones",
+        "http://localhost:3000/productos/ficha/banderas-deportivas",
+        "http://localhost:3000/productos/ficha/banderas",
+        "http://localhost:3000/productos/ficha/regalos-empresariales",
+        "http://localhost:3000/productos/ficha/lonas",
+        "http://localhost:3000/productos/ficha/banners",
+        "http://localhost:3000/productos/ficha/vinilos",
+        "http://localhost:3000/productos/ficha/microperforados",
+        "http://localhost:3000/productos/ficha/backlite",
+        "http://localhost:3000/productos/ficha/marquesinas",
+        "http://localhost:3000/productos/ficha/vidrieras",
+        "http://localhost:3000/productos/ficha/ploteo-vehicular",
+        "http://localhost:3000/productos/ficha/stands-y-carteleria"
+      ]
+    },
+    {
+      "option": "b",
+      "mainY": 214.40625,
+      "width": 390,
+      "overflow": false,
+      "firstCardY": 1190.96875,
+      "firstPhotoY": 428.296875,
+      "cards": 23,
+      "uniqueProducts": 23,
+      "cardLinks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "brokenImages": [],
+      "fonts": [],
+      "linkTargets": [
+        "#grupo-indumentaria",
+        "http://localhost:3000/productos/indumentaria",
+        "#grupo-merchandising",
+        "http://localhost:3000/productos/merchandising",
+        "#grupo-grafica",
+        "http://localhost:3000/productos/grafica",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/productos/indumentaria",
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/merchandising",
+        "http://localhost:3000/productos/ficha/gorras",
+        "http://localhost:3000/productos/ficha/tazas",
+        "http://localhost:3000/productos/ficha/buzos-y-hoodies",
+        "http://localhost:3000/productos/ficha/llaveros",
+        "http://localhost:3000/productos/ficha/neceseres",
+        "http://localhost:3000/productos/ficha/botineros",
+        "http://localhost:3000/productos/ficha/mochilas",
+        "http://localhost:3000/productos/ficha/toallones",
+        "http://localhost:3000/productos/ficha/banderas-deportivas",
+        "http://localhost:3000/productos/ficha/banderas",
+        "http://localhost:3000/productos/ficha/regalos-empresariales",
+        "http://localhost:3000/productos/grafica",
+        "http://localhost:3000/productos/ficha/lonas",
+        "http://localhost:3000/productos/ficha/banners",
+        "http://localhost:3000/productos/ficha/vinilos",
+        "http://localhost:3000/productos/ficha/microperforados",
+        "http://localhost:3000/productos/ficha/backlite",
+        "http://localhost:3000/productos/ficha/marquesinas",
+        "http://localhost:3000/productos/ficha/vidrieras",
+        "http://localhost:3000/productos/ficha/ploteo-vehicular",
+        "http://localhost:3000/productos/ficha/stands-y-carteleria"
+      ]
+    },
+    {
+      "option": "b",
+      "mainY": 168.40625,
+      "width": 768,
+      "overflow": false,
+      "firstCardY": 860.703125,
+      "firstPhotoY": 368.71875,
+      "cards": 23,
+      "uniqueProducts": 23,
+      "cardLinks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "brokenImages": [],
+      "fonts": [],
+      "linkTargets": [
+        "#grupo-indumentaria",
+        "http://localhost:3000/productos/indumentaria",
+        "#grupo-merchandising",
+        "http://localhost:3000/productos/merchandising",
+        "#grupo-grafica",
+        "http://localhost:3000/productos/grafica",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/productos/indumentaria",
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/merchandising",
+        "http://localhost:3000/productos/ficha/gorras",
+        "http://localhost:3000/productos/ficha/tazas",
+        "http://localhost:3000/productos/ficha/buzos-y-hoodies",
+        "http://localhost:3000/productos/ficha/llaveros",
+        "http://localhost:3000/productos/ficha/neceseres",
+        "http://localhost:3000/productos/ficha/botineros",
+        "http://localhost:3000/productos/ficha/mochilas",
+        "http://localhost:3000/productos/ficha/toallones",
+        "http://localhost:3000/productos/ficha/banderas-deportivas",
+        "http://localhost:3000/productos/ficha/banderas",
+        "http://localhost:3000/productos/ficha/regalos-empresariales",
+        "http://localhost:3000/productos/grafica",
+        "http://localhost:3000/productos/ficha/lonas",
+        "http://localhost:3000/productos/ficha/banners",
+        "http://localhost:3000/productos/ficha/vinilos",
+        "http://localhost:3000/productos/ficha/microperforados",
+        "http://localhost:3000/productos/ficha/backlite",
+        "http://localhost:3000/productos/ficha/marquesinas",
+        "http://localhost:3000/productos/ficha/vidrieras",
+        "http://localhost:3000/productos/ficha/ploteo-vehicular",
+        "http://localhost:3000/productos/ficha/stands-y-carteleria"
+      ]
+    },
+    {
+      "option": "b",
+      "mainY": 168.40625,
+      "width": 1440,
+      "overflow": false,
+      "firstCardY": 983.40625,
+      "firstPhotoY": 395.59375,
+      "cards": 23,
+      "uniqueProducts": 23,
+      "cardLinks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "brokenImages": [],
+      "fonts": [],
+      "linkTargets": [
+        "#grupo-indumentaria",
+        "http://localhost:3000/productos/indumentaria",
+        "#grupo-merchandising",
+        "http://localhost:3000/productos/merchandising",
+        "#grupo-grafica",
+        "http://localhost:3000/productos/grafica",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/productos/indumentaria",
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/merchandising",
+        "http://localhost:3000/productos/ficha/gorras",
+        "http://localhost:3000/productos/ficha/tazas",
+        "http://localhost:3000/productos/ficha/buzos-y-hoodies",
+        "http://localhost:3000/productos/ficha/llaveros",
+        "http://localhost:3000/productos/ficha/neceseres",
+        "http://localhost:3000/productos/ficha/botineros",
+        "http://localhost:3000/productos/ficha/mochilas",
+        "http://localhost:3000/productos/ficha/toallones",
+        "http://localhost:3000/productos/ficha/banderas-deportivas",
+        "http://localhost:3000/productos/ficha/banderas",
+        "http://localhost:3000/productos/ficha/regalos-empresariales",
+        "http://localhost:3000/productos/grafica",
+        "http://localhost:3000/productos/ficha/lonas",
+        "http://localhost:3000/productos/ficha/banners",
+        "http://localhost:3000/productos/ficha/vinilos",
+        "http://localhost:3000/productos/ficha/microperforados",
+        "http://localhost:3000/productos/ficha/backlite",
+        "http://localhost:3000/productos/ficha/marquesinas",
+        "http://localhost:3000/productos/ficha/vidrieras",
+        "http://localhost:3000/productos/ficha/ploteo-vehicular",
+        "http://localhost:3000/productos/ficha/stands-y-carteleria"
+      ]
+    },
+    {
+      "option": "c",
+      "mainY": 214.40625,
+      "width": 390,
+      "overflow": false,
+      "firstCardY": 578.296875,
+      "firstPhotoY": 579.296875,
+      "cards": 23,
+      "uniqueProducts": 23,
+      "cardLinks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "brokenImages": [],
+      "fonts": [],
+      "linkTargets": [
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/gorras",
+        "http://localhost:3000/productos/ficha/tazas",
+        "http://localhost:3000/productos/ficha/buzos-y-hoodies",
+        "http://localhost:3000/productos/ficha/llaveros",
+        "http://localhost:3000/productos/ficha/neceseres",
+        "http://localhost:3000/productos/ficha/botineros",
+        "http://localhost:3000/productos/ficha/mochilas",
+        "http://localhost:3000/productos/ficha/toallones",
+        "http://localhost:3000/productos/ficha/banderas-deportivas",
+        "http://localhost:3000/productos/ficha/lonas",
+        "http://localhost:3000/productos/ficha/banners",
+        "http://localhost:3000/productos/ficha/vinilos",
+        "http://localhost:3000/productos/ficha/microperforados",
+        "http://localhost:3000/productos/ficha/backlite",
+        "http://localhost:3000/productos/ficha/marquesinas",
+        "http://localhost:3000/productos/ficha/vidrieras",
+        "http://localhost:3000/productos/ficha/ploteo-vehicular",
+        "http://localhost:3000/productos/ficha/stands-y-carteleria",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/ficha/banderas",
+        "http://localhost:3000/productos/ficha/regalos-empresariales",
+        "http://localhost:3000/productos/indumentaria",
+        "http://localhost:3000/productos/merchandising",
+        "http://localhost:3000/productos/grafica",
+        "#listado-completo",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada"
+      ]
+    },
+    {
+      "option": "c",
+      "mainY": 168.40625,
+      "width": 768,
+      "overflow": false,
+      "firstCardY": 466.71875,
+      "firstPhotoY": 467.71875,
+      "cards": 23,
+      "uniqueProducts": 23,
+      "cardLinks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "brokenImages": [],
+      "fonts": [],
+      "linkTargets": [
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/gorras",
+        "http://localhost:3000/productos/ficha/tazas",
+        "http://localhost:3000/productos/ficha/buzos-y-hoodies",
+        "http://localhost:3000/productos/ficha/llaveros",
+        "http://localhost:3000/productos/ficha/neceseres",
+        "http://localhost:3000/productos/ficha/botineros",
+        "http://localhost:3000/productos/ficha/mochilas",
+        "http://localhost:3000/productos/ficha/toallones",
+        "http://localhost:3000/productos/ficha/banderas-deportivas",
+        "http://localhost:3000/productos/ficha/lonas",
+        "http://localhost:3000/productos/ficha/banners",
+        "http://localhost:3000/productos/ficha/vinilos",
+        "http://localhost:3000/productos/ficha/microperforados",
+        "http://localhost:3000/productos/ficha/backlite",
+        "http://localhost:3000/productos/ficha/marquesinas",
+        "http://localhost:3000/productos/ficha/vidrieras",
+        "http://localhost:3000/productos/ficha/ploteo-vehicular",
+        "http://localhost:3000/productos/ficha/stands-y-carteleria",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/ficha/banderas",
+        "http://localhost:3000/productos/ficha/regalos-empresariales",
+        "http://localhost:3000/productos/indumentaria",
+        "http://localhost:3000/productos/merchandising",
+        "http://localhost:3000/productos/grafica",
+        "#listado-completo",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada"
+      ]
+    },
+    {
+      "option": "c",
+      "mainY": 168.40625,
+      "width": 1440,
+      "overflow": false,
+      "firstCardY": 493.59375,
+      "firstPhotoY": 494.59375,
+      "cards": 23,
+      "uniqueProducts": 23,
+      "cardLinks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "brokenImages": [],
+      "fonts": [],
+      "linkTargets": [
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/gorras",
+        "http://localhost:3000/productos/ficha/tazas",
+        "http://localhost:3000/productos/ficha/buzos-y-hoodies",
+        "http://localhost:3000/productos/ficha/llaveros",
+        "http://localhost:3000/productos/ficha/neceseres",
+        "http://localhost:3000/productos/ficha/botineros",
+        "http://localhost:3000/productos/ficha/mochilas",
+        "http://localhost:3000/productos/ficha/toallones",
+        "http://localhost:3000/productos/ficha/banderas-deportivas",
+        "http://localhost:3000/productos/ficha/lonas",
+        "http://localhost:3000/productos/ficha/banners",
+        "http://localhost:3000/productos/ficha/vinilos",
+        "http://localhost:3000/productos/ficha/microperforados",
+        "http://localhost:3000/productos/ficha/backlite",
+        "http://localhost:3000/productos/ficha/marquesinas",
+        "http://localhost:3000/productos/ficha/vidrieras",
+        "http://localhost:3000/productos/ficha/ploteo-vehicular",
+        "http://localhost:3000/productos/ficha/stands-y-carteleria",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/ficha/banderas",
+        "http://localhost:3000/productos/ficha/regalos-empresariales",
+        "http://localhost:3000/productos/indumentaria",
+        "http://localhost:3000/productos/merchandising",
+        "http://localhost:3000/productos/grafica",
+        "#listado-completo",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "Foco del enlace Ver ficha actual",
+      "outline": "solid",
+      "offset": "4px",
+      "height": 44
+    },
+    {
+      "name": "Filtros 23/3/11/9, Enter, foco visible y clic en foto hacia Tazas real",
+      "result": "correcto"
+    }
+  ],
+  "routes": [
+    {
+      "href": "/productos",
+      "status": 200
+    },
+    {
+      "href": "/contacto",
+      "status": 200
+    },
+    {
+      "href": "/productos/indumentaria/remeras-personalizadas",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/gorras",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/tazas",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/buzos-y-hoodies",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/llaveros",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/neceseres",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/botineros",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/mochilas",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/toallones",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/banderas-deportivas",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/lonas",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/banners",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/vinilos",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/microperforados",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/backlite",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/marquesinas",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/vidrieras",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/ploteo-vehicular",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/stands-y-carteleria",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/camperas",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/conjuntos-deportivos",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/banderas",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/regalos-empresariales",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/egresados",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/deportiva",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/empresarial",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/bandas",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/personalizada",
+      "status": 200
+    },
+    {
+      "href": "/productos/indumentaria",
+      "status": 200
+    },
+    {
+      "href": "/productos/merchandising",
+      "status": 200
+    },
+    {
+      "href": "/productos/grafica",
+      "status": 200
+    }
+  ],
+  "errors": []
+}

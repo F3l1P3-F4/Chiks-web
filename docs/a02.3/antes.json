@@ -1,0 +1,4391 @@
+{
+  "views": [
+    {
+      "width": 320,
+      "category": "indumentaria",
+      "mosaic": "<nav id=\"categories\" class=\"mosaics\" aria-label=\"Elegí una categoría del catálogo\"><button class=\"mosaic\" type=\"button\" data-category=\"indumentaria\" aria-pressed=\"true\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/productos/indumentaria-corporativa.webp\" alt=\"\" style=\"object-position:80% 50%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/indumentaria-clubes.webp\" alt=\"\" style=\"object-position:55% 38%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m8 5 5-2c2 4 12 4 14 0l5 2 7 8-6 5-3-4v23H10V14l-3 4-6-5 7-8Z\"></path></svg></span><span class=\"category-name\">Indumentaria</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"merchandising\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/optimizadas/merchandising.webp\" alt=\"\" style=\"object-position:54% 28%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/gorras-personalizadas.webp\" alt=\"\" style=\"object-position:50% 52%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 8h25v23c0 5-5 8-12 8S5 36 5 31V8Z\"></path><path d=\"M30 12h4c9 0 9 14 0 14h-4M4 40h28\"></path></svg></span><span class=\"category-name\">Merchandising</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"grafica\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/trabajos/trabajo-03-stand.webp\" alt=\"\" style=\"object-position:80% 56%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/optimizadas/vidriera.webp\" alt=\"\" style=\"object-position:34% 25%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3 13 18-9 18 9-18 9-18-9ZM3 22l18 9 18-9M3 31l18 9 18-9\"></path></svg></span><span class=\"category-name\">Gráfica</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button></nav>",
+      "mosaicBoxes": [
+        {
+          "x": 16,
+          "y": 189.5625,
+          "w": 273,
+          "h": 88
+        },
+        {
+          "x": 16,
+          "y": 286.5625,
+          "w": 273,
+          "h": 88
+        },
+        {
+          "x": 16,
+          "y": 383.5625,
+          "w": 273,
+          "h": 88
+        }
+      ],
+      "products": [
+        {
+          "id": "remeras-personalizadas",
+          "href": "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+          "title": "Remeras Personalizadas",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 709.90625,
+            "w": 235,
+            "h": 114.984375
+          },
+          "thumb": {
+            "x": 46,
+            "y": 737.390625,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "camperas",
+          "href": "http://localhost:3000/productos/ficha/camperas",
+          "title": "Camperas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 834.890625,
+            "w": 235,
+            "h": 98.1875
+          },
+          "thumb": {
+            "x": 46,
+            "y": 853.984375,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "href": "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+          "title": "Conjuntos Deportivos",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 943.078125,
+            "w": 235,
+            "h": 98.1875
+          },
+          "thumb": {
+            "x": 46,
+            "y": 962.171875,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        }
+      ],
+      "brokenImages": 0,
+      "overflow": false,
+      "expected": [
+        {
+          "id": "remeras-personalizadas",
+          "title": "Remeras Personalizadas",
+          "href": "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+          "photo": true
+        },
+        {
+          "id": "camperas",
+          "title": "Camperas",
+          "href": "http://localhost:3000/productos/ficha/camperas",
+          "photo": false
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "title": "Conjuntos Deportivos",
+          "href": "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+          "photo": false
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "category": "merchandising",
+      "mosaic": "<nav id=\"categories\" class=\"mosaics\" aria-label=\"Elegí una categoría del catálogo\"><button class=\"mosaic\" type=\"button\" data-category=\"indumentaria\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/productos/indumentaria-corporativa.webp\" alt=\"\" style=\"object-position:80% 50%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/indumentaria-clubes.webp\" alt=\"\" style=\"object-position:55% 38%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m8 5 5-2c2 4 12 4 14 0l5 2 7 8-6 5-3-4v23H10V14l-3 4-6-5 7-8Z\"></path></svg></span><span class=\"category-name\">Indumentaria</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"merchandising\" aria-pressed=\"true\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/optimizadas/merchandising.webp\" alt=\"\" style=\"object-position:54% 28%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/gorras-personalizadas.webp\" alt=\"\" style=\"object-position:50% 52%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 8h25v23c0 5-5 8-12 8S5 36 5 31V8Z\"></path><path d=\"M30 12h4c9 0 9 14 0 14h-4M4 40h28\"></path></svg></span><span class=\"category-name\">Merchandising</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"grafica\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/trabajos/trabajo-03-stand.webp\" alt=\"\" style=\"object-position:80% 56%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/optimizadas/vidriera.webp\" alt=\"\" style=\"object-position:34% 25%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3 13 18-9 18 9-18 9-18-9ZM3 22l18 9 18-9M3 31l18 9 18-9\"></path></svg></span><span class=\"category-name\">Gráfica</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button></nav>",
+      "mosaicBoxes": [
+        {
+          "x": 16,
+          "y": 189.5625,
+          "w": 273,
+          "h": 88
+        },
+        {
+          "x": 16,
+          "y": 286.5625,
+          "w": 273,
+          "h": 88
+        },
+        {
+          "x": 16,
+          "y": 383.5625,
+          "w": 273,
+          "h": 88
+        }
+      ],
+      "products": [
+        {
+          "id": "gorras",
+          "href": "http://localhost:3000/productos/ficha/gorras",
+          "title": "Gorras",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 691.90625,
+            "w": 235,
+            "h": 114.984375
+          },
+          "thumb": {
+            "x": 46,
+            "y": 719.390625,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "tazas",
+          "href": "http://localhost:3000/productos/ficha/tazas",
+          "title": "Tazas",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 816.890625,
+            "w": 235,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 834.890625,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "href": "http://localhost:3000/productos/ficha/buzos-y-hoodies",
+          "title": "Buzos y Hoodies",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 922.890625,
+            "w": 235,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 940.890625,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "llaveros",
+          "href": "http://localhost:3000/productos/ficha/llaveros",
+          "title": "Llaveros",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 1028.890625,
+            "w": 235,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 1046.890625,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "neceseres",
+          "href": "http://localhost:3000/productos/ficha/neceseres",
+          "title": "Neceseres",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 1134.890625,
+            "w": 235,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 1152.890625,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "banderas",
+          "href": "http://localhost:3000/productos/ficha/banderas",
+          "title": "Banderas",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 1240.890625,
+            "w": 235,
+            "h": 99.890625
+          },
+          "thumb": {
+            "x": 46,
+            "y": 1260.828125,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "regalos-empresariales",
+          "href": "http://localhost:3000/productos/ficha/regalos-empresariales",
+          "title": "Regalos Empresariales",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 1350.78125,
+            "w": 235,
+            "h": 114.984375
+          },
+          "thumb": {
+            "x": 46,
+            "y": 1378.265625,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "botineros",
+          "href": "http://localhost:3000/productos/ficha/botineros",
+          "title": "Botineros",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 1475.765625,
+            "w": 235,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 1493.765625,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "mochilas",
+          "href": "http://localhost:3000/productos/ficha/mochilas",
+          "title": "Mochilas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 1581.765625,
+            "w": 235,
+            "h": 98.1875
+          },
+          "thumb": {
+            "x": 46,
+            "y": 1600.859375,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "toallones",
+          "href": "http://localhost:3000/productos/ficha/toallones",
+          "title": "Toallones",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 1689.953125,
+            "w": 235,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 1707.953125,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "banderas-deportivas",
+          "href": "http://localhost:3000/productos/ficha/banderas-deportivas",
+          "title": "Banderas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 1795.953125,
+            "w": 235,
+            "h": 99.890625
+          },
+          "thumb": {
+            "x": 46,
+            "y": 1815.890625,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        }
+      ],
+      "brokenImages": 0,
+      "overflow": false,
+      "expected": [
+        {
+          "id": "gorras",
+          "title": "Gorras",
+          "href": "http://localhost:3000/productos/ficha/gorras",
+          "photo": true
+        },
+        {
+          "id": "tazas",
+          "title": "Tazas",
+          "href": "http://localhost:3000/productos/ficha/tazas",
+          "photo": true
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "title": "Buzos y Hoodies",
+          "href": "http://localhost:3000/productos/ficha/buzos-y-hoodies",
+          "photo": false
+        },
+        {
+          "id": "llaveros",
+          "title": "Llaveros",
+          "href": "http://localhost:3000/productos/ficha/llaveros",
+          "photo": false
+        },
+        {
+          "id": "neceseres",
+          "title": "Neceseres",
+          "href": "http://localhost:3000/productos/ficha/neceseres",
+          "photo": false
+        },
+        {
+          "id": "banderas",
+          "title": "Banderas",
+          "href": "http://localhost:3000/productos/ficha/banderas",
+          "photo": true
+        },
+        {
+          "id": "regalos-empresariales",
+          "title": "Regalos Empresariales",
+          "href": "http://localhost:3000/productos/ficha/regalos-empresariales",
+          "photo": false
+        },
+        {
+          "id": "botineros",
+          "title": "Botineros",
+          "href": "http://localhost:3000/productos/ficha/botineros",
+          "photo": false
+        },
+        {
+          "id": "mochilas",
+          "title": "Mochilas",
+          "href": "http://localhost:3000/productos/ficha/mochilas",
+          "photo": false
+        },
+        {
+          "id": "toallones",
+          "title": "Toallones",
+          "href": "http://localhost:3000/productos/ficha/toallones",
+          "photo": false
+        },
+        {
+          "id": "banderas-deportivas",
+          "title": "Banderas",
+          "href": "http://localhost:3000/productos/ficha/banderas-deportivas",
+          "photo": false
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "category": "grafica",
+      "mosaic": "<nav id=\"categories\" class=\"mosaics\" aria-label=\"Elegí una categoría del catálogo\"><button class=\"mosaic\" type=\"button\" data-category=\"indumentaria\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/productos/indumentaria-corporativa.webp\" alt=\"\" style=\"object-position:80% 50%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/indumentaria-clubes.webp\" alt=\"\" style=\"object-position:55% 38%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m8 5 5-2c2 4 12 4 14 0l5 2 7 8-6 5-3-4v23H10V14l-3 4-6-5 7-8Z\"></path></svg></span><span class=\"category-name\">Indumentaria</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"merchandising\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/optimizadas/merchandising.webp\" alt=\"\" style=\"object-position:54% 28%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/gorras-personalizadas.webp\" alt=\"\" style=\"object-position:50% 52%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 8h25v23c0 5-5 8-12 8S5 36 5 31V8Z\"></path><path d=\"M30 12h4c9 0 9 14 0 14h-4M4 40h28\"></path></svg></span><span class=\"category-name\">Merchandising</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"grafica\" aria-pressed=\"true\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/trabajos/trabajo-03-stand.webp\" alt=\"\" style=\"object-position:80% 56%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/optimizadas/vidriera.webp\" alt=\"\" style=\"object-position:34% 25%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3 13 18-9 18 9-18 9-18-9ZM3 22l18 9 18-9M3 31l18 9 18-9\"></path></svg></span><span class=\"category-name\">Gráfica</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button></nav>",
+      "mosaicBoxes": [
+        {
+          "x": 16,
+          "y": 189.5625,
+          "w": 273,
+          "h": 88
+        },
+        {
+          "x": 16,
+          "y": 286.5625,
+          "w": 273,
+          "h": 88
+        },
+        {
+          "x": 16,
+          "y": 383.5625,
+          "w": 273,
+          "h": 88
+        }
+      ],
+      "products": [
+        {
+          "id": "lonas",
+          "href": "http://localhost:3000/productos/ficha/lonas",
+          "title": "Lonas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 709.90625,
+            "w": 235,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 727.90625,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "banners",
+          "href": "http://localhost:3000/productos/ficha/banners",
+          "title": "Banners",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 815.90625,
+            "w": 235,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 833.90625,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "vinilos",
+          "href": "http://localhost:3000/productos/ficha/vinilos",
+          "title": "Vinilos",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 921.90625,
+            "w": 235,
+            "h": 98.1875
+          },
+          "thumb": {
+            "x": 46,
+            "y": 941,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "microperforados",
+          "href": "http://localhost:3000/productos/ficha/microperforados",
+          "title": "Microperforados",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 1030.09375,
+            "w": 235,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 1048.09375,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "backlite",
+          "href": "http://localhost:3000/productos/ficha/backlite",
+          "title": "Backlite",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 1136.09375,
+            "w": 235,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 1154.09375,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "marquesinas",
+          "href": "http://localhost:3000/productos/ficha/marquesinas",
+          "title": "Marquesinas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 1242.09375,
+            "w": 235,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 1260.09375,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "vidrieras",
+          "href": "http://localhost:3000/productos/ficha/vidrieras",
+          "title": "Vidrieras",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 1348.09375,
+            "w": 235,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 1366.09375,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "ploteo-vehicular",
+          "href": "http://localhost:3000/productos/ficha/ploteo-vehicular",
+          "title": "Ploteo Vehicular",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 1454.09375,
+            "w": 235,
+            "h": 98.1875
+          },
+          "thumb": {
+            "x": 46,
+            "y": 1473.1875,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "stands-y-carteleria",
+          "href": "http://localhost:3000/productos/ficha/stands-y-carteleria",
+          "title": "Stands y Cartelería",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 1562.28125,
+            "w": 235,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 1580.28125,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        }
+      ],
+      "brokenImages": 0,
+      "overflow": false,
+      "expected": [
+        {
+          "id": "lonas",
+          "title": "Lonas",
+          "href": "http://localhost:3000/productos/ficha/lonas",
+          "photo": false
+        },
+        {
+          "id": "banners",
+          "title": "Banners",
+          "href": "http://localhost:3000/productos/ficha/banners",
+          "photo": false
+        },
+        {
+          "id": "vinilos",
+          "title": "Vinilos",
+          "href": "http://localhost:3000/productos/ficha/vinilos",
+          "photo": false
+        },
+        {
+          "id": "microperforados",
+          "title": "Microperforados",
+          "href": "http://localhost:3000/productos/ficha/microperforados",
+          "photo": false
+        },
+        {
+          "id": "backlite",
+          "title": "Backlite",
+          "href": "http://localhost:3000/productos/ficha/backlite",
+          "photo": false
+        },
+        {
+          "id": "marquesinas",
+          "title": "Marquesinas",
+          "href": "http://localhost:3000/productos/ficha/marquesinas",
+          "photo": false
+        },
+        {
+          "id": "vidrieras",
+          "title": "Vidrieras",
+          "href": "http://localhost:3000/productos/ficha/vidrieras",
+          "photo": true
+        },
+        {
+          "id": "ploteo-vehicular",
+          "title": "Ploteo Vehicular",
+          "href": "http://localhost:3000/productos/ficha/ploteo-vehicular",
+          "photo": true
+        },
+        {
+          "id": "stands-y-carteleria",
+          "title": "Stands y Cartelería",
+          "href": "http://localhost:3000/productos/ficha/stands-y-carteleria",
+          "photo": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "category": "indumentaria",
+      "mosaic": "<nav id=\"categories\" class=\"mosaics\" aria-label=\"Elegí una categoría del catálogo\"><button class=\"mosaic\" type=\"button\" data-category=\"indumentaria\" aria-pressed=\"true\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/productos/indumentaria-corporativa.webp\" alt=\"\" style=\"object-position:80% 50%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/indumentaria-clubes.webp\" alt=\"\" style=\"object-position:55% 38%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m8 5 5-2c2 4 12 4 14 0l5 2 7 8-6 5-3-4v23H10V14l-3 4-6-5 7-8Z\"></path></svg></span><span class=\"category-name\">Indumentaria</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"merchandising\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/optimizadas/merchandising.webp\" alt=\"\" style=\"object-position:54% 28%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/gorras-personalizadas.webp\" alt=\"\" style=\"object-position:50% 52%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 8h25v23c0 5-5 8-12 8S5 36 5 31V8Z\"></path><path d=\"M30 12h4c9 0 9 14 0 14h-4M4 40h28\"></path></svg></span><span class=\"category-name\">Merchandising</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"grafica\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/trabajos/trabajo-03-stand.webp\" alt=\"\" style=\"object-position:80% 56%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/optimizadas/vidriera.webp\" alt=\"\" style=\"object-position:34% 25%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3 13 18-9 18 9-18 9-18-9ZM3 22l18 9 18-9M3 31l18 9 18-9\"></path></svg></span><span class=\"category-name\">Gráfica</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button></nav>",
+      "mosaicBoxes": [
+        {
+          "x": 16,
+          "y": 173.625,
+          "w": 343,
+          "h": 88
+        },
+        {
+          "x": 16,
+          "y": 270.625,
+          "w": 343,
+          "h": 88
+        },
+        {
+          "x": 16,
+          "y": 367.625,
+          "w": 343,
+          "h": 88
+        }
+      ],
+      "products": [
+        {
+          "id": "remeras-personalizadas",
+          "href": "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+          "title": "Remeras Personalizadas",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 659.453125,
+            "w": 305,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 677.453125,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "camperas",
+          "href": "http://localhost:3000/productos/ficha/camperas",
+          "title": "Camperas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 765.453125,
+            "w": 305,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 783.453125,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "href": "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+          "title": "Conjuntos Deportivos",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 871.453125,
+            "w": 305,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 889.453125,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        }
+      ],
+      "brokenImages": 0,
+      "overflow": false,
+      "expected": [
+        {
+          "id": "remeras-personalizadas",
+          "title": "Remeras Personalizadas",
+          "href": "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+          "photo": true
+        },
+        {
+          "id": "camperas",
+          "title": "Camperas",
+          "href": "http://localhost:3000/productos/ficha/camperas",
+          "photo": false
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "title": "Conjuntos Deportivos",
+          "href": "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+          "photo": false
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "category": "merchandising",
+      "mosaic": "<nav id=\"categories\" class=\"mosaics\" aria-label=\"Elegí una categoría del catálogo\"><button class=\"mosaic\" type=\"button\" data-category=\"indumentaria\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/productos/indumentaria-corporativa.webp\" alt=\"\" style=\"object-position:80% 50%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/indumentaria-clubes.webp\" alt=\"\" style=\"object-position:55% 38%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m8 5 5-2c2 4 12 4 14 0l5 2 7 8-6 5-3-4v23H10V14l-3 4-6-5 7-8Z\"></path></svg></span><span class=\"category-name\">Indumentaria</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"merchandising\" aria-pressed=\"true\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/optimizadas/merchandising.webp\" alt=\"\" style=\"object-position:54% 28%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/gorras-personalizadas.webp\" alt=\"\" style=\"object-position:50% 52%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 8h25v23c0 5-5 8-12 8S5 36 5 31V8Z\"></path><path d=\"M30 12h4c9 0 9 14 0 14h-4M4 40h28\"></path></svg></span><span class=\"category-name\">Merchandising</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"grafica\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/trabajos/trabajo-03-stand.webp\" alt=\"\" style=\"object-position:80% 56%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/optimizadas/vidriera.webp\" alt=\"\" style=\"object-position:34% 25%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3 13 18-9 18 9-18 9-18-9ZM3 22l18 9 18-9M3 31l18 9 18-9\"></path></svg></span><span class=\"category-name\">Gráfica</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button></nav>",
+      "mosaicBoxes": [
+        {
+          "x": 16,
+          "y": 173.625,
+          "w": 343,
+          "h": 88
+        },
+        {
+          "x": 16,
+          "y": 270.625,
+          "w": 343,
+          "h": 88
+        },
+        {
+          "x": 16,
+          "y": 367.625,
+          "w": 343,
+          "h": 88
+        }
+      ],
+      "products": [
+        {
+          "id": "gorras",
+          "href": "http://localhost:3000/productos/ficha/gorras",
+          "title": "Gorras",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 659.453125,
+            "w": 305,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 677.453125,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "tazas",
+          "href": "http://localhost:3000/productos/ficha/tazas",
+          "title": "Tazas",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 765.453125,
+            "w": 305,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 783.453125,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "href": "http://localhost:3000/productos/ficha/buzos-y-hoodies",
+          "title": "Buzos y Hoodies",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 871.453125,
+            "w": 305,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 889.453125,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "llaveros",
+          "href": "http://localhost:3000/productos/ficha/llaveros",
+          "title": "Llaveros",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 977.453125,
+            "w": 305,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 995.453125,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "neceseres",
+          "href": "http://localhost:3000/productos/ficha/neceseres",
+          "title": "Neceseres",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 1083.453125,
+            "w": 305,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 1101.453125,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "banderas",
+          "href": "http://localhost:3000/productos/ficha/banderas",
+          "title": "Banderas",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 1189.453125,
+            "w": 305,
+            "h": 99.890625
+          },
+          "thumb": {
+            "x": 46,
+            "y": 1209.390625,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "regalos-empresariales",
+          "href": "http://localhost:3000/productos/ficha/regalos-empresariales",
+          "title": "Regalos Empresariales",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 1299.34375,
+            "w": 305,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 1317.34375,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "botineros",
+          "href": "http://localhost:3000/productos/ficha/botineros",
+          "title": "Botineros",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 1405.34375,
+            "w": 305,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 1423.34375,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "mochilas",
+          "href": "http://localhost:3000/productos/ficha/mochilas",
+          "title": "Mochilas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 1511.34375,
+            "w": 305,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 1529.34375,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "toallones",
+          "href": "http://localhost:3000/productos/ficha/toallones",
+          "title": "Toallones",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 1617.34375,
+            "w": 305,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 1635.34375,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "banderas-deportivas",
+          "href": "http://localhost:3000/productos/ficha/banderas-deportivas",
+          "title": "Banderas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 1723.34375,
+            "w": 305,
+            "h": 99.890625
+          },
+          "thumb": {
+            "x": 46,
+            "y": 1743.28125,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        }
+      ],
+      "brokenImages": 0,
+      "overflow": false,
+      "expected": [
+        {
+          "id": "gorras",
+          "title": "Gorras",
+          "href": "http://localhost:3000/productos/ficha/gorras",
+          "photo": true
+        },
+        {
+          "id": "tazas",
+          "title": "Tazas",
+          "href": "http://localhost:3000/productos/ficha/tazas",
+          "photo": true
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "title": "Buzos y Hoodies",
+          "href": "http://localhost:3000/productos/ficha/buzos-y-hoodies",
+          "photo": false
+        },
+        {
+          "id": "llaveros",
+          "title": "Llaveros",
+          "href": "http://localhost:3000/productos/ficha/llaveros",
+          "photo": false
+        },
+        {
+          "id": "neceseres",
+          "title": "Neceseres",
+          "href": "http://localhost:3000/productos/ficha/neceseres",
+          "photo": false
+        },
+        {
+          "id": "banderas",
+          "title": "Banderas",
+          "href": "http://localhost:3000/productos/ficha/banderas",
+          "photo": true
+        },
+        {
+          "id": "regalos-empresariales",
+          "title": "Regalos Empresariales",
+          "href": "http://localhost:3000/productos/ficha/regalos-empresariales",
+          "photo": false
+        },
+        {
+          "id": "botineros",
+          "title": "Botineros",
+          "href": "http://localhost:3000/productos/ficha/botineros",
+          "photo": false
+        },
+        {
+          "id": "mochilas",
+          "title": "Mochilas",
+          "href": "http://localhost:3000/productos/ficha/mochilas",
+          "photo": false
+        },
+        {
+          "id": "toallones",
+          "title": "Toallones",
+          "href": "http://localhost:3000/productos/ficha/toallones",
+          "photo": false
+        },
+        {
+          "id": "banderas-deportivas",
+          "title": "Banderas",
+          "href": "http://localhost:3000/productos/ficha/banderas-deportivas",
+          "photo": false
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "category": "grafica",
+      "mosaic": "<nav id=\"categories\" class=\"mosaics\" aria-label=\"Elegí una categoría del catálogo\"><button class=\"mosaic\" type=\"button\" data-category=\"indumentaria\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/productos/indumentaria-corporativa.webp\" alt=\"\" style=\"object-position:80% 50%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/indumentaria-clubes.webp\" alt=\"\" style=\"object-position:55% 38%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m8 5 5-2c2 4 12 4 14 0l5 2 7 8-6 5-3-4v23H10V14l-3 4-6-5 7-8Z\"></path></svg></span><span class=\"category-name\">Indumentaria</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"merchandising\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/optimizadas/merchandising.webp\" alt=\"\" style=\"object-position:54% 28%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/gorras-personalizadas.webp\" alt=\"\" style=\"object-position:50% 52%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 8h25v23c0 5-5 8-12 8S5 36 5 31V8Z\"></path><path d=\"M30 12h4c9 0 9 14 0 14h-4M4 40h28\"></path></svg></span><span class=\"category-name\">Merchandising</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"grafica\" aria-pressed=\"true\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/trabajos/trabajo-03-stand.webp\" alt=\"\" style=\"object-position:80% 56%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/optimizadas/vidriera.webp\" alt=\"\" style=\"object-position:34% 25%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3 13 18-9 18 9-18 9-18-9ZM3 22l18 9 18-9M3 31l18 9 18-9\"></path></svg></span><span class=\"category-name\">Gráfica</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button></nav>",
+      "mosaicBoxes": [
+        {
+          "x": 16,
+          "y": 173.625,
+          "w": 343,
+          "h": 88
+        },
+        {
+          "x": 16,
+          "y": 270.625,
+          "w": 343,
+          "h": 88
+        },
+        {
+          "x": 16,
+          "y": 367.625,
+          "w": 343,
+          "h": 88
+        }
+      ],
+      "products": [
+        {
+          "id": "lonas",
+          "href": "http://localhost:3000/productos/ficha/lonas",
+          "title": "Lonas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 659.453125,
+            "w": 305,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 677.453125,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "banners",
+          "href": "http://localhost:3000/productos/ficha/banners",
+          "title": "Banners",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 765.453125,
+            "w": 305,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 783.453125,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "vinilos",
+          "href": "http://localhost:3000/productos/ficha/vinilos",
+          "title": "Vinilos",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 871.453125,
+            "w": 305,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 889.453125,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "microperforados",
+          "href": "http://localhost:3000/productos/ficha/microperforados",
+          "title": "Microperforados",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 977.453125,
+            "w": 305,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 995.453125,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "backlite",
+          "href": "http://localhost:3000/productos/ficha/backlite",
+          "title": "Backlite",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 1083.453125,
+            "w": 305,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 1101.453125,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "marquesinas",
+          "href": "http://localhost:3000/productos/ficha/marquesinas",
+          "title": "Marquesinas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 1189.453125,
+            "w": 305,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 1207.453125,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "vidrieras",
+          "href": "http://localhost:3000/productos/ficha/vidrieras",
+          "title": "Vidrieras",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 1295.453125,
+            "w": 305,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 1313.453125,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "ploteo-vehicular",
+          "href": "http://localhost:3000/productos/ficha/ploteo-vehicular",
+          "title": "Ploteo Vehicular",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 1401.453125,
+            "w": 305,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 1419.453125,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        },
+        {
+          "id": "stands-y-carteleria",
+          "href": "http://localhost:3000/productos/ficha/stands-y-carteleria",
+          "title": "Stands y Cartelería",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 35,
+            "y": 1507.453125,
+            "w": 305,
+            "h": 96
+          },
+          "thumb": {
+            "x": 46,
+            "y": 1525.453125,
+            "w": 54,
+            "h": 60
+          },
+          "titleFits": true
+        }
+      ],
+      "brokenImages": 0,
+      "overflow": false,
+      "expected": [
+        {
+          "id": "lonas",
+          "title": "Lonas",
+          "href": "http://localhost:3000/productos/ficha/lonas",
+          "photo": false
+        },
+        {
+          "id": "banners",
+          "title": "Banners",
+          "href": "http://localhost:3000/productos/ficha/banners",
+          "photo": false
+        },
+        {
+          "id": "vinilos",
+          "title": "Vinilos",
+          "href": "http://localhost:3000/productos/ficha/vinilos",
+          "photo": false
+        },
+        {
+          "id": "microperforados",
+          "title": "Microperforados",
+          "href": "http://localhost:3000/productos/ficha/microperforados",
+          "photo": false
+        },
+        {
+          "id": "backlite",
+          "title": "Backlite",
+          "href": "http://localhost:3000/productos/ficha/backlite",
+          "photo": false
+        },
+        {
+          "id": "marquesinas",
+          "title": "Marquesinas",
+          "href": "http://localhost:3000/productos/ficha/marquesinas",
+          "photo": false
+        },
+        {
+          "id": "vidrieras",
+          "title": "Vidrieras",
+          "href": "http://localhost:3000/productos/ficha/vidrieras",
+          "photo": true
+        },
+        {
+          "id": "ploteo-vehicular",
+          "title": "Ploteo Vehicular",
+          "href": "http://localhost:3000/productos/ficha/ploteo-vehicular",
+          "photo": true
+        },
+        {
+          "id": "stands-y-carteleria",
+          "title": "Stands y Cartelería",
+          "href": "http://localhost:3000/productos/ficha/stands-y-carteleria",
+          "photo": true
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "category": "indumentaria",
+      "mosaic": "<nav id=\"categories\" class=\"mosaics\" aria-label=\"Elegí una categoría del catálogo\"><button class=\"mosaic\" type=\"button\" data-category=\"indumentaria\" aria-pressed=\"true\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/productos/indumentaria-corporativa.webp\" alt=\"\" style=\"object-position:80% 50%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/indumentaria-clubes.webp\" alt=\"\" style=\"object-position:55% 38%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m8 5 5-2c2 4 12 4 14 0l5 2 7 8-6 5-3-4v23H10V14l-3 4-6-5 7-8Z\"></path></svg></span><span class=\"category-name\">Indumentaria</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"merchandising\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/optimizadas/merchandising.webp\" alt=\"\" style=\"object-position:54% 28%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/gorras-personalizadas.webp\" alt=\"\" style=\"object-position:50% 52%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 8h25v23c0 5-5 8-12 8S5 36 5 31V8Z\"></path><path d=\"M30 12h4c9 0 9 14 0 14h-4M4 40h28\"></path></svg></span><span class=\"category-name\">Merchandising</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"grafica\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/trabajos/trabajo-03-stand.webp\" alt=\"\" style=\"object-position:80% 56%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/optimizadas/vidriera.webp\" alt=\"\" style=\"object-position:34% 25%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3 13 18-9 18 9-18 9-18-9ZM3 22l18 9 18-9M3 31l18 9 18-9\"></path></svg></span><span class=\"category-name\">Gráfica</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button></nav>",
+      "mosaicBoxes": [
+        {
+          "x": 28,
+          "y": 205.078125,
+          "w": 221.65625,
+          "h": 260
+        },
+        {
+          "x": 265.65625,
+          "y": 205.078125,
+          "w": 221.671875,
+          "h": 260
+        },
+        {
+          "x": 503.328125,
+          "y": 205.078125,
+          "w": 221.671875,
+          "h": 260
+        }
+      ],
+      "products": [
+        {
+          "id": "remeras-personalizadas",
+          "href": "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+          "title": "Remeras Personalizadas",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 57,
+            "y": 667.109375,
+            "w": 312.5,
+            "h": 127.9375
+          },
+          "thumb": {
+            "x": 72,
+            "y": 699.078125,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "camperas",
+          "href": "http://localhost:3000/productos/ficha/camperas",
+          "title": "Camperas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 383.5,
+            "y": 667.109375,
+            "w": 312.5,
+            "h": 127.9375
+          },
+          "thumb": {
+            "x": 398.5,
+            "y": 699.078125,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "href": "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+          "title": "Conjuntos Deportivos",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 57,
+            "y": 809.046875,
+            "w": 312.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 72,
+            "y": 829.046875,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        }
+      ],
+      "brokenImages": 0,
+      "overflow": false,
+      "expected": [
+        {
+          "id": "remeras-personalizadas",
+          "title": "Remeras Personalizadas",
+          "href": "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+          "photo": true
+        },
+        {
+          "id": "camperas",
+          "title": "Camperas",
+          "href": "http://localhost:3000/productos/ficha/camperas",
+          "photo": false
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "title": "Conjuntos Deportivos",
+          "href": "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+          "photo": false
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "category": "merchandising",
+      "mosaic": "<nav id=\"categories\" class=\"mosaics\" aria-label=\"Elegí una categoría del catálogo\"><button class=\"mosaic\" type=\"button\" data-category=\"indumentaria\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/productos/indumentaria-corporativa.webp\" alt=\"\" style=\"object-position:80% 50%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/indumentaria-clubes.webp\" alt=\"\" style=\"object-position:55% 38%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m8 5 5-2c2 4 12 4 14 0l5 2 7 8-6 5-3-4v23H10V14l-3 4-6-5 7-8Z\"></path></svg></span><span class=\"category-name\">Indumentaria</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"merchandising\" aria-pressed=\"true\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/optimizadas/merchandising.webp\" alt=\"\" style=\"object-position:54% 28%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/gorras-personalizadas.webp\" alt=\"\" style=\"object-position:50% 52%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 8h25v23c0 5-5 8-12 8S5 36 5 31V8Z\"></path><path d=\"M30 12h4c9 0 9 14 0 14h-4M4 40h28\"></path></svg></span><span class=\"category-name\">Merchandising</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"grafica\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/trabajos/trabajo-03-stand.webp\" alt=\"\" style=\"object-position:80% 56%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/optimizadas/vidriera.webp\" alt=\"\" style=\"object-position:34% 25%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3 13 18-9 18 9-18 9-18-9ZM3 22l18 9 18-9M3 31l18 9 18-9\"></path></svg></span><span class=\"category-name\">Gráfica</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button></nav>",
+      "mosaicBoxes": [
+        {
+          "x": 28,
+          "y": 205.078125,
+          "w": 221.65625,
+          "h": 260
+        },
+        {
+          "x": 265.65625,
+          "y": 205.078125,
+          "w": 221.671875,
+          "h": 260
+        },
+        {
+          "x": 503.328125,
+          "y": 205.078125,
+          "w": 221.671875,
+          "h": 260
+        }
+      ],
+      "products": [
+        {
+          "id": "gorras",
+          "href": "http://localhost:3000/productos/ficha/gorras",
+          "title": "Gorras",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 57,
+            "y": 667.109375,
+            "w": 312.5,
+            "h": 108.75
+          },
+          "thumb": {
+            "x": 72,
+            "y": 689.484375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "tazas",
+          "href": "http://localhost:3000/productos/ficha/tazas",
+          "title": "Tazas",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 383.5,
+            "y": 667.109375,
+            "w": 312.5,
+            "h": 108.75
+          },
+          "thumb": {
+            "x": 398.5,
+            "y": 689.484375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "href": "http://localhost:3000/productos/ficha/buzos-y-hoodies",
+          "title": "Buzos y Hoodies",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 57,
+            "y": 789.859375,
+            "w": 312.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 72,
+            "y": 809.859375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "llaveros",
+          "href": "http://localhost:3000/productos/ficha/llaveros",
+          "title": "Llaveros",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 383.5,
+            "y": 789.859375,
+            "w": 312.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 398.5,
+            "y": 809.859375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "neceseres",
+          "href": "http://localhost:3000/productos/ficha/neceseres",
+          "title": "Neceseres",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 57,
+            "y": 907.859375,
+            "w": 312.5,
+            "h": 109.0625
+          },
+          "thumb": {
+            "x": 72,
+            "y": 930.390625,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "banderas",
+          "href": "http://localhost:3000/productos/ficha/banderas",
+          "title": "Banderas",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 383.5,
+            "y": 907.859375,
+            "w": 312.5,
+            "h": 109.0625
+          },
+          "thumb": {
+            "x": 398.5,
+            "y": 930.390625,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "regalos-empresariales",
+          "href": "http://localhost:3000/productos/ficha/regalos-empresariales",
+          "title": "Regalos Empresariales",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 57,
+            "y": 1030.921875,
+            "w": 312.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 72,
+            "y": 1050.921875,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "botineros",
+          "href": "http://localhost:3000/productos/ficha/botineros",
+          "title": "Botineros",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 383.5,
+            "y": 1030.921875,
+            "w": 312.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 398.5,
+            "y": 1050.921875,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "mochilas",
+          "href": "http://localhost:3000/productos/ficha/mochilas",
+          "title": "Mochilas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 57,
+            "y": 1148.921875,
+            "w": 312.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 72,
+            "y": 1168.921875,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "toallones",
+          "href": "http://localhost:3000/productos/ficha/toallones",
+          "title": "Toallones",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 383.5,
+            "y": 1148.921875,
+            "w": 312.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 398.5,
+            "y": 1168.921875,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "banderas-deportivas",
+          "href": "http://localhost:3000/productos/ficha/banderas-deportivas",
+          "title": "Banderas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 57,
+            "y": 1266.921875,
+            "w": 312.5,
+            "h": 109.0625
+          },
+          "thumb": {
+            "x": 72,
+            "y": 1289.453125,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        }
+      ],
+      "brokenImages": 0,
+      "overflow": false,
+      "expected": [
+        {
+          "id": "gorras",
+          "title": "Gorras",
+          "href": "http://localhost:3000/productos/ficha/gorras",
+          "photo": true
+        },
+        {
+          "id": "tazas",
+          "title": "Tazas",
+          "href": "http://localhost:3000/productos/ficha/tazas",
+          "photo": true
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "title": "Buzos y Hoodies",
+          "href": "http://localhost:3000/productos/ficha/buzos-y-hoodies",
+          "photo": false
+        },
+        {
+          "id": "llaveros",
+          "title": "Llaveros",
+          "href": "http://localhost:3000/productos/ficha/llaveros",
+          "photo": false
+        },
+        {
+          "id": "neceseres",
+          "title": "Neceseres",
+          "href": "http://localhost:3000/productos/ficha/neceseres",
+          "photo": false
+        },
+        {
+          "id": "banderas",
+          "title": "Banderas",
+          "href": "http://localhost:3000/productos/ficha/banderas",
+          "photo": true
+        },
+        {
+          "id": "regalos-empresariales",
+          "title": "Regalos Empresariales",
+          "href": "http://localhost:3000/productos/ficha/regalos-empresariales",
+          "photo": false
+        },
+        {
+          "id": "botineros",
+          "title": "Botineros",
+          "href": "http://localhost:3000/productos/ficha/botineros",
+          "photo": false
+        },
+        {
+          "id": "mochilas",
+          "title": "Mochilas",
+          "href": "http://localhost:3000/productos/ficha/mochilas",
+          "photo": false
+        },
+        {
+          "id": "toallones",
+          "title": "Toallones",
+          "href": "http://localhost:3000/productos/ficha/toallones",
+          "photo": false
+        },
+        {
+          "id": "banderas-deportivas",
+          "title": "Banderas",
+          "href": "http://localhost:3000/productos/ficha/banderas-deportivas",
+          "photo": false
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "category": "grafica",
+      "mosaic": "<nav id=\"categories\" class=\"mosaics\" aria-label=\"Elegí una categoría del catálogo\"><button class=\"mosaic\" type=\"button\" data-category=\"indumentaria\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/productos/indumentaria-corporativa.webp\" alt=\"\" style=\"object-position:80% 50%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/indumentaria-clubes.webp\" alt=\"\" style=\"object-position:55% 38%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m8 5 5-2c2 4 12 4 14 0l5 2 7 8-6 5-3-4v23H10V14l-3 4-6-5 7-8Z\"></path></svg></span><span class=\"category-name\">Indumentaria</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"merchandising\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/optimizadas/merchandising.webp\" alt=\"\" style=\"object-position:54% 28%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/gorras-personalizadas.webp\" alt=\"\" style=\"object-position:50% 52%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 8h25v23c0 5-5 8-12 8S5 36 5 31V8Z\"></path><path d=\"M30 12h4c9 0 9 14 0 14h-4M4 40h28\"></path></svg></span><span class=\"category-name\">Merchandising</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"grafica\" aria-pressed=\"true\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/trabajos/trabajo-03-stand.webp\" alt=\"\" style=\"object-position:80% 56%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/optimizadas/vidriera.webp\" alt=\"\" style=\"object-position:34% 25%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3 13 18-9 18 9-18 9-18-9ZM3 22l18 9 18-9M3 31l18 9 18-9\"></path></svg></span><span class=\"category-name\">Gráfica</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button></nav>",
+      "mosaicBoxes": [
+        {
+          "x": 28,
+          "y": 205.078125,
+          "w": 221.65625,
+          "h": 260
+        },
+        {
+          "x": 265.65625,
+          "y": 205.078125,
+          "w": 221.671875,
+          "h": 260
+        },
+        {
+          "x": 503.328125,
+          "y": 205.078125,
+          "w": 221.671875,
+          "h": 260
+        }
+      ],
+      "products": [
+        {
+          "id": "lonas",
+          "href": "http://localhost:3000/productos/ficha/lonas",
+          "title": "Lonas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 57,
+            "y": 667.109375,
+            "w": 312.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 72,
+            "y": 687.109375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "banners",
+          "href": "http://localhost:3000/productos/ficha/banners",
+          "title": "Banners",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 383.5,
+            "y": 667.109375,
+            "w": 312.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 398.5,
+            "y": 687.109375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "vinilos",
+          "href": "http://localhost:3000/productos/ficha/vinilos",
+          "title": "Vinilos",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 57,
+            "y": 785.109375,
+            "w": 312.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 72,
+            "y": 805.109375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "microperforados",
+          "href": "http://localhost:3000/productos/ficha/microperforados",
+          "title": "Microperforados",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 383.5,
+            "y": 785.109375,
+            "w": 312.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 398.5,
+            "y": 805.109375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "backlite",
+          "href": "http://localhost:3000/productos/ficha/backlite",
+          "title": "Backlite",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 57,
+            "y": 903.109375,
+            "w": 312.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 72,
+            "y": 923.109375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "marquesinas",
+          "href": "http://localhost:3000/productos/ficha/marquesinas",
+          "title": "Marquesinas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 383.5,
+            "y": 903.109375,
+            "w": 312.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 398.5,
+            "y": 923.109375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "vidrieras",
+          "href": "http://localhost:3000/productos/ficha/vidrieras",
+          "title": "Vidrieras",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 57,
+            "y": 1021.109375,
+            "w": 312.5,
+            "h": 108.75
+          },
+          "thumb": {
+            "x": 72,
+            "y": 1043.484375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "ploteo-vehicular",
+          "href": "http://localhost:3000/productos/ficha/ploteo-vehicular",
+          "title": "Ploteo Vehicular",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 383.5,
+            "y": 1021.109375,
+            "w": 312.5,
+            "h": 108.75
+          },
+          "thumb": {
+            "x": 398.5,
+            "y": 1043.484375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "stands-y-carteleria",
+          "href": "http://localhost:3000/productos/ficha/stands-y-carteleria",
+          "title": "Stands y Cartelería",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 57,
+            "y": 1143.859375,
+            "w": 312.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 72,
+            "y": 1163.859375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        }
+      ],
+      "brokenImages": 0,
+      "overflow": false,
+      "expected": [
+        {
+          "id": "lonas",
+          "title": "Lonas",
+          "href": "http://localhost:3000/productos/ficha/lonas",
+          "photo": false
+        },
+        {
+          "id": "banners",
+          "title": "Banners",
+          "href": "http://localhost:3000/productos/ficha/banners",
+          "photo": false
+        },
+        {
+          "id": "vinilos",
+          "title": "Vinilos",
+          "href": "http://localhost:3000/productos/ficha/vinilos",
+          "photo": false
+        },
+        {
+          "id": "microperforados",
+          "title": "Microperforados",
+          "href": "http://localhost:3000/productos/ficha/microperforados",
+          "photo": false
+        },
+        {
+          "id": "backlite",
+          "title": "Backlite",
+          "href": "http://localhost:3000/productos/ficha/backlite",
+          "photo": false
+        },
+        {
+          "id": "marquesinas",
+          "title": "Marquesinas",
+          "href": "http://localhost:3000/productos/ficha/marquesinas",
+          "photo": false
+        },
+        {
+          "id": "vidrieras",
+          "title": "Vidrieras",
+          "href": "http://localhost:3000/productos/ficha/vidrieras",
+          "photo": true
+        },
+        {
+          "id": "ploteo-vehicular",
+          "title": "Ploteo Vehicular",
+          "href": "http://localhost:3000/productos/ficha/ploteo-vehicular",
+          "photo": true
+        },
+        {
+          "id": "stands-y-carteleria",
+          "title": "Stands y Cartelería",
+          "href": "http://localhost:3000/productos/ficha/stands-y-carteleria",
+          "photo": true
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "category": "indumentaria",
+      "mosaic": "<nav id=\"categories\" class=\"mosaics\" aria-label=\"Elegí una categoría del catálogo\"><button class=\"mosaic\" type=\"button\" data-category=\"indumentaria\" aria-pressed=\"true\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/productos/indumentaria-corporativa.webp\" alt=\"\" style=\"object-position:80% 50%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/indumentaria-clubes.webp\" alt=\"\" style=\"object-position:55% 38%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m8 5 5-2c2 4 12 4 14 0l5 2 7 8-6 5-3-4v23H10V14l-3 4-6-5 7-8Z\"></path></svg></span><span class=\"category-name\">Indumentaria</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"merchandising\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/optimizadas/merchandising.webp\" alt=\"\" style=\"object-position:54% 28%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/gorras-personalizadas.webp\" alt=\"\" style=\"object-position:50% 52%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 8h25v23c0 5-5 8-12 8S5 36 5 31V8Z\"></path><path d=\"M30 12h4c9 0 9 14 0 14h-4M4 40h28\"></path></svg></span><span class=\"category-name\">Merchandising</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"grafica\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/trabajos/trabajo-03-stand.webp\" alt=\"\" style=\"object-position:80% 56%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/optimizadas/vidriera.webp\" alt=\"\" style=\"object-position:34% 25%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3 13 18-9 18 9-18 9-18-9ZM3 22l18 9 18-9M3 31l18 9 18-9\"></path></svg></span><span class=\"category-name\">Gráfica</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button></nav>",
+      "mosaicBoxes": [
+        {
+          "x": 28,
+          "y": 207.578125,
+          "w": 307,
+          "h": 260
+        },
+        {
+          "x": 351,
+          "y": 207.578125,
+          "w": 307,
+          "h": 260
+        },
+        {
+          "x": 674,
+          "y": 207.578125,
+          "w": 307,
+          "h": 260
+        }
+      ],
+      "products": [
+        {
+          "id": "remeras-personalizadas",
+          "href": "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+          "title": "Remeras Personalizadas",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 57,
+            "y": 669.609375,
+            "w": 440.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 72,
+            "y": 689.609375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "camperas",
+          "href": "http://localhost:3000/productos/ficha/camperas",
+          "title": "Camperas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 511.5,
+            "y": 669.609375,
+            "w": 440.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 526.5,
+            "y": 689.609375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "href": "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+          "title": "Conjuntos Deportivos",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 57,
+            "y": 787.609375,
+            "w": 440.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 72,
+            "y": 807.609375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        }
+      ],
+      "brokenImages": 0,
+      "overflow": false,
+      "expected": [
+        {
+          "id": "remeras-personalizadas",
+          "title": "Remeras Personalizadas",
+          "href": "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+          "photo": true
+        },
+        {
+          "id": "camperas",
+          "title": "Camperas",
+          "href": "http://localhost:3000/productos/ficha/camperas",
+          "photo": false
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "title": "Conjuntos Deportivos",
+          "href": "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+          "photo": false
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "category": "merchandising",
+      "mosaic": "<nav id=\"categories\" class=\"mosaics\" aria-label=\"Elegí una categoría del catálogo\"><button class=\"mosaic\" type=\"button\" data-category=\"indumentaria\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/productos/indumentaria-corporativa.webp\" alt=\"\" style=\"object-position:80% 50%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/indumentaria-clubes.webp\" alt=\"\" style=\"object-position:55% 38%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m8 5 5-2c2 4 12 4 14 0l5 2 7 8-6 5-3-4v23H10V14l-3 4-6-5 7-8Z\"></path></svg></span><span class=\"category-name\">Indumentaria</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"merchandising\" aria-pressed=\"true\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/optimizadas/merchandising.webp\" alt=\"\" style=\"object-position:54% 28%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/gorras-personalizadas.webp\" alt=\"\" style=\"object-position:50% 52%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 8h25v23c0 5-5 8-12 8S5 36 5 31V8Z\"></path><path d=\"M30 12h4c9 0 9 14 0 14h-4M4 40h28\"></path></svg></span><span class=\"category-name\">Merchandising</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"grafica\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/trabajos/trabajo-03-stand.webp\" alt=\"\" style=\"object-position:80% 56%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/optimizadas/vidriera.webp\" alt=\"\" style=\"object-position:34% 25%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3 13 18-9 18 9-18 9-18-9ZM3 22l18 9 18-9M3 31l18 9 18-9\"></path></svg></span><span class=\"category-name\">Gráfica</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button></nav>",
+      "mosaicBoxes": [
+        {
+          "x": 28,
+          "y": 207.578125,
+          "w": 307,
+          "h": 260
+        },
+        {
+          "x": 351,
+          "y": 207.578125,
+          "w": 307,
+          "h": 260
+        },
+        {
+          "x": 674,
+          "y": 207.578125,
+          "w": 307,
+          "h": 260
+        }
+      ],
+      "products": [
+        {
+          "id": "gorras",
+          "href": "http://localhost:3000/productos/ficha/gorras",
+          "title": "Gorras",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 57,
+            "y": 669.609375,
+            "w": 440.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 72,
+            "y": 689.609375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "tazas",
+          "href": "http://localhost:3000/productos/ficha/tazas",
+          "title": "Tazas",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 511.5,
+            "y": 669.609375,
+            "w": 440.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 526.5,
+            "y": 689.609375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "href": "http://localhost:3000/productos/ficha/buzos-y-hoodies",
+          "title": "Buzos y Hoodies",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 57,
+            "y": 787.609375,
+            "w": 440.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 72,
+            "y": 807.609375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "llaveros",
+          "href": "http://localhost:3000/productos/ficha/llaveros",
+          "title": "Llaveros",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 511.5,
+            "y": 787.609375,
+            "w": 440.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 526.5,
+            "y": 807.609375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "neceseres",
+          "href": "http://localhost:3000/productos/ficha/neceseres",
+          "title": "Neceseres",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 57,
+            "y": 905.609375,
+            "w": 440.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 72,
+            "y": 925.609375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "banderas",
+          "href": "http://localhost:3000/productos/ficha/banderas",
+          "title": "Banderas",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 511.5,
+            "y": 905.609375,
+            "w": 440.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 526.5,
+            "y": 925.609375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "regalos-empresariales",
+          "href": "http://localhost:3000/productos/ficha/regalos-empresariales",
+          "title": "Regalos Empresariales",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 57,
+            "y": 1023.609375,
+            "w": 440.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 72,
+            "y": 1043.609375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "botineros",
+          "href": "http://localhost:3000/productos/ficha/botineros",
+          "title": "Botineros",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 511.5,
+            "y": 1023.609375,
+            "w": 440.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 526.5,
+            "y": 1043.609375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "mochilas",
+          "href": "http://localhost:3000/productos/ficha/mochilas",
+          "title": "Mochilas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 57,
+            "y": 1141.609375,
+            "w": 440.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 72,
+            "y": 1161.609375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "toallones",
+          "href": "http://localhost:3000/productos/ficha/toallones",
+          "title": "Toallones",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 511.5,
+            "y": 1141.609375,
+            "w": 440.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 526.5,
+            "y": 1161.609375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "banderas-deportivas",
+          "href": "http://localhost:3000/productos/ficha/banderas-deportivas",
+          "title": "Banderas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 57,
+            "y": 1259.609375,
+            "w": 440.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 72,
+            "y": 1279.609375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        }
+      ],
+      "brokenImages": 0,
+      "overflow": false,
+      "expected": [
+        {
+          "id": "gorras",
+          "title": "Gorras",
+          "href": "http://localhost:3000/productos/ficha/gorras",
+          "photo": true
+        },
+        {
+          "id": "tazas",
+          "title": "Tazas",
+          "href": "http://localhost:3000/productos/ficha/tazas",
+          "photo": true
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "title": "Buzos y Hoodies",
+          "href": "http://localhost:3000/productos/ficha/buzos-y-hoodies",
+          "photo": false
+        },
+        {
+          "id": "llaveros",
+          "title": "Llaveros",
+          "href": "http://localhost:3000/productos/ficha/llaveros",
+          "photo": false
+        },
+        {
+          "id": "neceseres",
+          "title": "Neceseres",
+          "href": "http://localhost:3000/productos/ficha/neceseres",
+          "photo": false
+        },
+        {
+          "id": "banderas",
+          "title": "Banderas",
+          "href": "http://localhost:3000/productos/ficha/banderas",
+          "photo": true
+        },
+        {
+          "id": "regalos-empresariales",
+          "title": "Regalos Empresariales",
+          "href": "http://localhost:3000/productos/ficha/regalos-empresariales",
+          "photo": false
+        },
+        {
+          "id": "botineros",
+          "title": "Botineros",
+          "href": "http://localhost:3000/productos/ficha/botineros",
+          "photo": false
+        },
+        {
+          "id": "mochilas",
+          "title": "Mochilas",
+          "href": "http://localhost:3000/productos/ficha/mochilas",
+          "photo": false
+        },
+        {
+          "id": "toallones",
+          "title": "Toallones",
+          "href": "http://localhost:3000/productos/ficha/toallones",
+          "photo": false
+        },
+        {
+          "id": "banderas-deportivas",
+          "title": "Banderas",
+          "href": "http://localhost:3000/productos/ficha/banderas-deportivas",
+          "photo": false
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "category": "grafica",
+      "mosaic": "<nav id=\"categories\" class=\"mosaics\" aria-label=\"Elegí una categoría del catálogo\"><button class=\"mosaic\" type=\"button\" data-category=\"indumentaria\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/productos/indumentaria-corporativa.webp\" alt=\"\" style=\"object-position:80% 50%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/indumentaria-clubes.webp\" alt=\"\" style=\"object-position:55% 38%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m8 5 5-2c2 4 12 4 14 0l5 2 7 8-6 5-3-4v23H10V14l-3 4-6-5 7-8Z\"></path></svg></span><span class=\"category-name\">Indumentaria</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"merchandising\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/optimizadas/merchandising.webp\" alt=\"\" style=\"object-position:54% 28%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/gorras-personalizadas.webp\" alt=\"\" style=\"object-position:50% 52%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 8h25v23c0 5-5 8-12 8S5 36 5 31V8Z\"></path><path d=\"M30 12h4c9 0 9 14 0 14h-4M4 40h28\"></path></svg></span><span class=\"category-name\">Merchandising</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"grafica\" aria-pressed=\"true\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/trabajos/trabajo-03-stand.webp\" alt=\"\" style=\"object-position:80% 56%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/optimizadas/vidriera.webp\" alt=\"\" style=\"object-position:34% 25%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3 13 18-9 18 9-18 9-18-9ZM3 22l18 9 18-9M3 31l18 9 18-9\"></path></svg></span><span class=\"category-name\">Gráfica</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button></nav>",
+      "mosaicBoxes": [
+        {
+          "x": 28,
+          "y": 207.578125,
+          "w": 307,
+          "h": 260
+        },
+        {
+          "x": 351,
+          "y": 207.578125,
+          "w": 307,
+          "h": 260
+        },
+        {
+          "x": 674,
+          "y": 207.578125,
+          "w": 307,
+          "h": 260
+        }
+      ],
+      "products": [
+        {
+          "id": "lonas",
+          "href": "http://localhost:3000/productos/ficha/lonas",
+          "title": "Lonas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 57,
+            "y": 669.609375,
+            "w": 440.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 72,
+            "y": 689.609375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "banners",
+          "href": "http://localhost:3000/productos/ficha/banners",
+          "title": "Banners",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 511.5,
+            "y": 669.609375,
+            "w": 440.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 526.5,
+            "y": 689.609375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "vinilos",
+          "href": "http://localhost:3000/productos/ficha/vinilos",
+          "title": "Vinilos",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 57,
+            "y": 787.609375,
+            "w": 440.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 72,
+            "y": 807.609375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "microperforados",
+          "href": "http://localhost:3000/productos/ficha/microperforados",
+          "title": "Microperforados",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 511.5,
+            "y": 787.609375,
+            "w": 440.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 526.5,
+            "y": 807.609375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "backlite",
+          "href": "http://localhost:3000/productos/ficha/backlite",
+          "title": "Backlite",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 57,
+            "y": 905.609375,
+            "w": 440.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 72,
+            "y": 925.609375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "marquesinas",
+          "href": "http://localhost:3000/productos/ficha/marquesinas",
+          "title": "Marquesinas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 511.5,
+            "y": 905.609375,
+            "w": 440.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 526.5,
+            "y": 925.609375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "vidrieras",
+          "href": "http://localhost:3000/productos/ficha/vidrieras",
+          "title": "Vidrieras",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 57,
+            "y": 1023.609375,
+            "w": 440.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 72,
+            "y": 1043.609375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "ploteo-vehicular",
+          "href": "http://localhost:3000/productos/ficha/ploteo-vehicular",
+          "title": "Ploteo Vehicular",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 511.5,
+            "y": 1023.609375,
+            "w": 440.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 526.5,
+            "y": 1043.609375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "stands-y-carteleria",
+          "href": "http://localhost:3000/productos/ficha/stands-y-carteleria",
+          "title": "Stands y Cartelería",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 57,
+            "y": 1141.609375,
+            "w": 440.5,
+            "h": 104
+          },
+          "thumb": {
+            "x": 72,
+            "y": 1161.609375,
+            "w": 64,
+            "h": 64
+          },
+          "titleFits": true
+        }
+      ],
+      "brokenImages": 0,
+      "overflow": false,
+      "expected": [
+        {
+          "id": "lonas",
+          "title": "Lonas",
+          "href": "http://localhost:3000/productos/ficha/lonas",
+          "photo": false
+        },
+        {
+          "id": "banners",
+          "title": "Banners",
+          "href": "http://localhost:3000/productos/ficha/banners",
+          "photo": false
+        },
+        {
+          "id": "vinilos",
+          "title": "Vinilos",
+          "href": "http://localhost:3000/productos/ficha/vinilos",
+          "photo": false
+        },
+        {
+          "id": "microperforados",
+          "title": "Microperforados",
+          "href": "http://localhost:3000/productos/ficha/microperforados",
+          "photo": false
+        },
+        {
+          "id": "backlite",
+          "title": "Backlite",
+          "href": "http://localhost:3000/productos/ficha/backlite",
+          "photo": false
+        },
+        {
+          "id": "marquesinas",
+          "title": "Marquesinas",
+          "href": "http://localhost:3000/productos/ficha/marquesinas",
+          "photo": false
+        },
+        {
+          "id": "vidrieras",
+          "title": "Vidrieras",
+          "href": "http://localhost:3000/productos/ficha/vidrieras",
+          "photo": true
+        },
+        {
+          "id": "ploteo-vehicular",
+          "title": "Ploteo Vehicular",
+          "href": "http://localhost:3000/productos/ficha/ploteo-vehicular",
+          "photo": true
+        },
+        {
+          "id": "stands-y-carteleria",
+          "title": "Stands y Cartelería",
+          "href": "http://localhost:3000/productos/ficha/stands-y-carteleria",
+          "photo": true
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "category": "indumentaria",
+      "mosaic": "<nav id=\"categories\" class=\"mosaics\" aria-label=\"Elegí una categoría del catálogo\"><button class=\"mosaic\" type=\"button\" data-category=\"indumentaria\" aria-pressed=\"true\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/productos/indumentaria-corporativa.webp\" alt=\"\" style=\"object-position:80% 50%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/indumentaria-clubes.webp\" alt=\"\" style=\"object-position:55% 38%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m8 5 5-2c2 4 12 4 14 0l5 2 7 8-6 5-3-4v23H10V14l-3 4-6-5 7-8Z\"></path></svg></span><span class=\"category-name\">Indumentaria</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"merchandising\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/optimizadas/merchandising.webp\" alt=\"\" style=\"object-position:54% 28%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/gorras-personalizadas.webp\" alt=\"\" style=\"object-position:50% 52%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 8h25v23c0 5-5 8-12 8S5 36 5 31V8Z\"></path><path d=\"M30 12h4c9 0 9 14 0 14h-4M4 40h28\"></path></svg></span><span class=\"category-name\">Merchandising</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"grafica\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/trabajos/trabajo-03-stand.webp\" alt=\"\" style=\"object-position:80% 56%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/optimizadas/vidriera.webp\" alt=\"\" style=\"object-position:34% 25%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3 13 18-9 18 9-18 9-18-9ZM3 22l18 9 18-9M3 31l18 9 18-9\"></path></svg></span><span class=\"category-name\">Gráfica</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button></nav>",
+      "mosaicBoxes": [
+        {
+          "x": 28,
+          "y": 220.65625,
+          "w": 209.25,
+          "h": 650
+        },
+        {
+          "x": 249.25,
+          "y": 220.65625,
+          "w": 209.25,
+          "h": 650
+        },
+        {
+          "x": 470.5,
+          "y": 220.65625,
+          "w": 209.25,
+          "h": 650
+        }
+      ],
+      "products": [
+        {
+          "id": "remeras-personalizadas",
+          "href": "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+          "title": "Remeras Personalizadas",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 728.75,
+            "y": 420.9375,
+            "w": 235.625,
+            "h": 142.125
+          },
+          "thumb": {
+            "x": 739.75,
+            "y": 460,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "camperas",
+          "href": "http://localhost:3000/productos/ficha/camperas",
+          "title": "Camperas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 976.375,
+            "y": 420.9375,
+            "w": 235.625,
+            "h": 142.125
+          },
+          "thumb": {
+            "x": 987.375,
+            "y": 460,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "href": "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+          "title": "Conjuntos Deportivos",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 728.75,
+            "y": 575.0625,
+            "w": 235.625,
+            "h": 105.75
+          },
+          "thumb": {
+            "x": 739.75,
+            "y": 595.9375,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        }
+      ],
+      "brokenImages": 0,
+      "overflow": false,
+      "expected": [
+        {
+          "id": "remeras-personalizadas",
+          "title": "Remeras Personalizadas",
+          "href": "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+          "photo": true
+        },
+        {
+          "id": "camperas",
+          "title": "Camperas",
+          "href": "http://localhost:3000/productos/ficha/camperas",
+          "photo": false
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "title": "Conjuntos Deportivos",
+          "href": "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+          "photo": false
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "category": "merchandising",
+      "mosaic": "<nav id=\"categories\" class=\"mosaics\" aria-label=\"Elegí una categoría del catálogo\"><button class=\"mosaic\" type=\"button\" data-category=\"indumentaria\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/productos/indumentaria-corporativa.webp\" alt=\"\" style=\"object-position:80% 50%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/indumentaria-clubes.webp\" alt=\"\" style=\"object-position:55% 38%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m8 5 5-2c2 4 12 4 14 0l5 2 7 8-6 5-3-4v23H10V14l-3 4-6-5 7-8Z\"></path></svg></span><span class=\"category-name\">Indumentaria</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"merchandising\" aria-pressed=\"true\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/optimizadas/merchandising.webp\" alt=\"\" style=\"object-position:54% 28%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/gorras-personalizadas.webp\" alt=\"\" style=\"object-position:50% 52%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 8h25v23c0 5-5 8-12 8S5 36 5 31V8Z\"></path><path d=\"M30 12h4c9 0 9 14 0 14h-4M4 40h28\"></path></svg></span><span class=\"category-name\">Merchandising</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"grafica\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/trabajos/trabajo-03-stand.webp\" alt=\"\" style=\"object-position:80% 56%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/optimizadas/vidriera.webp\" alt=\"\" style=\"object-position:34% 25%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3 13 18-9 18 9-18 9-18-9ZM3 22l18 9 18-9M3 31l18 9 18-9\"></path></svg></span><span class=\"category-name\">Gráfica</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button></nav>",
+      "mosaicBoxes": [
+        {
+          "x": 28,
+          "y": 220.65625,
+          "w": 209.25,
+          "h": 650
+        },
+        {
+          "x": 249.25,
+          "y": 220.65625,
+          "w": 209.25,
+          "h": 650
+        },
+        {
+          "x": 470.5,
+          "y": 220.65625,
+          "w": 209.25,
+          "h": 650
+        }
+      ],
+      "products": [
+        {
+          "id": "gorras",
+          "href": "http://localhost:3000/productos/ficha/gorras",
+          "title": "Gorras",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 728.75,
+            "y": 420.9375,
+            "w": 235.625,
+            "h": 122.9375
+          },
+          "thumb": {
+            "x": 739.75,
+            "y": 450.40625,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "tazas",
+          "href": "http://localhost:3000/productos/ficha/tazas",
+          "title": "Tazas",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 976.375,
+            "y": 420.9375,
+            "w": 235.625,
+            "h": 122.9375
+          },
+          "thumb": {
+            "x": 987.375,
+            "y": 450.40625,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "href": "http://localhost:3000/productos/ficha/buzos-y-hoodies",
+          "title": "Buzos y Hoodies",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 728.75,
+            "y": 555.875,
+            "w": 235.625,
+            "h": 104.75
+          },
+          "thumb": {
+            "x": 739.75,
+            "y": 576.25,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "llaveros",
+          "href": "http://localhost:3000/productos/ficha/llaveros",
+          "title": "Llaveros",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 976.375,
+            "y": 555.875,
+            "w": 235.625,
+            "h": 104.75
+          },
+          "thumb": {
+            "x": 987.375,
+            "y": 576.25,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "neceseres",
+          "href": "http://localhost:3000/productos/ficha/neceseres",
+          "title": "Neceseres",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 728.75,
+            "y": 672.625,
+            "w": 235.625,
+            "h": 123.25
+          },
+          "thumb": {
+            "x": 739.75,
+            "y": 702.25,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "banderas",
+          "href": "http://localhost:3000/productos/ficha/banderas",
+          "title": "Banderas",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 976.375,
+            "y": 672.625,
+            "w": 235.625,
+            "h": 123.25
+          },
+          "thumb": {
+            "x": 987.375,
+            "y": 702.25,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "regalos-empresariales",
+          "href": "http://localhost:3000/productos/ficha/regalos-empresariales",
+          "title": "Regalos Empresariales",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 728.75,
+            "y": 807.875,
+            "w": 235.625,
+            "h": 123.9375
+          },
+          "thumb": {
+            "x": 739.75,
+            "y": 837.84375,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "botineros",
+          "href": "http://localhost:3000/productos/ficha/botineros",
+          "title": "Botineros",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 976.375,
+            "y": 807.875,
+            "w": 235.625,
+            "h": 123.9375
+          },
+          "thumb": {
+            "x": 987.375,
+            "y": 837.84375,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "mochilas",
+          "href": "http://localhost:3000/productos/ficha/mochilas",
+          "title": "Mochilas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 728.75,
+            "y": 943.8125,
+            "w": 235.625,
+            "h": 122.9375
+          },
+          "thumb": {
+            "x": 739.75,
+            "y": 973.28125,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "toallones",
+          "href": "http://localhost:3000/productos/ficha/toallones",
+          "title": "Toallones",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 976.375,
+            "y": 943.8125,
+            "w": 235.625,
+            "h": 122.9375
+          },
+          "thumb": {
+            "x": 987.375,
+            "y": 973.28125,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "banderas-deportivas",
+          "href": "http://localhost:3000/productos/ficha/banderas-deportivas",
+          "title": "Banderas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 728.75,
+            "y": 1078.75,
+            "w": 235.625,
+            "h": 105.0625
+          },
+          "thumb": {
+            "x": 739.75,
+            "y": 1099.28125,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        }
+      ],
+      "brokenImages": 0,
+      "overflow": false,
+      "expected": [
+        {
+          "id": "gorras",
+          "title": "Gorras",
+          "href": "http://localhost:3000/productos/ficha/gorras",
+          "photo": true
+        },
+        {
+          "id": "tazas",
+          "title": "Tazas",
+          "href": "http://localhost:3000/productos/ficha/tazas",
+          "photo": true
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "title": "Buzos y Hoodies",
+          "href": "http://localhost:3000/productos/ficha/buzos-y-hoodies",
+          "photo": false
+        },
+        {
+          "id": "llaveros",
+          "title": "Llaveros",
+          "href": "http://localhost:3000/productos/ficha/llaveros",
+          "photo": false
+        },
+        {
+          "id": "neceseres",
+          "title": "Neceseres",
+          "href": "http://localhost:3000/productos/ficha/neceseres",
+          "photo": false
+        },
+        {
+          "id": "banderas",
+          "title": "Banderas",
+          "href": "http://localhost:3000/productos/ficha/banderas",
+          "photo": true
+        },
+        {
+          "id": "regalos-empresariales",
+          "title": "Regalos Empresariales",
+          "href": "http://localhost:3000/productos/ficha/regalos-empresariales",
+          "photo": false
+        },
+        {
+          "id": "botineros",
+          "title": "Botineros",
+          "href": "http://localhost:3000/productos/ficha/botineros",
+          "photo": false
+        },
+        {
+          "id": "mochilas",
+          "title": "Mochilas",
+          "href": "http://localhost:3000/productos/ficha/mochilas",
+          "photo": false
+        },
+        {
+          "id": "toallones",
+          "title": "Toallones",
+          "href": "http://localhost:3000/productos/ficha/toallones",
+          "photo": false
+        },
+        {
+          "id": "banderas-deportivas",
+          "title": "Banderas",
+          "href": "http://localhost:3000/productos/ficha/banderas-deportivas",
+          "photo": false
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "category": "grafica",
+      "mosaic": "<nav id=\"categories\" class=\"mosaics\" aria-label=\"Elegí una categoría del catálogo\"><button class=\"mosaic\" type=\"button\" data-category=\"indumentaria\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/productos/indumentaria-corporativa.webp\" alt=\"\" style=\"object-position:80% 50%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/indumentaria-clubes.webp\" alt=\"\" style=\"object-position:55% 38%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m8 5 5-2c2 4 12 4 14 0l5 2 7 8-6 5-3-4v23H10V14l-3 4-6-5 7-8Z\"></path></svg></span><span class=\"category-name\">Indumentaria</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"merchandising\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/optimizadas/merchandising.webp\" alt=\"\" style=\"object-position:54% 28%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/gorras-personalizadas.webp\" alt=\"\" style=\"object-position:50% 52%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 8h25v23c0 5-5 8-12 8S5 36 5 31V8Z\"></path><path d=\"M30 12h4c9 0 9 14 0 14h-4M4 40h28\"></path></svg></span><span class=\"category-name\">Merchandising</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"grafica\" aria-pressed=\"true\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/trabajos/trabajo-03-stand.webp\" alt=\"\" style=\"object-position:80% 56%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/optimizadas/vidriera.webp\" alt=\"\" style=\"object-position:34% 25%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3 13 18-9 18 9-18 9-18-9ZM3 22l18 9 18-9M3 31l18 9 18-9\"></path></svg></span><span class=\"category-name\">Gráfica</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button></nav>",
+      "mosaicBoxes": [
+        {
+          "x": 28,
+          "y": 220.65625,
+          "w": 209.25,
+          "h": 650
+        },
+        {
+          "x": 249.25,
+          "y": 220.65625,
+          "w": 209.25,
+          "h": 650
+        },
+        {
+          "x": 470.5,
+          "y": 220.65625,
+          "w": 209.25,
+          "h": 650
+        }
+      ],
+      "products": [
+        {
+          "id": "lonas",
+          "href": "http://localhost:3000/productos/ficha/lonas",
+          "title": "Lonas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 728.75,
+            "y": 420.9375,
+            "w": 235.625,
+            "h": 104
+          },
+          "thumb": {
+            "x": 739.75,
+            "y": 440.9375,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "banners",
+          "href": "http://localhost:3000/productos/ficha/banners",
+          "title": "Banners",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 976.375,
+            "y": 420.9375,
+            "w": 235.625,
+            "h": 104
+          },
+          "thumb": {
+            "x": 987.375,
+            "y": 440.9375,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "vinilos",
+          "href": "http://localhost:3000/productos/ficha/vinilos",
+          "title": "Vinilos",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 728.75,
+            "y": 536.9375,
+            "w": 235.625,
+            "h": 105.75
+          },
+          "thumb": {
+            "x": 739.75,
+            "y": 557.8125,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "microperforados",
+          "href": "http://localhost:3000/productos/ficha/microperforados",
+          "title": "Microperforados",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 976.375,
+            "y": 536.9375,
+            "w": 235.625,
+            "h": 105.75
+          },
+          "thumb": {
+            "x": 987.375,
+            "y": 557.8125,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "backlite",
+          "href": "http://localhost:3000/productos/ficha/backlite",
+          "title": "Backlite",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 728.75,
+            "y": 654.6875,
+            "w": 235.625,
+            "h": 104
+          },
+          "thumb": {
+            "x": 739.75,
+            "y": 674.6875,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "marquesinas",
+          "href": "http://localhost:3000/productos/ficha/marquesinas",
+          "title": "Marquesinas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 976.375,
+            "y": 654.6875,
+            "w": 235.625,
+            "h": 104
+          },
+          "thumb": {
+            "x": 987.375,
+            "y": 674.6875,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "vidrieras",
+          "href": "http://localhost:3000/productos/ficha/vidrieras",
+          "title": "Vidrieras",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 728.75,
+            "y": 770.6875,
+            "w": 235.625,
+            "h": 104.75
+          },
+          "thumb": {
+            "x": 739.75,
+            "y": 791.0625,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "ploteo-vehicular",
+          "href": "http://localhost:3000/productos/ficha/ploteo-vehicular",
+          "title": "Ploteo Vehicular",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 976.375,
+            "y": 770.6875,
+            "w": 235.625,
+            "h": 104.75
+          },
+          "thumb": {
+            "x": 987.375,
+            "y": 791.0625,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "stands-y-carteleria",
+          "href": "http://localhost:3000/productos/ficha/stands-y-carteleria",
+          "title": "Stands y Cartelería",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 728.75,
+            "y": 887.4375,
+            "w": 235.625,
+            "h": 105.75
+          },
+          "thumb": {
+            "x": 739.75,
+            "y": 908.3125,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        }
+      ],
+      "brokenImages": 0,
+      "overflow": false,
+      "expected": [
+        {
+          "id": "lonas",
+          "title": "Lonas",
+          "href": "http://localhost:3000/productos/ficha/lonas",
+          "photo": false
+        },
+        {
+          "id": "banners",
+          "title": "Banners",
+          "href": "http://localhost:3000/productos/ficha/banners",
+          "photo": false
+        },
+        {
+          "id": "vinilos",
+          "title": "Vinilos",
+          "href": "http://localhost:3000/productos/ficha/vinilos",
+          "photo": false
+        },
+        {
+          "id": "microperforados",
+          "title": "Microperforados",
+          "href": "http://localhost:3000/productos/ficha/microperforados",
+          "photo": false
+        },
+        {
+          "id": "backlite",
+          "title": "Backlite",
+          "href": "http://localhost:3000/productos/ficha/backlite",
+          "photo": false
+        },
+        {
+          "id": "marquesinas",
+          "title": "Marquesinas",
+          "href": "http://localhost:3000/productos/ficha/marquesinas",
+          "photo": false
+        },
+        {
+          "id": "vidrieras",
+          "title": "Vidrieras",
+          "href": "http://localhost:3000/productos/ficha/vidrieras",
+          "photo": true
+        },
+        {
+          "id": "ploteo-vehicular",
+          "title": "Ploteo Vehicular",
+          "href": "http://localhost:3000/productos/ficha/ploteo-vehicular",
+          "photo": true
+        },
+        {
+          "id": "stands-y-carteleria",
+          "title": "Stands y Cartelería",
+          "href": "http://localhost:3000/productos/ficha/stands-y-carteleria",
+          "photo": true
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "category": "indumentaria",
+      "mosaic": "<nav id=\"categories\" class=\"mosaics\" aria-label=\"Elegí una categoría del catálogo\"><button class=\"mosaic\" type=\"button\" data-category=\"indumentaria\" aria-pressed=\"true\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/productos/indumentaria-corporativa.webp\" alt=\"\" style=\"object-position:80% 50%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/indumentaria-clubes.webp\" alt=\"\" style=\"object-position:55% 38%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m8 5 5-2c2 4 12 4 14 0l5 2 7 8-6 5-3-4v23H10V14l-3 4-6-5 7-8Z\"></path></svg></span><span class=\"category-name\">Indumentaria</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"merchandising\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/optimizadas/merchandising.webp\" alt=\"\" style=\"object-position:54% 28%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/gorras-personalizadas.webp\" alt=\"\" style=\"object-position:50% 52%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 8h25v23c0 5-5 8-12 8S5 36 5 31V8Z\"></path><path d=\"M30 12h4c9 0 9 14 0 14h-4M4 40h28\"></path></svg></span><span class=\"category-name\">Merchandising</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"grafica\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/trabajos/trabajo-03-stand.webp\" alt=\"\" style=\"object-position:80% 56%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/optimizadas/vidriera.webp\" alt=\"\" style=\"object-position:34% 25%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3 13 18-9 18 9-18 9-18-9ZM3 22l18 9 18-9M3 31l18 9 18-9\"></path></svg></span><span class=\"category-name\">Gráfica</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button></nav>",
+      "mosaicBoxes": [
+        {
+          "x": 28,
+          "y": 226.46875,
+          "w": 238.578125,
+          "h": 650
+        },
+        {
+          "x": 278.578125,
+          "y": 226.46875,
+          "w": 238.578125,
+          "h": 650
+        },
+        {
+          "x": 529.15625,
+          "y": 226.46875,
+          "w": 238.578125,
+          "h": 650
+        }
+      ],
+      "products": [
+        {
+          "id": "remeras-personalizadas",
+          "href": "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+          "title": "Remeras Personalizadas",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 816.75,
+            "y": 411.578125,
+            "w": 271.625,
+            "h": 123.9375
+          },
+          "thumb": {
+            "x": 827.75,
+            "y": 441.546875,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "camperas",
+          "href": "http://localhost:3000/productos/ficha/camperas",
+          "title": "Camperas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 1100.375,
+            "y": 411.578125,
+            "w": 271.625,
+            "h": 123.9375
+          },
+          "thumb": {
+            "x": 1111.375,
+            "y": 441.546875,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "href": "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+          "title": "Conjuntos Deportivos",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 816.75,
+            "y": 547.515625,
+            "w": 271.625,
+            "h": 105.75
+          },
+          "thumb": {
+            "x": 827.75,
+            "y": 568.390625,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        }
+      ],
+      "brokenImages": 0,
+      "overflow": false,
+      "expected": [
+        {
+          "id": "remeras-personalizadas",
+          "title": "Remeras Personalizadas",
+          "href": "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+          "photo": true
+        },
+        {
+          "id": "camperas",
+          "title": "Camperas",
+          "href": "http://localhost:3000/productos/ficha/camperas",
+          "photo": false
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "title": "Conjuntos Deportivos",
+          "href": "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+          "photo": false
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "category": "merchandising",
+      "mosaic": "<nav id=\"categories\" class=\"mosaics\" aria-label=\"Elegí una categoría del catálogo\"><button class=\"mosaic\" type=\"button\" data-category=\"indumentaria\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/productos/indumentaria-corporativa.webp\" alt=\"\" style=\"object-position:80% 50%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/indumentaria-clubes.webp\" alt=\"\" style=\"object-position:55% 38%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m8 5 5-2c2 4 12 4 14 0l5 2 7 8-6 5-3-4v23H10V14l-3 4-6-5 7-8Z\"></path></svg></span><span class=\"category-name\">Indumentaria</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"merchandising\" aria-pressed=\"true\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/optimizadas/merchandising.webp\" alt=\"\" style=\"object-position:54% 28%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/gorras-personalizadas.webp\" alt=\"\" style=\"object-position:50% 52%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 8h25v23c0 5-5 8-12 8S5 36 5 31V8Z\"></path><path d=\"M30 12h4c9 0 9 14 0 14h-4M4 40h28\"></path></svg></span><span class=\"category-name\">Merchandising</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"grafica\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/trabajos/trabajo-03-stand.webp\" alt=\"\" style=\"object-position:80% 56%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/optimizadas/vidriera.webp\" alt=\"\" style=\"object-position:34% 25%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3 13 18-9 18 9-18 9-18-9ZM3 22l18 9 18-9M3 31l18 9 18-9\"></path></svg></span><span class=\"category-name\">Gráfica</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button></nav>",
+      "mosaicBoxes": [
+        {
+          "x": 28,
+          "y": 226.46875,
+          "w": 238.578125,
+          "h": 650
+        },
+        {
+          "x": 278.578125,
+          "y": 226.46875,
+          "w": 238.578125,
+          "h": 650
+        },
+        {
+          "x": 529.15625,
+          "y": 226.46875,
+          "w": 238.578125,
+          "h": 650
+        }
+      ],
+      "products": [
+        {
+          "id": "gorras",
+          "href": "http://localhost:3000/productos/ficha/gorras",
+          "title": "Gorras",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 816.75,
+            "y": 411.578125,
+            "w": 271.625,
+            "h": 104.75
+          },
+          "thumb": {
+            "x": 827.75,
+            "y": 431.953125,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "tazas",
+          "href": "http://localhost:3000/productos/ficha/tazas",
+          "title": "Tazas",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 1100.375,
+            "y": 411.578125,
+            "w": 271.625,
+            "h": 104.75
+          },
+          "thumb": {
+            "x": 1111.375,
+            "y": 431.953125,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "href": "http://localhost:3000/productos/ficha/buzos-y-hoodies",
+          "title": "Buzos y Hoodies",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 816.75,
+            "y": 528.328125,
+            "w": 271.625,
+            "h": 104
+          },
+          "thumb": {
+            "x": 827.75,
+            "y": 548.328125,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "llaveros",
+          "href": "http://localhost:3000/productos/ficha/llaveros",
+          "title": "Llaveros",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 1100.375,
+            "y": 528.328125,
+            "w": 271.625,
+            "h": 104
+          },
+          "thumb": {
+            "x": 1111.375,
+            "y": 548.328125,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "neceseres",
+          "href": "http://localhost:3000/productos/ficha/neceseres",
+          "title": "Neceseres",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 816.75,
+            "y": 644.328125,
+            "w": 271.625,
+            "h": 105.0625
+          },
+          "thumb": {
+            "x": 827.75,
+            "y": 664.859375,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "banderas",
+          "href": "http://localhost:3000/productos/ficha/banderas",
+          "title": "Banderas",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 1100.375,
+            "y": 644.328125,
+            "w": 271.625,
+            "h": 105.0625
+          },
+          "thumb": {
+            "x": 1111.375,
+            "y": 664.859375,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "regalos-empresariales",
+          "href": "http://localhost:3000/productos/ficha/regalos-empresariales",
+          "title": "Regalos Empresariales",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 816.75,
+            "y": 761.390625,
+            "w": 271.625,
+            "h": 105.75
+          },
+          "thumb": {
+            "x": 827.75,
+            "y": 782.265625,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "botineros",
+          "href": "http://localhost:3000/productos/ficha/botineros",
+          "title": "Botineros",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 1100.375,
+            "y": 761.390625,
+            "w": 271.625,
+            "h": 105.75
+          },
+          "thumb": {
+            "x": 1111.375,
+            "y": 782.265625,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "mochilas",
+          "href": "http://localhost:3000/productos/ficha/mochilas",
+          "title": "Mochilas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 816.75,
+            "y": 879.140625,
+            "w": 271.625,
+            "h": 104
+          },
+          "thumb": {
+            "x": 827.75,
+            "y": 899.140625,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "toallones",
+          "href": "http://localhost:3000/productos/ficha/toallones",
+          "title": "Toallones",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 1100.375,
+            "y": 879.140625,
+            "w": 271.625,
+            "h": 104
+          },
+          "thumb": {
+            "x": 1111.375,
+            "y": 899.140625,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "banderas-deportivas",
+          "href": "http://localhost:3000/productos/ficha/banderas-deportivas",
+          "title": "Banderas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 816.75,
+            "y": 995.140625,
+            "w": 271.625,
+            "h": 105.0625
+          },
+          "thumb": {
+            "x": 827.75,
+            "y": 1015.671875,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        }
+      ],
+      "brokenImages": 0,
+      "overflow": false,
+      "expected": [
+        {
+          "id": "gorras",
+          "title": "Gorras",
+          "href": "http://localhost:3000/productos/ficha/gorras",
+          "photo": true
+        },
+        {
+          "id": "tazas",
+          "title": "Tazas",
+          "href": "http://localhost:3000/productos/ficha/tazas",
+          "photo": true
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "title": "Buzos y Hoodies",
+          "href": "http://localhost:3000/productos/ficha/buzos-y-hoodies",
+          "photo": false
+        },
+        {
+          "id": "llaveros",
+          "title": "Llaveros",
+          "href": "http://localhost:3000/productos/ficha/llaveros",
+          "photo": false
+        },
+        {
+          "id": "neceseres",
+          "title": "Neceseres",
+          "href": "http://localhost:3000/productos/ficha/neceseres",
+          "photo": false
+        },
+        {
+          "id": "banderas",
+          "title": "Banderas",
+          "href": "http://localhost:3000/productos/ficha/banderas",
+          "photo": true
+        },
+        {
+          "id": "regalos-empresariales",
+          "title": "Regalos Empresariales",
+          "href": "http://localhost:3000/productos/ficha/regalos-empresariales",
+          "photo": false
+        },
+        {
+          "id": "botineros",
+          "title": "Botineros",
+          "href": "http://localhost:3000/productos/ficha/botineros",
+          "photo": false
+        },
+        {
+          "id": "mochilas",
+          "title": "Mochilas",
+          "href": "http://localhost:3000/productos/ficha/mochilas",
+          "photo": false
+        },
+        {
+          "id": "toallones",
+          "title": "Toallones",
+          "href": "http://localhost:3000/productos/ficha/toallones",
+          "photo": false
+        },
+        {
+          "id": "banderas-deportivas",
+          "title": "Banderas",
+          "href": "http://localhost:3000/productos/ficha/banderas-deportivas",
+          "photo": false
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "category": "grafica",
+      "mosaic": "<nav id=\"categories\" class=\"mosaics\" aria-label=\"Elegí una categoría del catálogo\"><button class=\"mosaic\" type=\"button\" data-category=\"indumentaria\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/productos/indumentaria-corporativa.webp\" alt=\"\" style=\"object-position:80% 50%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/indumentaria-clubes.webp\" alt=\"\" style=\"object-position:55% 38%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m8 5 5-2c2 4 12 4 14 0l5 2 7 8-6 5-3-4v23H10V14l-3 4-6-5 7-8Z\"></path></svg></span><span class=\"category-name\">Indumentaria</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"merchandising\" aria-pressed=\"false\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/optimizadas/merchandising.webp\" alt=\"\" style=\"object-position:54% 28%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/productos/gorras-personalizadas.webp\" alt=\"\" style=\"object-position:50% 52%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 8h25v23c0 5-5 8-12 8S5 36 5 31V8Z\"></path><path d=\"M30 12h4c9 0 9 14 0 14h-4M4 40h28\"></path></svg></span><span class=\"category-name\">Merchandising</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button><button class=\"mosaic\" type=\"button\" data-category=\"grafica\" aria-pressed=\"true\" aria-controls=\"opciones\"><img class=\"mosaic-photo primary\" src=\"../../public/images/trabajos/trabajo-03-stand.webp\" alt=\"\" style=\"object-position:80% 56%\"><img class=\"mosaic-photo secondary\" src=\"../../public/images/optimizadas/vidriera.webp\" alt=\"\" style=\"object-position:34% 25%\"><span class=\"selected-badge\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\"><path d=\"m4 12 5 5L20 6\"></path></svg></span><span class=\"category-band\"><span class=\"band-content\"><span class=\"band-icon\"><svg viewBox=\"0 0 42 44\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3 13 18-9 18 9-18 9-18-9ZM3 22l18 9 18-9M3 31l18 9 18-9\"></path></svg></span><span class=\"category-name\">Gráfica</span><span class=\"category-arrow\"><svg viewBox=\"0 0 10 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2 2 6 7-6 7\"></path></svg></span></span></span></button></nav>",
+      "mosaicBoxes": [
+        {
+          "x": 28,
+          "y": 226.46875,
+          "w": 238.578125,
+          "h": 650
+        },
+        {
+          "x": 278.578125,
+          "y": 226.46875,
+          "w": 238.578125,
+          "h": 650
+        },
+        {
+          "x": 529.15625,
+          "y": 226.46875,
+          "w": 238.578125,
+          "h": 650
+        }
+      ],
+      "products": [
+        {
+          "id": "lonas",
+          "href": "http://localhost:3000/productos/ficha/lonas",
+          "title": "Lonas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 816.75,
+            "y": 431.078125,
+            "w": 271.625,
+            "h": 104
+          },
+          "thumb": {
+            "x": 827.75,
+            "y": 451.078125,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "banners",
+          "href": "http://localhost:3000/productos/ficha/banners",
+          "title": "Banners",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 1100.375,
+            "y": 431.078125,
+            "w": 271.625,
+            "h": 104
+          },
+          "thumb": {
+            "x": 1111.375,
+            "y": 451.078125,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "vinilos",
+          "href": "http://localhost:3000/productos/ficha/vinilos",
+          "title": "Vinilos",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 816.75,
+            "y": 547.078125,
+            "w": 271.625,
+            "h": 104.75
+          },
+          "thumb": {
+            "x": 827.75,
+            "y": 567.453125,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "microperforados",
+          "href": "http://localhost:3000/productos/ficha/microperforados",
+          "title": "Microperforados",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 1100.375,
+            "y": 547.078125,
+            "w": 271.625,
+            "h": 104.75
+          },
+          "thumb": {
+            "x": 1111.375,
+            "y": 567.453125,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "backlite",
+          "href": "http://localhost:3000/productos/ficha/backlite",
+          "title": "Backlite",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 816.75,
+            "y": 663.828125,
+            "w": 271.625,
+            "h": 104
+          },
+          "thumb": {
+            "x": 827.75,
+            "y": 683.828125,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "marquesinas",
+          "href": "http://localhost:3000/productos/ficha/marquesinas",
+          "title": "Marquesinas",
+          "descriptions": 1,
+          "photo": false,
+          "fallback": false,
+          "box": {
+            "x": 1100.375,
+            "y": 663.828125,
+            "w": 271.625,
+            "h": 104
+          },
+          "thumb": {
+            "x": 1111.375,
+            "y": 683.828125,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "vidrieras",
+          "href": "http://localhost:3000/productos/ficha/vidrieras",
+          "title": "Vidrieras",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 816.75,
+            "y": 779.828125,
+            "w": 271.625,
+            "h": 104.75
+          },
+          "thumb": {
+            "x": 827.75,
+            "y": 800.203125,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "ploteo-vehicular",
+          "href": "http://localhost:3000/productos/ficha/ploteo-vehicular",
+          "title": "Ploteo Vehicular",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 1100.375,
+            "y": 779.828125,
+            "w": 271.625,
+            "h": 104.75
+          },
+          "thumb": {
+            "x": 1111.375,
+            "y": 800.203125,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        },
+        {
+          "id": "stands-y-carteleria",
+          "href": "http://localhost:3000/productos/ficha/stands-y-carteleria",
+          "title": "Stands y Cartelería",
+          "descriptions": 1,
+          "photo": true,
+          "fallback": false,
+          "box": {
+            "x": 816.75,
+            "y": 896.578125,
+            "w": 271.625,
+            "h": 104
+          },
+          "thumb": {
+            "x": 827.75,
+            "y": 916.578125,
+            "w": 54,
+            "h": 64
+          },
+          "titleFits": true
+        }
+      ],
+      "brokenImages": 0,
+      "overflow": false,
+      "expected": [
+        {
+          "id": "lonas",
+          "title": "Lonas",
+          "href": "http://localhost:3000/productos/ficha/lonas",
+          "photo": false
+        },
+        {
+          "id": "banners",
+          "title": "Banners",
+          "href": "http://localhost:3000/productos/ficha/banners",
+          "photo": false
+        },
+        {
+          "id": "vinilos",
+          "title": "Vinilos",
+          "href": "http://localhost:3000/productos/ficha/vinilos",
+          "photo": false
+        },
+        {
+          "id": "microperforados",
+          "title": "Microperforados",
+          "href": "http://localhost:3000/productos/ficha/microperforados",
+          "photo": false
+        },
+        {
+          "id": "backlite",
+          "title": "Backlite",
+          "href": "http://localhost:3000/productos/ficha/backlite",
+          "photo": false
+        },
+        {
+          "id": "marquesinas",
+          "title": "Marquesinas",
+          "href": "http://localhost:3000/productos/ficha/marquesinas",
+          "photo": false
+        },
+        {
+          "id": "vidrieras",
+          "title": "Vidrieras",
+          "href": "http://localhost:3000/productos/ficha/vidrieras",
+          "photo": true
+        },
+        {
+          "id": "ploteo-vehicular",
+          "title": "Ploteo Vehicular",
+          "href": "http://localhost:3000/productos/ficha/ploteo-vehicular",
+          "photo": true
+        },
+        {
+          "id": "stands-y-carteleria",
+          "title": "Stands y Cartelería",
+          "href": "http://localhost:3000/productos/ficha/stands-y-carteleria",
+          "photo": true
+        }
+      ]
+    }
+  ],
+  "checks": [],
+  "hashes": {
+    "AGENTS.md": "2a6b381b8269b0b28628e5290b98cbe61abdec42e01b5eace63f3c59024eaaf5",
+    "next.config.ts": "69ed25f6a69182d91ca7096d238f51e78697d23f945dcee08acbb22e05272643",
+    "package-lock.json": "b5bb48603b1b71fb6cb7dd8d94d99d80e10a335b75bc5005ba0e2ad9ad5bbbe4",
+    "package.json": "c11a701d660c720bb6d14944478b5e41fe9d12fa929e6c739906766e7bf46a7d",
+    "src/app/Hero.module.css": "21a222d809212be0a3f183a7f67f0b9bef5384e396e390d6ecc38a4a79d0d7d1",
+    "src/app/Process.module.css": "c389c402df5fcc58292bd5d5caf70748c1c7729de1a800bf087ad03277489889",
+    "src/app/contacto/page.tsx": "6bb762063ab9b24d5d43137795b4c462c84ecdece74d4a640f69e9a03463927b",
+    "src/app/faq/Faq.module.css": "ff3e9992f32fb04444ded5d2c1b441f587d52a235204187b97272d5ac8c1084c",
+    "src/app/faq/page.tsx": "8db4ba8b034605025d5e92aab788320941855cfc6db95867e665fb1c5e75702d",
+    "src/app/favicon.ico": "2b8ad2d33455a8f736fc3a8ebf8f0bdea8848ad4c0db48a2833bd0f9cd775932",
+    "src/app/globals.css": "169004213c38a54e035731aaa4e5812bff250fd287f49189786152067d79253c",
+    "src/app/layout.tsx": "24ed6bd3d1dacb781020783311ca7c491ce6d04f5f0f8e31bf98ac4786ba7b09",
+    "src/app/mi-consulta/page.tsx": "3596413a03baf980b44c2b497d1926e197e7636a5bdff41152c62fc693cfa58c",
+    "src/app/nosotros/page.tsx": "2cf75dbe0fdf128662bdb71be9231761e81029e2d4f8db96756fbdec3e6a9a9d",
+    "src/app/page.tsx": "71985b630ac1a7e5a6673efb983aaaa10ea299b56f9cb89a7483548e34ac3e8c",
+    "src/app/productos/ficha/[slug]/page.tsx": "18717825cdabdb190269a3aa937b150558e38aec3f3bee3f68f74c24765a8249",
+    "src/app/productos/grafica/page.tsx": "bac6415471f9bdd4f1a84f3dc7c3e1b1eb7d08db69cb21d7f24af95ade595c0e",
+    "src/app/productos/indumentaria/page.tsx": "355d29181632c10d762acdeffade86b84e0fc9b44f11f5609b3dc19d8d9f64fa",
+    "src/app/productos/indumentaria/remeras-personalizadas/page.tsx": "c93334a971a84480ab280c8ae7da2aa4fef2558bab8bf69d2b9b025c4e30d7db",
+    "src/app/productos/layout.tsx": "752aa8e1fa0e7d1930e518932d3d0a6258ef0af8857d641fff1e2f03e2fa746f",
+    "src/app/productos/merchandising/page.tsx": "0b1453bb553524cad93b9226637c966e2f47975a0fdedd2f956ca9c52cefe0ce",
+    "src/app/productos/page.tsx": "6b2545291cdf9e3de57bb72e723b87631033324c1fab791eab89f694e019d2f6",
+    "src/app/sitemap.ts": "591aeb5dd43814ac325cca992364947c7eef37acc219119a1857ab5b18468a69",
+    "src/app/soluciones/clubes-y-equipos/page.tsx": "28a139330acc7c2c8271455a27ea1faa96d023ff0d927bf7c05357f04a7797ba",
+    "src/app/soluciones/comercios/page.tsx": "d60c2e14da713f55834810da4c29b502fb88c02213650a8cbf71fb25c68e53da",
+    "src/app/soluciones/empresas/page.tsx": "c18e733196bee542cef8f1d8d7a342e4245599a3ba0efdb8c90bfb2b4b93c577",
+    "src/app/soluciones/eventos/page.tsx": "97ad9a9db40ace6a496149bd3d792f286014341a5ca9ebccca9361c02678e008",
+    "src/app/soluciones/obras/page.tsx": "0264664854137737de8b1ca2fbcf5290548b59e1023c8bf53d5e3871a55fc369",
+    "src/app/soluciones/page.tsx": "7fa8857047f78caaa55d6fe564daa0afccc669921e9277fe14ce08644318d2b1",
+    "src/app/trabajos-realizados/page.tsx": "e39331c9fb21829a24a6b066380738d851792fe2bdd15b30879fa3533506805b",
+    "src/components/Breadcrumb.tsx": "ec310032a96f8bf907f06aaa1883970cef87d78aa3ba28932646c802797646c7",
+    "src/components/Button.tsx": "bbb02c33d3454a8b7d4aa8c96a1e7d788fa4cf95e92e386657ed9d9f26251781",
+    "src/components/CatalogImage.tsx": "aad8dd6ae5db2e4ae2c02b45326445349f81eb9843c0f07d2d00aba121b2b857",
+    "src/components/CatalogIntro.tsx": "44fbf7851e28c69bedf6af2dae8d12cbe62a7593e7c252490176bc019bbddb00",
+    "src/components/ConsultationConflict.module.css": "e4add9cec62d727aaba61006ca140d38303f4978d57efd3d802bca0d2077cc47",
+    "src/components/ConsultationCustomerDetails.tsx": "f733e4035887e295c212be73e43fd82460a89da347669ed9f46a08d4a1e29e69",
+    "src/components/ConsultationCustomerDraft.tsx": "e890cb3ece9a004c4ec41d4f9353c729e340545d979e47edede46c7c9cdc2924",
+    "src/components/ConsultationIndicator.tsx": "52d0ce9ee1562afa2c6aff8194b24255bbf92d8ea16777b74af1ca44a5fb65f4",
+    "src/components/ConsultationItemSummary.tsx": "ab0a4cf6c830d8dc37b20b4a4d13687b27b8f59f221f2aebba387ddccd3244de",
+    "src/components/ConsultationPersistence.tsx": "bdca9b4061404419cddc8ef52322c86a50002d460471d2e35b8e90a3d37044e6",
+    "src/components/ConsultationProvider.tsx": "6a226c72b98aea5bc002f4bd95e74197c58d23ded138da28a7e483afcdd712c9",
+    "src/components/ConsultationRequest.tsx": "7db9f02d91dacbda79431e949315805c7fe8513ce1c902184129fbd7c8329e3a",
+    "src/components/ConsultationReview.module.css": "a7a60895c64f8f054ce648a1023b5a496c09595aa17447049d331373b0c2ea63",
+    "src/components/ConsultationReview.tsx": "ffe10e2ca5cc15ec217b50f2d6d0040dfeaa11d4fab522d0016e8c552c7e2b02",
+    "src/components/Footer.module.css": "a1dbd7eaf94d0e2e7774f4a2a1019321757cc5d31e5810d029f349bc2016ccc9",
+    "src/components/Footer.tsx": "89a10f3a9ad668ed9d0a83b2a092fbeba04de7a6cab94bf6756572a82b996715",
+    "src/components/Header.module.css": "c6e1b1f9b459645968166b1a7543f898a8ce7fa12d41dc1ebea88c2e4f43feac",
+    "src/components/Header.tsx": "36c37608c84a4d8afcac12c9cb9d90b1205d826a301f482b81316e653bf68619",
+    "src/components/HeroWorkCarousel.module.css": "3d503279a80a030411b7c8065b78e69f7658587ee101cd0a224e2dcea6841b6b",
+    "src/components/HeroWorkCarousel.tsx": "de1b7c0a9ccfda7c6a344245c1fe473ec286ec126f01a3ecc3369fabb65c12fa",
+    "src/components/IndumentariaGroup.tsx": "99798d9ede67754c06dcd23c5042dafcbf6d79dd261c7f022f0c53a1964e8213",
+    "src/components/LonasDevelopmentPreview.module.css": "a9eb38f278e936b2df8b1fa380fbc8686e1576008f393c4f27673dd0100b3901",
+    "src/components/LonasDevelopmentPreview.tsx": "f2e843b80906b681591c401a2ea500d08af430be548f4f62c5b548d19b4f301d",
+    "src/components/LonasGuidedWorkspace.tsx": "eb28f46824df5c6310f2599bc7af8f6cc2c90ae89c7e69c0c793f84b5f0f3cce",
+    "src/components/ProductCard.module.css": "646eaf70b344e861fe78c61914f04eb03f3060863e87f86ab741422f71095984",
+    "src/components/ProductCard.tsx": "2c219bbeb2cfe7b63c97413d34f191377d4e6147203d7fad311160101550eb60",
+    "src/components/ProductConsultation.tsx": "2e60455412668e4b3cd3730b20ba806c026c25a17faecfa582d22445de5f2eda",
+    "src/components/ProductDetail.module.css": "310431eabcfd9efa50d240393c0dd383005596d48f2d47d735e3f2e9a0cf4796",
+    "src/components/ProductDetail.tsx": "52a5b131030d4a04ea6fae90a79bbf2811e6a1000dff6bb709dc5d97d2b11d97",
+    "src/components/ProductGallery.tsx": "fdb9f374cc8b33c37d7f7d11007acadc560954f98259a62e63fec1eae788db84",
+    "src/components/ProductSelection.tsx": "29a10035234c464b80a957f9fcdd7ac0bea688e8a6793e180538a5218a5e676d",
+    "src/components/RemerasDevelopmentPreview.tsx": "f2e843b80906b681591c401a2ea500d08af430be548f4f62c5b548d19b4f301d",
+    "src/components/RemerasGuidedWorkspace.module.css": "b9fd5810866592ba20569cadd4bcbad7963db99d228c15e1ac8ca013a539ff96",
+    "src/components/RemerasGuidedWorkspace.tsx": "6dbed6db562539dbb2ada29c2404757120af9e7f0fefec51b827b53aaf85c8f5",
+    "src/components/RemerasProductDetail.module.css": "3f1cbb6427986d828a1c864152a39ff687beada1821e89e739792c6f7a8c531a",
+    "src/components/RemerasProductDetail.tsx": "c6c9bf05454b815a0966f013649dd16323b9ed3a95c04081db3f9e18e3f2ef7d",
+    "src/components/SectionDivider.tsx": "3155b74b5713fb86b01ab88e4976309a3f66aa3ab4e5eb67f7b963c919fd5969",
+    "src/components/SolutionCard.module.css": "57bf5de489c8b3d57f3362719b70624a2ccb9c0ad7c0267a3745ec88940071c2",
+    "src/components/SolutionCard.tsx": "11cbd21590e2690c26c0a71db9d05183451fc7d22c9a2c7cfdc772c4b244bd53",
+    "src/components/SolutionDetail.tsx": "2b34b56cd23affc96006b438cff5c192721e9741bf24461b80462b6954c9ac74",
+    "src/components/WorkGallery.module.css": "2a257cc937be66846edee9f03ca379d0e7131ae7be7e78e8ab9ffd2d9c293487",
+    "src/components/WorkGallery.tsx": "003207031f7a7c8c50f07da33e673b35a0bd370b3fcd16e4aa029d9870f505ee",
+    "src/components/guided/GuidedDevelopmentFrame.tsx": "4f88d533d11a0c8842b743c5fc01e875d2351ff5268455566cc4ab4ddbc974a0",
+    "src/components/guided/GuidedPreview.module.css": "7d959fda705becb9fe9779248e44953f12998f66b5802104c852e64b62ce21d8",
+    "src/components/guided/GuidedPreview.tsx": "6ee0d0cc0207bba525585e30a2ba9afe9322540b091f91918546993d96d661dc",
+    "src/components/guided/GuidedProductSelection.module.css": "6902af9373f52361b237782b3732814ba7718e2068b72e5b0046e21eb1aafa5c",
+    "src/components/guided/GuidedProductSelection.tsx": "39cc08826d80a645a3e2e9c8eebf888886276ee5ac6a85b4d43e1355bc68b988",
+    "src/components/guided/LonasConfigurationFields.module.css": "d67db483739485a37996107ab6a1c9157b53f73d38ed338e14a7722db1d00cd5",
+    "src/components/guided/LonasConfigurationFields.tsx": "b1e4cdac160710580f12c0d8f772dd1c096c38a38df5771b87b207ab079135da",
+    "src/components/guided/RemerasConfigurationFields.tsx": "21b27eed79f0599ddb82172d1640f2cde9d25f16ace28560ff63aa129471df95",
+    "src/components/guided/RequestedPreferenceField.tsx": "4ee956c7f859e7567d57c7eccc2fa9c709aa870a2da931791c07676d0d2098e0",
+    "src/components/guided/useGuidedSteps.ts": "b12f4c5df966b7bb2c1acc3d860bd828b3396bbb054c785e2eb7365915424ae1",
+    "src/data/catalogEntries.ts": "5525736938d74de9619a9af1b0719a348e3dc2c7d3e81ac3f77342e8f672e376",
+    "src/data/catalogNavigation.ts": "39d2974afb64eef521dbf758b7c658a0868b20ad3edd417d4d864cd3472e5093",
+    "src/data/faqs.ts": "d33d9eada342d44e06543a889a6176bc54926357ef8ad171951425e2b1722636",
+    "src/data/guidedCatalogs.ts": "0bbffc35a630c4a7ca850dd230de9f3b103a0cd0c95ad5bc49a3ff88e5566ced",
+    "src/data/guidedDemoCatalogs.ts": "79bfe2c402224def059336700404913831fe6842007ca51384cb1d350f7ba4ab",
+    "src/data/guidedPreferences.ts": "bd2c55fae99a1b03c25065b97b5d7209fef8ae28df38fdc99a0a9647aeff0759",
+    "src/data/indumentariaGroups.ts": "21689e553a62eeb1e644dd23775fee1ea637dd47c05e6096c96455465605a3a3",
+    "src/data/productImages.ts": "81c387772a6e3276599e1874d7c13b7656b84093712929dc1febf601af550927",
+    "src/data/solutionProfiles.ts": "0c194f99fcba3c8f4b0933a80193c6b195435d283dc371f5a79f61db04f2c079",
+    "src/data/trabajos.ts": "c50a03da1b46b9ce105795e41bdefa83b9c3b6bc793b8ac23fa65c5088dad188",
+    "src/data/visualAssets.ts": "106a90207d61daf331584b6ea04d8578f81929344257acf71d5a451d364c3ab3",
+    "src/lib/consultationConfiguration.ts": "d041919631fb6ee857d25256969f8677a8d585980a9ce388c3ef83a43f487889",
+    "src/lib/consultationMessage.ts": "b7a36cfa9d6a2f6d8fa28af85ad8c925d7ceaca2278d69509da623870268aab0",
+    "src/lib/consultationStore.ts": "12a69e9278c4715314b238c942132ecfd5816d93a5fcd6ac5c205e1dcc35eebb",
+    "src/lib/customerDetails.ts": "28bd61678eab40a027e76324a2f7534b434a40d924b323f0b54c62f1cd518797",
+    "src/lib/seo.ts": "43aee701fb2fe38722a2d2559a7623dc7a324f16a2513f042ba52593ff9f0b4e",
+    "src/lib/siteUrl.ts": "81ab19432b32d1c95a74d1464da96dfd3ab675cabbafd854ea777dba76d3ee2c",
+    "src/lib/whatsapp.ts": "fe37f50ca18513a30bf870e11d477e0d155a7992b1f44e26405abf45b14f5b04"
+  }
+}

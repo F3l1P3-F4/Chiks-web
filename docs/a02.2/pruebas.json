@@ -1,0 +1,1271 @@
+{
+  "views": [
+    {
+      "width": 320,
+      "category": "indumentaria",
+      "ids": [
+        "remeras-personalizadas",
+        "camperas",
+        "conjuntos-deportivos"
+      ],
+      "active": [
+        "indumentaria"
+      ],
+      "overflow": false,
+      "panelInternalScroll": false,
+      "panel": {
+        "x": 16,
+        "y": 491.5625,
+        "w": 273,
+        "h": 772.390625
+      },
+      "selector": {
+        "x": 16,
+        "y": 189.5625,
+        "w": 273,
+        "h": 282
+      },
+      "mosaics": [
+        {
+          "w": 273,
+          "h": 88,
+          "nameFits": true
+        },
+        {
+          "w": 273,
+          "h": 88,
+          "nameFits": true
+        },
+        {
+          "w": 273,
+          "h": 88,
+          "nameFits": true
+        }
+      ],
+      "missingPhotos": 2,
+      "brokenImages": [],
+      "hrefs": [
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/productos/indumentaria"
+      ]
+    },
+    {
+      "width": 320,
+      "category": "merchandising",
+      "ids": [
+        "gorras",
+        "tazas",
+        "buzos-y-hoodies",
+        "llaveros",
+        "neceseres",
+        "banderas",
+        "regalos-empresariales",
+        "botineros",
+        "mochilas",
+        "toallones",
+        "banderas-deportivas"
+      ],
+      "active": [
+        "merchandising"
+      ],
+      "overflow": false,
+      "panelInternalScroll": false,
+      "panel": {
+        "x": 16,
+        "y": 491.5625,
+        "w": 273,
+        "h": 1542.28125
+      },
+      "selector": {
+        "x": 16,
+        "y": 189.5625,
+        "w": 273,
+        "h": 282
+      },
+      "mosaics": [
+        {
+          "w": 273,
+          "h": 88,
+          "nameFits": true
+        },
+        {
+          "w": 273,
+          "h": 88,
+          "nameFits": true
+        },
+        {
+          "w": 273,
+          "h": 88,
+          "nameFits": true
+        }
+      ],
+      "missingPhotos": 8,
+      "brokenImages": [],
+      "hrefs": [
+        "http://localhost:3000/productos/ficha/gorras",
+        "http://localhost:3000/productos/ficha/tazas",
+        "http://localhost:3000/productos/ficha/buzos-y-hoodies",
+        "http://localhost:3000/productos/ficha/llaveros",
+        "http://localhost:3000/productos/ficha/neceseres",
+        "http://localhost:3000/productos/ficha/banderas",
+        "http://localhost:3000/productos/ficha/regalos-empresariales",
+        "http://localhost:3000/productos/ficha/botineros",
+        "http://localhost:3000/productos/ficha/mochilas",
+        "http://localhost:3000/productos/ficha/toallones",
+        "http://localhost:3000/productos/ficha/banderas-deportivas",
+        "http://localhost:3000/productos/merchandising"
+      ]
+    },
+    {
+      "width": 320,
+      "category": "grafica",
+      "ids": [
+        "lonas",
+        "banners",
+        "vinilos",
+        "microperforados",
+        "backlite",
+        "marquesinas",
+        "vidrieras",
+        "ploteo-vehicular",
+        "stands-y-carteleria"
+      ],
+      "active": [
+        "grafica"
+      ],
+      "overflow": false,
+      "panelInternalScroll": false,
+      "panel": {
+        "x": 16,
+        "y": 491.5625,
+        "w": 273,
+        "h": 1304.71875
+      },
+      "selector": {
+        "x": 16,
+        "y": 189.5625,
+        "w": 273,
+        "h": 282
+      },
+      "mosaics": [
+        {
+          "w": 273,
+          "h": 88,
+          "nameFits": true
+        },
+        {
+          "w": 273,
+          "h": 88,
+          "nameFits": true
+        },
+        {
+          "w": 273,
+          "h": 88,
+          "nameFits": true
+        }
+      ],
+      "missingPhotos": 6,
+      "brokenImages": [],
+      "hrefs": [
+        "http://localhost:3000/productos/ficha/lonas",
+        "http://localhost:3000/productos/ficha/banners",
+        "http://localhost:3000/productos/ficha/vinilos",
+        "http://localhost:3000/productos/ficha/microperforados",
+        "http://localhost:3000/productos/ficha/backlite",
+        "http://localhost:3000/productos/ficha/marquesinas",
+        "http://localhost:3000/productos/ficha/vidrieras",
+        "http://localhost:3000/productos/ficha/ploteo-vehicular",
+        "http://localhost:3000/productos/ficha/stands-y-carteleria",
+        "http://localhost:3000/productos/grafica"
+      ]
+    },
+    {
+      "width": 390,
+      "category": "indumentaria",
+      "ids": [
+        "remeras-personalizadas",
+        "camperas",
+        "conjuntos-deportivos"
+      ],
+      "active": [
+        "indumentaria"
+      ],
+      "overflow": false,
+      "panelInternalScroll": false,
+      "panel": {
+        "x": 16,
+        "y": 475.625,
+        "w": 343,
+        "h": 708.71875
+      },
+      "selector": {
+        "x": 16,
+        "y": 173.625,
+        "w": 343,
+        "h": 282
+      },
+      "mosaics": [
+        {
+          "w": 343,
+          "h": 88,
+          "nameFits": true
+        },
+        {
+          "w": 343,
+          "h": 88,
+          "nameFits": true
+        },
+        {
+          "w": 343,
+          "h": 88,
+          "nameFits": true
+        }
+      ],
+      "missingPhotos": 2,
+      "brokenImages": [],
+      "hrefs": [
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/productos/indumentaria"
+      ]
+    },
+    {
+      "width": 390,
+      "category": "merchandising",
+      "ids": [
+        "gorras",
+        "tazas",
+        "buzos-y-hoodies",
+        "llaveros",
+        "neceseres",
+        "banderas",
+        "regalos-empresariales",
+        "botineros",
+        "mochilas",
+        "toallones",
+        "banderas-deportivas"
+      ],
+      "active": [
+        "merchandising"
+      ],
+      "overflow": false,
+      "panelInternalScroll": false,
+      "panel": {
+        "x": 16,
+        "y": 475.625,
+        "w": 343,
+        "h": 1485.609375
+      },
+      "selector": {
+        "x": 16,
+        "y": 173.625,
+        "w": 343,
+        "h": 282
+      },
+      "mosaics": [
+        {
+          "w": 343,
+          "h": 88,
+          "nameFits": true
+        },
+        {
+          "w": 343,
+          "h": 88,
+          "nameFits": true
+        },
+        {
+          "w": 343,
+          "h": 88,
+          "nameFits": true
+        }
+      ],
+      "missingPhotos": 8,
+      "brokenImages": [],
+      "hrefs": [
+        "http://localhost:3000/productos/ficha/gorras",
+        "http://localhost:3000/productos/ficha/tazas",
+        "http://localhost:3000/productos/ficha/buzos-y-hoodies",
+        "http://localhost:3000/productos/ficha/llaveros",
+        "http://localhost:3000/productos/ficha/neceseres",
+        "http://localhost:3000/productos/ficha/banderas",
+        "http://localhost:3000/productos/ficha/regalos-empresariales",
+        "http://localhost:3000/productos/ficha/botineros",
+        "http://localhost:3000/productos/ficha/mochilas",
+        "http://localhost:3000/productos/ficha/toallones",
+        "http://localhost:3000/productos/ficha/banderas-deportivas",
+        "http://localhost:3000/productos/merchandising"
+      ]
+    },
+    {
+      "width": 390,
+      "category": "grafica",
+      "ids": [
+        "lonas",
+        "banners",
+        "vinilos",
+        "microperforados",
+        "backlite",
+        "marquesinas",
+        "vidrieras",
+        "ploteo-vehicular",
+        "stands-y-carteleria"
+      ],
+      "active": [
+        "grafica"
+      ],
+      "overflow": false,
+      "panelInternalScroll": false,
+      "panel": {
+        "x": 16,
+        "y": 475.625,
+        "w": 343,
+        "h": 1265.828125
+      },
+      "selector": {
+        "x": 16,
+        "y": 173.625,
+        "w": 343,
+        "h": 282
+      },
+      "mosaics": [
+        {
+          "w": 343,
+          "h": 88,
+          "nameFits": true
+        },
+        {
+          "w": 343,
+          "h": 88,
+          "nameFits": true
+        },
+        {
+          "w": 343,
+          "h": 88,
+          "nameFits": true
+        }
+      ],
+      "missingPhotos": 6,
+      "brokenImages": [],
+      "hrefs": [
+        "http://localhost:3000/productos/ficha/lonas",
+        "http://localhost:3000/productos/ficha/banners",
+        "http://localhost:3000/productos/ficha/vinilos",
+        "http://localhost:3000/productos/ficha/microperforados",
+        "http://localhost:3000/productos/ficha/backlite",
+        "http://localhost:3000/productos/ficha/marquesinas",
+        "http://localhost:3000/productos/ficha/vidrieras",
+        "http://localhost:3000/productos/ficha/ploteo-vehicular",
+        "http://localhost:3000/productos/ficha/stands-y-carteleria",
+        "http://localhost:3000/productos/grafica"
+      ]
+    },
+    {
+      "width": 768,
+      "category": "indumentaria",
+      "ids": [
+        "remeras-personalizadas",
+        "camperas",
+        "conjuntos-deportivos"
+      ],
+      "active": [
+        "indumentaria"
+      ],
+      "overflow": false,
+      "panelInternalScroll": false,
+      "panel": {
+        "x": 28,
+        "y": 489.078125,
+        "w": 697,
+        "h": 652.859375
+      },
+      "selector": {
+        "x": 28,
+        "y": 205.078125,
+        "w": 697,
+        "h": 260
+      },
+      "mosaics": [
+        {
+          "w": 221.65625,
+          "h": 260,
+          "nameFits": true
+        },
+        {
+          "w": 221.671875,
+          "h": 260,
+          "nameFits": true
+        },
+        {
+          "w": 221.671875,
+          "h": 260,
+          "nameFits": true
+        }
+      ],
+      "missingPhotos": 2,
+      "brokenImages": [],
+      "hrefs": [
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/productos/indumentaria"
+      ]
+    },
+    {
+      "width": 768,
+      "category": "merchandising",
+      "ids": [
+        "gorras",
+        "tazas",
+        "buzos-y-hoodies",
+        "llaveros",
+        "neceseres",
+        "banderas",
+        "regalos-empresariales",
+        "botineros",
+        "mochilas",
+        "toallones",
+        "banderas-deportivas"
+      ],
+      "active": [
+        "merchandising"
+      ],
+      "overflow": false,
+      "panelInternalScroll": false,
+      "panel": {
+        "x": 28,
+        "y": 489.078125,
+        "w": 697,
+        "h": 1036.90625
+      },
+      "selector": {
+        "x": 28,
+        "y": 205.078125,
+        "w": 697,
+        "h": 260
+      },
+      "mosaics": [
+        {
+          "w": 221.65625,
+          "h": 260,
+          "nameFits": true
+        },
+        {
+          "w": 221.671875,
+          "h": 260,
+          "nameFits": true
+        },
+        {
+          "w": 221.671875,
+          "h": 260,
+          "nameFits": true
+        }
+      ],
+      "missingPhotos": 8,
+      "brokenImages": [],
+      "hrefs": [
+        "http://localhost:3000/productos/ficha/gorras",
+        "http://localhost:3000/productos/ficha/tazas",
+        "http://localhost:3000/productos/ficha/buzos-y-hoodies",
+        "http://localhost:3000/productos/ficha/llaveros",
+        "http://localhost:3000/productos/ficha/neceseres",
+        "http://localhost:3000/productos/ficha/banderas",
+        "http://localhost:3000/productos/ficha/regalos-empresariales",
+        "http://localhost:3000/productos/ficha/botineros",
+        "http://localhost:3000/productos/ficha/mochilas",
+        "http://localhost:3000/productos/ficha/toallones",
+        "http://localhost:3000/productos/ficha/banderas-deportivas",
+        "http://localhost:3000/productos/merchandising"
+      ]
+    },
+    {
+      "width": 768,
+      "category": "grafica",
+      "ids": [
+        "lonas",
+        "banners",
+        "vinilos",
+        "microperforados",
+        "backlite",
+        "marquesinas",
+        "vidrieras",
+        "ploteo-vehicular",
+        "stands-y-carteleria"
+      ],
+      "active": [
+        "grafica"
+      ],
+      "overflow": false,
+      "panelInternalScroll": false,
+      "panel": {
+        "x": 28,
+        "y": 489.078125,
+        "w": 697,
+        "h": 908.78125
+      },
+      "selector": {
+        "x": 28,
+        "y": 205.078125,
+        "w": 697,
+        "h": 260
+      },
+      "mosaics": [
+        {
+          "w": 221.65625,
+          "h": 260,
+          "nameFits": true
+        },
+        {
+          "w": 221.671875,
+          "h": 260,
+          "nameFits": true
+        },
+        {
+          "w": 221.671875,
+          "h": 260,
+          "nameFits": true
+        }
+      ],
+      "missingPhotos": 6,
+      "brokenImages": [],
+      "hrefs": [
+        "http://localhost:3000/productos/ficha/lonas",
+        "http://localhost:3000/productos/ficha/banners",
+        "http://localhost:3000/productos/ficha/vinilos",
+        "http://localhost:3000/productos/ficha/microperforados",
+        "http://localhost:3000/productos/ficha/backlite",
+        "http://localhost:3000/productos/ficha/marquesinas",
+        "http://localhost:3000/productos/ficha/vidrieras",
+        "http://localhost:3000/productos/ficha/ploteo-vehicular",
+        "http://localhost:3000/productos/ficha/stands-y-carteleria",
+        "http://localhost:3000/productos/grafica"
+      ]
+    },
+    {
+      "width": 1024,
+      "category": "indumentaria",
+      "ids": [
+        "remeras-personalizadas",
+        "camperas",
+        "conjuntos-deportivos"
+      ],
+      "active": [
+        "indumentaria"
+      ],
+      "overflow": false,
+      "panelInternalScroll": false,
+      "panel": {
+        "x": 28,
+        "y": 491.578125,
+        "w": 953,
+        "h": 628.921875
+      },
+      "selector": {
+        "x": 28,
+        "y": 207.578125,
+        "w": 953,
+        "h": 260
+      },
+      "mosaics": [
+        {
+          "w": 307,
+          "h": 260,
+          "nameFits": true
+        },
+        {
+          "w": 307,
+          "h": 260,
+          "nameFits": true
+        },
+        {
+          "w": 307,
+          "h": 260,
+          "nameFits": true
+        }
+      ],
+      "missingPhotos": 2,
+      "brokenImages": [],
+      "hrefs": [
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/productos/indumentaria"
+      ]
+    },
+    {
+      "width": 1024,
+      "category": "merchandising",
+      "ids": [
+        "gorras",
+        "tazas",
+        "buzos-y-hoodies",
+        "llaveros",
+        "neceseres",
+        "banderas",
+        "regalos-empresariales",
+        "botineros",
+        "mochilas",
+        "toallones",
+        "banderas-deportivas"
+      ],
+      "active": [
+        "merchandising"
+      ],
+      "overflow": false,
+      "panelInternalScroll": false,
+      "panel": {
+        "x": 28,
+        "y": 491.578125,
+        "w": 953,
+        "h": 1022.03125
+      },
+      "selector": {
+        "x": 28,
+        "y": 207.578125,
+        "w": 953,
+        "h": 260
+      },
+      "mosaics": [
+        {
+          "w": 307,
+          "h": 260,
+          "nameFits": true
+        },
+        {
+          "w": 307,
+          "h": 260,
+          "nameFits": true
+        },
+        {
+          "w": 307,
+          "h": 260,
+          "nameFits": true
+        }
+      ],
+      "missingPhotos": 8,
+      "brokenImages": [],
+      "hrefs": [
+        "http://localhost:3000/productos/ficha/gorras",
+        "http://localhost:3000/productos/ficha/tazas",
+        "http://localhost:3000/productos/ficha/buzos-y-hoodies",
+        "http://localhost:3000/productos/ficha/llaveros",
+        "http://localhost:3000/productos/ficha/neceseres",
+        "http://localhost:3000/productos/ficha/banderas",
+        "http://localhost:3000/productos/ficha/regalos-empresariales",
+        "http://localhost:3000/productos/ficha/botineros",
+        "http://localhost:3000/productos/ficha/mochilas",
+        "http://localhost:3000/productos/ficha/toallones",
+        "http://localhost:3000/productos/ficha/banderas-deportivas",
+        "http://localhost:3000/productos/merchandising"
+      ]
+    },
+    {
+      "width": 1024,
+      "category": "grafica",
+      "ids": [
+        "lonas",
+        "banners",
+        "vinilos",
+        "microperforados",
+        "backlite",
+        "marquesinas",
+        "vidrieras",
+        "ploteo-vehicular",
+        "stands-y-carteleria"
+      ],
+      "active": [
+        "grafica"
+      ],
+      "overflow": false,
+      "panelInternalScroll": false,
+      "panel": {
+        "x": 28,
+        "y": 491.578125,
+        "w": 953,
+        "h": 904.03125
+      },
+      "selector": {
+        "x": 28,
+        "y": 207.578125,
+        "w": 953,
+        "h": 260
+      },
+      "mosaics": [
+        {
+          "w": 307,
+          "h": 260,
+          "nameFits": true
+        },
+        {
+          "w": 307,
+          "h": 260,
+          "nameFits": true
+        },
+        {
+          "w": 307,
+          "h": 260,
+          "nameFits": true
+        }
+      ],
+      "missingPhotos": 6,
+      "brokenImages": [],
+      "hrefs": [
+        "http://localhost:3000/productos/ficha/lonas",
+        "http://localhost:3000/productos/ficha/banners",
+        "http://localhost:3000/productos/ficha/vinilos",
+        "http://localhost:3000/productos/ficha/microperforados",
+        "http://localhost:3000/productos/ficha/backlite",
+        "http://localhost:3000/productos/ficha/marquesinas",
+        "http://localhost:3000/productos/ficha/vidrieras",
+        "http://localhost:3000/productos/ficha/ploteo-vehicular",
+        "http://localhost:3000/productos/ficha/stands-y-carteleria",
+        "http://localhost:3000/productos/grafica"
+      ]
+    },
+    {
+      "width": 1280,
+      "category": "indumentaria",
+      "ids": [
+        "remeras-personalizadas",
+        "camperas",
+        "conjuntos-deportivos"
+      ],
+      "active": [
+        "indumentaria"
+      ],
+      "overflow": false,
+      "panelInternalScroll": false,
+      "panel": {
+        "x": 703.75,
+        "y": 220.65625,
+        "w": 533.25,
+        "h": 689.046875
+      },
+      "selector": {
+        "x": 28,
+        "y": 220.65625,
+        "w": 651.75,
+        "h": 650
+      },
+      "mosaics": [
+        {
+          "w": 209.25,
+          "h": 650,
+          "nameFits": true
+        },
+        {
+          "w": 209.25,
+          "h": 650,
+          "nameFits": true
+        },
+        {
+          "w": 209.25,
+          "h": 650,
+          "nameFits": true
+        }
+      ],
+      "missingPhotos": 2,
+      "brokenImages": [],
+      "hrefs": [
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/productos/indumentaria"
+      ]
+    },
+    {
+      "width": 1280,
+      "category": "merchandising",
+      "ids": [
+        "gorras",
+        "tazas",
+        "buzos-y-hoodies",
+        "llaveros",
+        "neceseres",
+        "banderas",
+        "regalos-empresariales",
+        "botineros",
+        "mochilas",
+        "toallones",
+        "banderas-deportivas"
+      ],
+      "active": [
+        "merchandising"
+      ],
+      "overflow": false,
+      "panelInternalScroll": false,
+      "panel": {
+        "x": 703.75,
+        "y": 220.65625,
+        "w": 533.25,
+        "h": 1113.15625
+      },
+      "selector": {
+        "x": 28,
+        "y": 220.65625,
+        "w": 651.75,
+        "h": 650
+      },
+      "mosaics": [
+        {
+          "w": 209.25,
+          "h": 650,
+          "nameFits": true
+        },
+        {
+          "w": 209.25,
+          "h": 650,
+          "nameFits": true
+        },
+        {
+          "w": 209.25,
+          "h": 650,
+          "nameFits": true
+        }
+      ],
+      "missingPhotos": 8,
+      "brokenImages": [],
+      "hrefs": [
+        "http://localhost:3000/productos/ficha/gorras",
+        "http://localhost:3000/productos/ficha/tazas",
+        "http://localhost:3000/productos/ficha/buzos-y-hoodies",
+        "http://localhost:3000/productos/ficha/llaveros",
+        "http://localhost:3000/productos/ficha/neceseres",
+        "http://localhost:3000/productos/ficha/banderas",
+        "http://localhost:3000/productos/ficha/regalos-empresariales",
+        "http://localhost:3000/productos/ficha/botineros",
+        "http://localhost:3000/productos/ficha/mochilas",
+        "http://localhost:3000/productos/ficha/toallones",
+        "http://localhost:3000/productos/ficha/banderas-deportivas",
+        "http://localhost:3000/productos/merchandising"
+      ]
+    },
+    {
+      "width": 1280,
+      "category": "grafica",
+      "ids": [
+        "lonas",
+        "banners",
+        "vinilos",
+        "microperforados",
+        "backlite",
+        "marquesinas",
+        "vidrieras",
+        "ploteo-vehicular",
+        "stands-y-carteleria"
+      ],
+      "active": [
+        "grafica"
+      ],
+      "overflow": false,
+      "panelInternalScroll": false,
+      "panel": {
+        "x": 703.75,
+        "y": 220.65625,
+        "w": 533.25,
+        "h": 922.53125
+      },
+      "selector": {
+        "x": 28,
+        "y": 220.65625,
+        "w": 651.75,
+        "h": 650
+      },
+      "mosaics": [
+        {
+          "w": 209.25,
+          "h": 650,
+          "nameFits": true
+        },
+        {
+          "w": 209.25,
+          "h": 650,
+          "nameFits": true
+        },
+        {
+          "w": 209.25,
+          "h": 650,
+          "nameFits": true
+        }
+      ],
+      "missingPhotos": 6,
+      "brokenImages": [],
+      "hrefs": [
+        "http://localhost:3000/productos/ficha/lonas",
+        "http://localhost:3000/productos/ficha/banners",
+        "http://localhost:3000/productos/ficha/vinilos",
+        "http://localhost:3000/productos/ficha/microperforados",
+        "http://localhost:3000/productos/ficha/backlite",
+        "http://localhost:3000/productos/ficha/marquesinas",
+        "http://localhost:3000/productos/ficha/vidrieras",
+        "http://localhost:3000/productos/ficha/ploteo-vehicular",
+        "http://localhost:3000/productos/ficha/stands-y-carteleria",
+        "http://localhost:3000/productos/grafica"
+      ]
+    },
+    {
+      "width": 1440,
+      "category": "indumentaria",
+      "ids": [
+        "remeras-personalizadas",
+        "camperas",
+        "conjuntos-deportivos"
+      ],
+      "active": [
+        "indumentaria"
+      ],
+      "overflow": false,
+      "panelInternalScroll": false,
+      "panel": {
+        "x": 791.75,
+        "y": 226.46875,
+        "w": 605.25,
+        "h": 655.6875
+      },
+      "selector": {
+        "x": 28,
+        "y": 226.46875,
+        "w": 739.75,
+        "h": 650
+      },
+      "mosaics": [
+        {
+          "w": 238.578125,
+          "h": 650,
+          "nameFits": true
+        },
+        {
+          "w": 238.578125,
+          "h": 650,
+          "nameFits": true
+        },
+        {
+          "w": 238.578125,
+          "h": 650,
+          "nameFits": true
+        }
+      ],
+      "missingPhotos": 2,
+      "brokenImages": [],
+      "hrefs": [
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/productos/indumentaria"
+      ]
+    },
+    {
+      "width": 1440,
+      "category": "merchandising",
+      "ids": [
+        "gorras",
+        "tazas",
+        "buzos-y-hoodies",
+        "llaveros",
+        "neceseres",
+        "banderas",
+        "regalos-empresariales",
+        "botineros",
+        "mochilas",
+        "toallones",
+        "banderas-deportivas"
+      ],
+      "active": [
+        "merchandising"
+      ],
+      "overflow": false,
+      "panelInternalScroll": false,
+      "panel": {
+        "x": 791.75,
+        "y": 226.46875,
+        "w": 605.25,
+        "h": 1023.734375
+      },
+      "selector": {
+        "x": 28,
+        "y": 226.46875,
+        "w": 739.75,
+        "h": 650
+      },
+      "mosaics": [
+        {
+          "w": 238.578125,
+          "h": 650,
+          "nameFits": true
+        },
+        {
+          "w": 238.578125,
+          "h": 650,
+          "nameFits": true
+        },
+        {
+          "w": 238.578125,
+          "h": 650,
+          "nameFits": true
+        }
+      ],
+      "missingPhotos": 8,
+      "brokenImages": [],
+      "hrefs": [
+        "http://localhost:3000/productos/ficha/gorras",
+        "http://localhost:3000/productos/ficha/tazas",
+        "http://localhost:3000/productos/ficha/buzos-y-hoodies",
+        "http://localhost:3000/productos/ficha/llaveros",
+        "http://localhost:3000/productos/ficha/neceseres",
+        "http://localhost:3000/productos/ficha/banderas",
+        "http://localhost:3000/productos/ficha/regalos-empresariales",
+        "http://localhost:3000/productos/ficha/botineros",
+        "http://localhost:3000/productos/ficha/mochilas",
+        "http://localhost:3000/productos/ficha/toallones",
+        "http://localhost:3000/productos/ficha/banderas-deportivas",
+        "http://localhost:3000/productos/merchandising"
+      ]
+    },
+    {
+      "width": 1440,
+      "category": "grafica",
+      "ids": [
+        "lonas",
+        "banners",
+        "vinilos",
+        "microperforados",
+        "backlite",
+        "marquesinas",
+        "vidrieras",
+        "ploteo-vehicular",
+        "stands-y-carteleria"
+      ],
+      "active": [
+        "grafica"
+      ],
+      "overflow": false,
+      "panelInternalScroll": false,
+      "panel": {
+        "x": 791.75,
+        "y": 226.46875,
+        "w": 605.25,
+        "h": 924.109375
+      },
+      "selector": {
+        "x": 28,
+        "y": 226.46875,
+        "w": 739.75,
+        "h": 650
+      },
+      "mosaics": [
+        {
+          "w": 238.578125,
+          "h": 650,
+          "nameFits": true
+        },
+        {
+          "w": 238.578125,
+          "h": 650,
+          "nameFits": true
+        },
+        {
+          "w": 238.578125,
+          "h": 650,
+          "nameFits": true
+        }
+      ],
+      "missingPhotos": 6,
+      "brokenImages": [],
+      "hrefs": [
+        "http://localhost:3000/productos/ficha/lonas",
+        "http://localhost:3000/productos/ficha/banners",
+        "http://localhost:3000/productos/ficha/vinilos",
+        "http://localhost:3000/productos/ficha/microperforados",
+        "http://localhost:3000/productos/ficha/backlite",
+        "http://localhost:3000/productos/ficha/marquesinas",
+        "http://localhost:3000/productos/ficha/vidrieras",
+        "http://localhost:3000/productos/ficha/ploteo-vehicular",
+        "http://localhost:3000/productos/ficha/stands-y-carteleria",
+        "http://localhost:3000/productos/grafica"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "23 productos, categorías 3/11/9, seis anchos, cambio sin recarga, fotos, selección, sin desbordes ni scroll interno",
+      "result": "correcto"
+    },
+    {
+      "name": "Tabulación nativa, Enter, Espacio, foco conservado, categoría recuperada al recargar y cinco líneas separadas",
+      "result": "correcto"
+    },
+    {
+      "name": "Rutas reales y basePath; navegación a Tazas y Mi consulta mantiene selección previa sintética",
+      "result": "correcto"
+    },
+    {
+      "name": "Movimiento reducido y contraste de texto secundario sobre panel blanco",
+      "result": "correcto",
+      "contrast": 9.67059563204189
+    },
+    {
+      "name": "Hashes de archivos de producción y AGENTS.md conservados",
+      "result": "correcto",
+      "files": 100
+    }
+  ],
+  "routes": [
+    {
+      "href": "/productos/indumentaria/remeras-personalizadas",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/camperas",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/conjuntos-deportivos",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/gorras",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/tazas",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/buzos-y-hoodies",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/llaveros",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/neceseres",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/banderas",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/regalos-empresariales",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/botineros",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/mochilas",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/toallones",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/banderas-deportivas",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/lonas",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/banners",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/vinilos",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/microperforados",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/backlite",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/marquesinas",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/vidrieras",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/ploteo-vehicular",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/stands-y-carteleria",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/egresados",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/deportiva",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/empresarial",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/bandas",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/personalizada",
+      "status": 200
+    },
+    {
+      "href": "/productos/indumentaria",
+      "status": 200
+    },
+    {
+      "href": "/productos/merchandising",
+      "status": 200
+    },
+    {
+      "href": "/productos/grafica",
+      "status": 200
+    }
+  ],
+  "errors": []
+}
