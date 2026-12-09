@@ -1,0 +1,131 @@
+{
+  "widths": [
+    {
+      "width": 390,
+      "overflow": false,
+      "frames": [
+        {
+          "variant": "12A",
+          "width": 343,
+          "height": 228.65625,
+          "radius": "16px"
+        },
+        {
+          "variant": "12B",
+          "width": 343,
+          "height": 228.65625,
+          "radius": "16px"
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "frames": [
+        {
+          "variant": "12A",
+          "width": 346,
+          "height": 230.65625,
+          "radius": "16px"
+        },
+        {
+          "variant": "12B",
+          "width": 346,
+          "height": 230.65625,
+          "radius": "16px"
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "overflow": false,
+      "frames": [
+        {
+          "variant": "12A",
+          "width": 474,
+          "height": 316,
+          "radius": "16px"
+        },
+        {
+          "variant": "12B",
+          "width": 474,
+          "height": 316,
+          "radius": "16px"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "overflow": false,
+      "frames": [
+        {
+          "variant": "12A",
+          "width": 582,
+          "height": 388,
+          "radius": "16px"
+        },
+        {
+          "variant": "12B",
+          "width": 582,
+          "height": 388,
+          "radius": "16px"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "Las cinco fotos, sincronización y ciclo real 5 → 1 cada cuatro segundos",
+      "result": "correcto",
+      "detail": {
+        "cycleIntervals": [
+          4000.599999997765,
+          4003.10000000149,
+          4000.60000000149,
+          4008.39999999851,
+          4004.599999997765
+        ],
+        "layoutShift": 0,
+        "longTasks": [],
+        "rafP95": 17.100000000000364
+      }
+    },
+    {
+      "name": "Cuatro anchos; mismo marco, encuadre y fotos; capturas de reposo y transición",
+      "result": "correcto"
+    },
+    {
+      "name": "Pausa, teclado, foco, Escape y limpieza de temporizadores",
+      "result": "correcto"
+    },
+    {
+      "name": "Movimiento reducido: sin autoavance ni animación; navegación manual disponible",
+      "result": "correcto"
+    },
+    {
+      "name": "Pausa por hover y preferencia reducida cambiada durante la transición",
+      "result": "correcto"
+    },
+    {
+      "name": "Video real de ambas variantes sincronizadas",
+      "result": "correcto",
+      "detail": {
+        "drawnFrames": 63,
+        "seconds": 21.5
+      }
+    }
+  ],
+  "performance": {
+    "cycleIntervals": [
+      4000.599999997765,
+      4003.10000000149,
+      4000.60000000149,
+      4008.39999999851,
+      4004.599999997765
+    ],
+    "layoutShift": 0,
+    "longTasks": [],
+    "rafP95": 17.100000000000364
+  },
+  "errors": []
+}

@@ -1,0 +1,84 @@
+{
+  "widths": [
+    {
+      "width": 390,
+      "overflow": false,
+      "frames": [
+        {
+          "variant": "12A",
+          "width": 343,
+          "height": 228.65625,
+          "radius": "16px"
+        },
+        {
+          "variant": "12B",
+          "width": 343,
+          "height": 228.65625,
+          "radius": "16px"
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "frames": [
+        {
+          "variant": "12A",
+          "width": 346,
+          "height": 230.65625,
+          "radius": "16px"
+        },
+        {
+          "variant": "12B",
+          "width": 346,
+          "height": 230.65625,
+          "radius": "16px"
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "overflow": false,
+      "frames": [
+        {
+          "variant": "12A",
+          "width": 474,
+          "height": 316,
+          "radius": "16px"
+        },
+        {
+          "variant": "12B",
+          "width": 474,
+          "height": 316,
+          "radius": "16px"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "overflow": false,
+      "frames": [
+        {
+          "variant": "12A",
+          "width": 582,
+          "height": 388,
+          "radius": "16px"
+        },
+        {
+          "variant": "12B",
+          "width": 582,
+          "height": 388,
+          "radius": "16px"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "Cuatro anchos; mismo marco, encuadre y fotos; capturas de reposo y transición",
+      "result": "correcto"
+    }
+  ],
+  "performance": {},
+  "errors": []
+}

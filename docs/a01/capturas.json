@@ -1,0 +1,142 @@
+{
+  "measurements": [
+    {
+      "width": 390,
+      "scrollWidth": 375,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 81
+      },
+      "logo": {
+        "x": 16,
+        "y": 8.703125,
+        "width": 104,
+        "height": 62.578125
+      },
+      "contact": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "consultation": {
+        "x": 183.796875,
+        "y": 18,
+        "width": 102.375,
+        "height": 44
+      },
+      "viewport": {
+        "x": 16,
+        "y": 434.96875,
+        "width": 343,
+        "height": 214.375
+      }
+    },
+    {
+      "width": 768,
+      "scrollWidth": 753,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 753,
+        "height": 89
+      },
+      "logo": {
+        "x": 16,
+        "y": 7.890625,
+        "width": 120,
+        "height": 72.21875
+      },
+      "contact": {
+        "x": 379.046875,
+        "y": 22,
+        "width": 166.75,
+        "height": 44
+      },
+      "consultation": {
+        "x": 557.796875,
+        "y": 22,
+        "width": 102.375,
+        "height": 44
+      },
+      "viewport": {
+        "x": 403.8125,
+        "y": 167.796875,
+        "width": 333.1875,
+        "height": 208.234375
+      }
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1009,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1009,
+        "height": 89
+      },
+      "logo": {
+        "x": 24,
+        "y": 7.890625,
+        "width": 120,
+        "height": 72.21875
+      },
+      "contact": {
+        "x": 627.046875,
+        "y": 22,
+        "width": 166.75,
+        "height": 44
+      },
+      "consultation": {
+        "x": 805.796875,
+        "y": 22,
+        "width": 102.375,
+        "height": 44
+      },
+      "viewport": {
+        "x": 537.4375,
+        "y": 137,
+        "width": 439.5625,
+        "height": 274.71875
+      }
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1425,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1425,
+        "height": 89
+      },
+      "logo": {
+        "x": 36.5,
+        "y": 7.890625,
+        "width": 120,
+        "height": 72.21875
+      },
+      "contact": {
+        "x": 1107.375,
+        "y": 22,
+        "width": 166.75,
+        "height": 44
+      },
+      "consultation": {
+        "x": 1286.125,
+        "y": 22,
+        "width": 102.375,
+        "height": 44
+      },
+      "viewport": {
+        "x": 756.640625,
+        "y": 137,
+        "width": 563.859375,
+        "height": 352.40625
+      }
+    }
+  ],
+  "checks": [],
+  "errors": []
+}

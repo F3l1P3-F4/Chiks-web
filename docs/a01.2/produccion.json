@@ -1,0 +1,11 @@
+{
+  "widths": [],
+  "checks": [
+    {
+      "name": "Producción: comparación ausente; A01.1 sin barra y autoavance original de seis segundos",
+      "result": "correcto"
+    }
+  ],
+  "performance": {},
+  "errors": []
+}

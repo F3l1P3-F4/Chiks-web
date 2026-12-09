@@ -4,21 +4,37 @@
   border-bottom: 1px solid #e5e9f1;
 }
 
-/* El archivo original es cuadrado; se encuadra su margen vacío sin deformarlo. */
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 88px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 12px;
+}
+
+/* Encuadre del margen blanco original; la imagen mantiene su proporción cuadrada. */
 .logo {
   position: relative;
   display: block;
-  width: 132px;
+  width: 120px;
   aspect-ratio: 1080 / 650;
   overflow: hidden;
 }
 
 .logoImage {
   position: absolute;
-  top: -25%;
+  top: 0;
   left: 0;
   width: 100%;
   height: auto;
+  transform: translateY(-14.8%);
 }
 
 .navLink {
@@ -54,6 +70,7 @@
   font-size: 18px;
   font-weight: 700;
   line-height: 1.25;
+  min-height: 44px;
   white-space: nowrap;
 }
 
@@ -70,6 +87,12 @@
 @media (min-width: 1280px) {
   .contactGroup {
     border-left: 2px solid #07134b;
-    padding-left: 24px;
+    padding-left: 16px;
   }
+}
+
+@media (max-width: 639px) {
+  .bar { min-height: 80px; gap: 8px; }
+  .logo { width: 104px; }
+  .actions { gap: 8px; }
 }

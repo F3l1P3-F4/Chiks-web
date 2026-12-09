@@ -54,7 +54,7 @@ export default function Header() {
   return (
     <header className={`${styles.header} w-full relative z-50`}>
       <div className="max-w-[1400px] mx-auto px-4 lg:px-6">
-        <div className="flex items-center justify-between gap-5 h-20">
+        <div className={styles.bar}>
           
           {/* Logo */}
           <div className="flex-shrink-0">
@@ -122,8 +122,8 @@ export default function Header() {
           </nav>
 
           {/* CTA & Mobile Toggle */}
-          <div className="flex items-center gap-3 sm:gap-6">
-            <div className={`${styles.contactGroup} hidden sm:block`}>
+          <div className={styles.actions}>
+            <div className={`${styles.contactGroup} hidden sm:flex`}>
               <Link href="/contacto" className={styles.contact}>
                 <svg width="22" height="18" viewBox="0 0 22 18" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
                   <rect x="1" y="1" width="20" height="16" rx="1" />
@@ -132,6 +132,7 @@ export default function Header() {
                 Contacto
               </Link>
             </div>
+            <ConsultationIndicator onNavigate={closeMenu} />
             <button 
               ref={mobileMenuButtonRef}
               type="button"
@@ -145,10 +146,6 @@ export default function Header() {
             </button>
           </div>
         </div>
-      </div>
-
-      <div className="max-w-[1400px] mx-auto px-4 lg:px-6 pb-2 flex justify-end">
-        <ConsultationIndicator onNavigate={closeMenu} />
       </div>
 
       {/* Mobile Menu */}

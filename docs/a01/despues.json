@@ -1,0 +1,197 @@
+{
+  "measurements": [
+    {
+      "width": 390,
+      "scrollWidth": 375,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 375,
+        "height": 81
+      },
+      "logo": {
+        "x": 16,
+        "y": 8.703125,
+        "width": 104,
+        "height": 62.578125
+      },
+      "contact": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "consultation": {
+        "x": 185.21875,
+        "y": 18,
+        "width": 102.28125,
+        "height": 44
+      },
+      "viewport": {
+        "x": 16,
+        "y": 434.96875,
+        "width": 343,
+        "height": 214.375
+      }
+    },
+    {
+      "width": 768,
+      "scrollWidth": 753,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 753,
+        "height": 89
+      },
+      "logo": {
+        "x": 16,
+        "y": 7.890625,
+        "width": 120,
+        "height": 72.21875
+      },
+      "contact": {
+        "x": 384.046875,
+        "y": 22,
+        "width": 163.171875,
+        "height": 44
+      },
+      "consultation": {
+        "x": 559.21875,
+        "y": 22,
+        "width": 102.28125,
+        "height": 44
+      },
+      "viewport": {
+        "x": 403.8125,
+        "y": 167.796875,
+        "width": 333.1875,
+        "height": 208.234375
+      }
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1009,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1009,
+        "height": 89
+      },
+      "logo": {
+        "x": 24,
+        "y": 7.890625,
+        "width": 120,
+        "height": 72.21875
+      },
+      "contact": {
+        "x": 632.046875,
+        "y": 22,
+        "width": 163.171875,
+        "height": 44
+      },
+      "consultation": {
+        "x": 807.21875,
+        "y": 22,
+        "width": 102.28125,
+        "height": 44
+      },
+      "viewport": {
+        "x": 537.4375,
+        "y": 137,
+        "width": 439.5625,
+        "height": 274.71875
+      }
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1425,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1425,
+        "height": 89
+      },
+      "logo": {
+        "x": 36.5,
+        "y": 7.890625,
+        "width": 120,
+        "height": 72.21875
+      },
+      "contact": {
+        "x": 1111.046875,
+        "y": 22,
+        "width": 163.171875,
+        "height": 44
+      },
+      "consultation": {
+        "x": 1286.21875,
+        "y": 22,
+        "width": 102.28125,
+        "height": 44
+      },
+      "viewport": {
+        "x": 756.640625,
+        "y": 137,
+        "width": 563.859375,
+        "height": 352.40625
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "Header móvil: contador, Mi consulta, Escape, foco y enlaces",
+      "result": "correcto"
+    },
+    {
+      "name": "Catálogo: hover, clic, teclado y cierre de submenú",
+      "result": "correcto"
+    },
+    {
+      "name": "Regresión compartida y destinos del Header/Footer",
+      "result": "correcto",
+      "detail": {
+        "routes": [
+          "/",
+          "/productos",
+          "/soluciones",
+          "/trabajos-realizados",
+          "/nosotros",
+          "/faq",
+          "/contacto",
+          "/mi-consulta"
+        ]
+      }
+    },
+    {
+      "name": "Carrusel: 6 segundos reales, fundido 500 ms y cinco fotos en orden",
+      "result": "correcto",
+      "detail": {
+        "firstAdvanceMilliseconds": 6004.5,
+        "photos": [
+          "Remeras con estampados personalizados",
+          "Gráfica aplicada a una vidriera comercial",
+          "Stand con paneles gráficos para un evento",
+          "Vehículo con ploteo gráfico",
+          "Taza y cintas de merchandising deportivo"
+        ],
+        "animation": [
+          "0.5s",
+          "0.5s"
+        ]
+      }
+    },
+    {
+      "name": "Pausa con foco/hover y reinicio completo tras navegación manual",
+      "result": "correcto"
+    },
+    {
+      "name": "Pausa explícita accesible, movimiento reducido y controles manuales",
+      "result": "correcto"
+    },
+    {
+      "name": "Un único temporizador, limpieza al desmontar y ancho mínimo",
+      "result": "correcto"
+    }
+  ],
+  "errors": []
+}

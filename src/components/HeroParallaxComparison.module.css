@@ -1,0 +1,54 @@
+.dialog { position: fixed; inset: 0; isolation: isolate; margin: 0; padding: 0; border: 0; width: 100%; max-width: none; height: 100dvh; max-height: none; overflow-y: auto; color: #fff; font: inherit; }
+.dialog::backdrop { background: #031b50; }
+.content { max-width: 1240px; margin-inline: auto; padding: 32px 24px; }
+.heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 24px; margin-bottom: 24px; }
+.heading h1 { max-width: 740px; margin-bottom: 10px; font-size: clamp(28px, 3.2vw, 44px); font-weight: 800; line-height: 1.12; letter-spacing: -.025em; text-wrap: balance; }
+.heading p, .help { color: #c8daf2; font-size: 14px; line-height: 1.6; }
+.dialog button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 16px; border: 1px solid #90add1; border-radius: 12px; background: #031b50; color: #fff; font-size: 14px; font-weight: 600; cursor: pointer; }
+.heading button { flex-shrink: 0; }
+.dialog button:hover { background: #fff; color: #07134b; }
+.dialog button[aria-pressed=true] { background: #ed0084; border-color: #ed0084; color: #fff; }
+.dialog button:disabled { opacity: .5; cursor: wait; }
+.dialog button:focus-visible, .viewport:focus-visible { outline: 3px solid #8aeaff; outline-offset: 4px; }
+.toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 24px; margin-bottom: 28px; }
+.toolbar p { color: #c8daf2; font-size: 13px; line-height: 1.5; }
+.photoChoices { display: flex; gap: 8px; }
+.photoChoices button { width: 44px; padding-inline: 0; }
+.grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 28px; }
+.variant { min-width: 0; }
+.variantHeading { min-height: 90px; }
+.variantHeading h2 { display: flex; align-items: baseline; gap: 12px; margin-bottom: 8px; color: #8aeaff; font-size: 22px; font-weight: 800; line-height: 1.3; }
+.variantHeading h2 span { color: #fff; font-size: 19px; font-weight: 700; }
+.variantHeading p { max-width: 48ch; color: #c8daf2; font-size: 14px; line-height: 1.5; }
+.viewport { position: relative; width: 100%; aspect-ratio: 3/2; overflow: hidden; border: 1px solid #d7ecff; border-radius: 16px; background: #062252; box-shadow: 0 12px 32px rgb(0 0 0 / 18%); contain: layout paint; }
+.backdrop, .layer, .field { position: absolute; inset: 0; }
+.layer { overflow: hidden; }
+.image { object-fit: cover; }
+.incoming, .outgoing, .incoming .field, .outgoing .field { animation-duration: 650ms; animation-timing-function: cubic-bezier(.22,.68,.2,1); animation-fill-mode: both; }
+.lateral .incoming { animation-name: lateralIn; }
+.lateral .outgoing { animation-name: lateralOut; }
+.lateral .incoming .field { animation-name: counterIn; }
+.lateral .outgoing .field { animation-name: counterOut; }
+.soft .incoming { animation-name: softIn; }
+.soft .outgoing { animation-name: softOut; }
+.soft .incoming .field { animation-name: subtleCounter; }
+.caption { margin-top: 12px; color: #c8daf2; font-size: 13px; line-height: 1.5; }
+.help { max-width: 90ch; margin-top: 28px; }
+@keyframes lateralIn { from { transform: translateX(100%); } to { transform: translateX(0); } }
+@keyframes lateralOut { from { transform: translateX(0); } to { transform: translateX(-100%); } }
+@keyframes counterIn { from { transform: translateX(-14%); } to { transform: translateX(0); } }
+@keyframes counterOut { from { transform: translateX(0); } to { transform: translateX(14%); } }
+@keyframes softIn { from { transform: translateX(4%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+@keyframes softOut { from { transform: translateX(0); opacity: 1; } to { transform: translateX(-2.5%); opacity: 0; } }
+@keyframes subtleCounter { from { transform: translateX(-1.5%); } to { transform: translateX(0); } }
+@media (max-width: 767px) {
+  .content { padding: 24px 16px; }
+  .heading { flex-direction: column; gap: 16px; }
+  .toolbar { gap: 12px; margin-bottom: 24px; }
+  .grid { grid-template-columns: minmax(0,1fr); gap: 28px; }
+  .variantHeading { min-height: 0; margin-bottom: 14px; }
+  .variantHeading h2 { flex-wrap: wrap; gap: 4px 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .incoming, .outgoing, .incoming .field, .outgoing .field { animation: none; }
+}

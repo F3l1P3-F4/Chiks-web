@@ -1,0 +1,16 @@
+{
+  "widths": [],
+  "checks": [
+    {
+      "name": "Video real de ambas variantes sincronizadas",
+      "result": "correcto",
+      "detail": {
+        "drawnFrames": 36,
+        "seconds": 22.302,
+        "source": "Capturas reales del viewport completo mediante CDP; sin alterar temporizadores"
+      }
+    }
+  ],
+  "performance": {},
+  "errors": []
+}

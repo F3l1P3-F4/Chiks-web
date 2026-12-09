@@ -1,0 +1,12 @@
+{
+  "width": 390,
+  "cpuThrottle": 4,
+  "seconds": 8.7,
+  "rafP95": 16.899999999999636,
+  "longTasks": [
+    62,
+    99
+  ],
+  "layoutShift": 0,
+  "photo": 3
+}
