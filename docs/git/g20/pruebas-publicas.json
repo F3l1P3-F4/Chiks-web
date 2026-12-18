@@ -1,0 +1,490 @@
+{
+  "catalog": [
+    {
+      "width": 1440,
+      "id": "indumentaria",
+      "count": 3
+    },
+    {
+      "width": 1440,
+      "id": "merchandising",
+      "count": 11
+    },
+    {
+      "width": 1440,
+      "id": "grafica",
+      "count": 9
+    },
+    {
+      "width": 390,
+      "id": "indumentaria",
+      "count": 3
+    },
+    {
+      "width": 390,
+      "id": "merchandising",
+      "count": 11
+    },
+    {
+      "width": 390,
+      "id": "grafica",
+      "count": 9
+    }
+  ],
+  "solutions": [
+    {
+      "width": 1440,
+      "id": "clubes-y-equipos",
+      "perPage": 3,
+      "pages": 3,
+      "products": [
+        "conjuntos-deportivos",
+        "remeras-personalizadas",
+        "botineros",
+        "banderas-deportivas",
+        "mochilas",
+        "toallones",
+        "gorras",
+        "camperas",
+        "banderas"
+      ],
+      "dots": 3,
+      "arrows": true,
+      "dotsWorking": true
+    },
+    {
+      "width": 1440,
+      "id": "comercios",
+      "perPage": 3,
+      "pages": 2,
+      "products": [
+        "vinilos",
+        "marquesinas",
+        "vidrieras",
+        "ploteo-vehicular",
+        "microperforados",
+        "backlite"
+      ],
+      "dots": 2,
+      "arrows": true,
+      "dotsWorking": true
+    },
+    {
+      "width": 1440,
+      "id": "eventos",
+      "perPage": 3,
+      "pages": 3,
+      "products": [
+        "banners",
+        "stands-y-carteleria",
+        "tazas",
+        "gorras",
+        "remeras-personalizadas",
+        "buzos-y-hoodies",
+        "llaveros",
+        "lonas"
+      ],
+      "dots": 3,
+      "arrows": true,
+      "dotsWorking": true
+    },
+    {
+      "width": 1440,
+      "id": "empresas",
+      "perPage": 3,
+      "pages": 3,
+      "products": [
+        "remeras-personalizadas",
+        "regalos-empresariales",
+        "buzos-y-hoodies",
+        "tazas",
+        "camperas",
+        "llaveros",
+        "neceseres",
+        "ploteo-vehicular",
+        "vinilos"
+      ],
+      "dots": 3,
+      "arrows": true,
+      "dotsWorking": true
+    },
+    {
+      "width": 1440,
+      "id": "obras",
+      "perPage": 3,
+      "pages": 2,
+      "products": [
+        "lonas",
+        "banners",
+        "stands-y-carteleria",
+        "vinilos"
+      ],
+      "dots": 2,
+      "arrows": true,
+      "dotsWorking": true
+    },
+    {
+      "width": 390,
+      "id": "clubes-y-equipos",
+      "perPage": 1,
+      "pages": 9,
+      "products": [
+        "conjuntos-deportivos",
+        "remeras-personalizadas",
+        "botineros",
+        "banderas-deportivas",
+        "mochilas",
+        "toallones",
+        "gorras",
+        "camperas",
+        "banderas"
+      ],
+      "dots": 9,
+      "arrows": true,
+      "dotsWorking": true
+    },
+    {
+      "width": 390,
+      "id": "comercios",
+      "perPage": 1,
+      "pages": 6,
+      "products": [
+        "vinilos",
+        "marquesinas",
+        "vidrieras",
+        "ploteo-vehicular",
+        "microperforados",
+        "backlite"
+      ],
+      "dots": 6,
+      "arrows": true,
+      "dotsWorking": true
+    },
+    {
+      "width": 390,
+      "id": "eventos",
+      "perPage": 1,
+      "pages": 8,
+      "products": [
+        "banners",
+        "stands-y-carteleria",
+        "tazas",
+        "gorras",
+        "remeras-personalizadas",
+        "buzos-y-hoodies",
+        "llaveros",
+        "lonas"
+      ],
+      "dots": 8,
+      "arrows": true,
+      "dotsWorking": true
+    },
+    {
+      "width": 390,
+      "id": "empresas",
+      "perPage": 1,
+      "pages": 9,
+      "products": [
+        "remeras-personalizadas",
+        "regalos-empresariales",
+        "buzos-y-hoodies",
+        "tazas",
+        "camperas",
+        "llaveros",
+        "neceseres",
+        "ploteo-vehicular",
+        "vinilos"
+      ],
+      "dots": 9,
+      "arrows": true,
+      "dotsWorking": true
+    },
+    {
+      "width": 390,
+      "id": "obras",
+      "perPage": 1,
+      "pages": 4,
+      "products": [
+        "lonas",
+        "banners",
+        "stands-y-carteleria",
+        "vinilos"
+      ],
+      "dots": 4,
+      "arrows": true,
+      "dotsWorking": true
+    }
+  ],
+  "galleries": [
+    {
+      "width": 1440,
+      "id": "indumentaria-personalizada",
+      "opened": true,
+      "returned": true
+    },
+    {
+      "width": 1440,
+      "id": "grafica-comercial",
+      "opened": true,
+      "returned": true
+    },
+    {
+      "width": 1440,
+      "id": "produccion-de-eventos",
+      "opened": true,
+      "returned": true
+    },
+    {
+      "width": 1440,
+      "id": "merchandising-personalizado",
+      "opened": true,
+      "returned": true
+    },
+    {
+      "width": 1440,
+      "id": "grafica-para-obras",
+      "opened": true,
+      "returned": true
+    },
+    {
+      "width": 390,
+      "id": "indumentaria-personalizada",
+      "opened": true,
+      "returned": true
+    },
+    {
+      "width": 390,
+      "id": "grafica-comercial",
+      "opened": true,
+      "returned": true
+    },
+    {
+      "width": 390,
+      "id": "produccion-de-eventos",
+      "opened": true,
+      "returned": true
+    },
+    {
+      "width": 390,
+      "id": "merchandising-personalizado",
+      "opened": true,
+      "returned": true
+    },
+    {
+      "width": 390,
+      "id": "grafica-para-obras",
+      "opened": true,
+      "returned": true
+    }
+  ],
+  "products": [
+    {
+      "href": "/Chiks-web/productos/indumentaria/remeras-personalizadas",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/camperas",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/conjuntos-deportivos",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/gorras",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/tazas",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/buzos-y-hoodies",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/llaveros",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/neceseres",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/banderas",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/regalos-empresariales",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/botineros",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/mochilas",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/toallones",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/banderas-deportivas",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/lonas",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/banners",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/vinilos",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/microperforados",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/backlite",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/marquesinas",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/vidrieras",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/ploteo-vehicular",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/stands-y-carteleria",
+      "status": 200
+    }
+  ],
+  "resources": [
+    {
+      "path": "/Chiks-web/_next/static/chunks/286t6k5n2olvp.css",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/chunks/3afqb9gorj9zq.css",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/chunks/3p5p5agy-5ffl.css",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/chunks/1wnov70f88xjy.js",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/chunks/3jn_x8ihwq16e.js",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/chunks/0u941-9fuos3g.js",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/chunks/turbopack-0amq3fz0yqvkw.js",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/chunks/0_f61l5rsfg_8.js",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/chunks/2_qal85v_uqe2.js",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/chunks/15twwkeb1s5g8.js",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/media/logo.16cpfui2z97be.webp",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/media/indumentaria-corporativa.03vcim0q9hwvv.webp",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/media/indumentaria-clubes.1wbvf9xybc-le.webp",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/media/merchandising.33y-3w4b1cf-5.webp",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/media/gorras-personalizadas.3n2pczl-ozus7.webp",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/media/trabajo-03-stand.1mg-ncbd6lj5q.webp",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/media/vidriera.0e335yi06ai4g.webp",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/chunks/1pcw6gskne7pf.js",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/chunks/2r6oxftsglvmw.js",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/chunks/3_6964q8826kv.js",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/chunks/0n4fo-x_1-26i.js",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/media/clubes.1-4u2wfmqqn_8.webp",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/media/uniformes-corporativos.3b3dy_i_n4s9b.webp",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/media/carteleria.2biqlnop5chu3.webp",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/chunks/1xx_1o0xbdjwm.js",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/chunks/37lsm_hjevrb4.js",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/chunks/3_65_tsprh7ra.js",
+      "status": 200
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

@@ -1,0 +1,70 @@
+{
+  "views": [
+    {
+      "width": 1440,
+      "recipient": "5491163372060",
+      "products": 1,
+      "messageExact": true,
+      "preventedExternalNavigation": true,
+      "preservedAfterReload": true,
+      "privacy": true,
+      "consentInvalidatedOnChange": true,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "recipient": "5491163372060",
+      "products": 2,
+      "messageExact": true,
+      "preventedExternalNavigation": true,
+      "preservedAfterReload": true,
+      "privacy": true,
+      "consentInvalidatedOnChange": true,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "recipient": "5491163372060",
+      "products": 1,
+      "messageExact": true,
+      "preventedExternalNavigation": true,
+      "preservedAfterReload": true,
+      "privacy": true,
+      "consentInvalidatedOnChange": true,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "recipient": "5491163372060",
+      "products": 2,
+      "messageExact": true,
+      "preventedExternalNavigation": true,
+      "preservedAfterReload": true,
+      "privacy": true,
+      "consentInvalidatedOnChange": true,
+      "overflow": false
+    }
+  ],
+  "empty": [
+    {
+      "width": 1440,
+      "noCustomerForm": true,
+      "noWhatsAppAction": true
+    },
+    {
+      "width": 390,
+      "noCustomerForm": true,
+      "noWhatsAppAction": true
+    }
+  ],
+  "longMessage": {
+    "completeCopy": true,
+    "textNotTruncated": true,
+    "emptyChatUrl": true,
+    "recipient": "5491163372060",
+    "productsRetained": true
+  },
+  "networkAttempts": [],
+  "errors": [],
+  "passed": true
+}
