@@ -1,0 +1,132 @@
+{
+  "description": "Prendas confeccionadas y estampadas en nuestro taller para colegios, clubes, empresas y proyectos independientes. Producción directa sin intermediarios.",
+  "groups": [
+    {
+      "slug": "egresados",
+      "title": "Egresados",
+      "description": "Buzos, camperas, remeras y chombas para egresados de todos los niveles. Diseños exclusivos con bordado y serigrafía.",
+      "href": "/productos/ficha/egresados",
+      "photo": null,
+      "products": [
+        "/productos/indumentaria/remeras-personalizadas"
+      ]
+    },
+    {
+      "slug": "deportiva",
+      "title": "Deportiva",
+      "description": "Camisetas, shorts y conjuntos técnicos para clubes y equipos. Confección en Dry Fit y telas de alto rendimiento con sublimación full color.",
+      "href": "/productos/ficha/deportiva",
+      "photo": "/images/productos/indumentaria-clubes.webp",
+      "products": [
+        "/productos/ficha/conjuntos-deportivos"
+      ]
+    },
+    {
+      "slug": "empresarial",
+      "title": "Empresarial",
+      "description": "Uniformes de trabajo, chombas, remeras de staff y ropa de abrigo corporativa con identificación duradera de marca.",
+      "href": "/productos/ficha/empresarial",
+      "photo": "/images/productos/uniformes-corporativos.webp",
+      "products": [
+        "/productos/indumentaria/remeras-personalizadas"
+      ]
+    },
+    {
+      "slug": "bandas",
+      "title": "Bandas",
+      "description": "Remeras, buzos y merchandising textil para bandas, músicos y eventos culturales. Estampados de alta resolución y fidelidad de color.",
+      "href": "/productos/ficha/bandas",
+      "photo": null,
+      "products": []
+    },
+    {
+      "slug": "personalizada",
+      "title": "Personalizada",
+      "description": "Prendas personalizadas a medida para marcas independientes, promociones o diseños propios con variedad de técnicas de estampado.",
+      "href": "/productos/ficha/personalizada",
+      "photo": "/images/productos/indumentaria-corporativa.webp",
+      "products": [
+        "/productos/indumentaria/remeras-personalizadas",
+        "/productos/ficha/camperas"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "photo": {
+        "src": {
+          "src": "/images/productos/indumentaria-corporativa.webp"
+        },
+        "alt": "Remeras con estampados corporativos"
+      },
+      "additionalPhotos": [
+        {
+          "src": {
+            "src": "/images/productos/indumentaria-clubes.webp"
+          },
+          "alt": "Remera personalizada para un club"
+        }
+      ],
+      "title": "Remeras Personalizadas",
+      "category": "Indumentaria",
+      "categorySlug": "indumentaria",
+      "description": "Remeras personalizadas para uniformes, egresados, eventos y merchandising.",
+      "applications": "Uniformes, indumentaria para egresados, eventos y merchandising.",
+      "customization": "Aplicación de un logo o diseño propio.",
+      "faqs": [
+        {
+          "question": "¿Se puede sublimar sobre una remera negra?"
+        },
+        {
+          "question": "¿Cuánto demora el pedido?"
+        }
+      ],
+      "slug": "remeras-personalizadas",
+      "href": "/productos/indumentaria/remeras-personalizadas",
+      "guide": "/images/catalogo/guias/remeras-personalizadas.webp"
+    },
+    {
+      "title": "Camperas",
+      "category": "Indumentaria",
+      "categorySlug": "indumentaria",
+      "description": "Camperas de abrigo y rompevientos con logo bordado o estampado.",
+      "applications": "Prendas de abrigo y rompevientos con identificación de marca.",
+      "variants": [
+        "De abrigo",
+        "Rompevientos"
+      ],
+      "customization": "Logo bordado o estampado.",
+      "slug": "camperas",
+      "href": "/productos/ficha/camperas",
+      "guide": "/images/catalogo/guias/camperas.webp"
+    },
+    {
+      "title": "Conjuntos Deportivos",
+      "category": "Indumentaria",
+      "categorySlug": "indumentaria",
+      "description": "Camisetas y shorts diseñados a medida para clubes y equipos.",
+      "applications": "Indumentaria para clubes y equipos.",
+      "features": [
+        "Camiseta y short"
+      ],
+      "slug": "conjuntos-deportivos",
+      "href": "/productos/ficha/conjuntos-deportivos",
+      "guide": "/images/catalogo/guias/conjuntos-deportivos.webp"
+    },
+    {
+      "title": "Buzos y Hoodies",
+      "category": "Merchandising",
+      "categorySlug": "merchandising",
+      "description": "Buzos clásicos y hoodies con capucha, personalizados con estampado o bordado para marcas o eventos.",
+      "applications": "Indumentaria para marcas y eventos.",
+      "variants": [
+        "Buzo clásico",
+        "Hoodie con capucha"
+      ],
+      "customization": "Estampado o bordado.",
+      "slug": "buzos-y-hoodies",
+      "href": "/productos/ficha/buzos-y-hoodies",
+      "guide": "/images/catalogo/guias/buzos-y-hoodies.webp"
+    }
+  ]
+}

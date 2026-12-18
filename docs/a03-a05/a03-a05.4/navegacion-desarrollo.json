@@ -1,0 +1,607 @@
+{
+  "production": false,
+  "navigation": [
+    {
+      "width": 1440,
+      "homeToCatalog": true
+    },
+    {
+      "width": 1440,
+      "category": "indumentaria",
+      "products": [
+        {
+          "id": "remeras-personalizadas",
+          "href": "/productos/indumentaria/remeras-personalizadas"
+        },
+        {
+          "id": "camperas",
+          "href": "/productos/ficha/camperas"
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "href": "/productos/ficha/conjuntos-deportivos"
+        }
+      ],
+      "groups": [
+        "Egresados",
+        "Deportiva",
+        "Empresarial",
+        "Bandas",
+        "Personalizada"
+      ],
+      "groupActions": 0,
+      "overflow": false,
+      "menuClosed": true
+    },
+    {
+      "width": 1440,
+      "category": "merchandising",
+      "products": [
+        {
+          "id": "gorras",
+          "href": "/productos/ficha/gorras"
+        },
+        {
+          "id": "tazas",
+          "href": "/productos/ficha/tazas"
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "href": "/productos/ficha/buzos-y-hoodies"
+        },
+        {
+          "id": "llaveros",
+          "href": "/productos/ficha/llaveros"
+        },
+        {
+          "id": "neceseres",
+          "href": "/productos/ficha/neceseres"
+        },
+        {
+          "id": "banderas",
+          "href": "/productos/ficha/banderas"
+        },
+        {
+          "id": "regalos-empresariales",
+          "href": "/productos/ficha/regalos-empresariales"
+        },
+        {
+          "id": "botineros",
+          "href": "/productos/ficha/botineros"
+        },
+        {
+          "id": "mochilas",
+          "href": "/productos/ficha/mochilas"
+        },
+        {
+          "id": "toallones",
+          "href": "/productos/ficha/toallones"
+        },
+        {
+          "id": "banderas-deportivas",
+          "href": "/productos/ficha/banderas-deportivas"
+        }
+      ],
+      "groups": [
+        "General",
+        "Deportiva"
+      ],
+      "groupActions": 0,
+      "overflow": false,
+      "menuClosed": true
+    },
+    {
+      "width": 1440,
+      "category": "grafica",
+      "products": [
+        {
+          "id": "lonas",
+          "href": "/productos/ficha/lonas"
+        },
+        {
+          "id": "banners",
+          "href": "/productos/ficha/banners"
+        },
+        {
+          "id": "vinilos",
+          "href": "/productos/ficha/vinilos"
+        },
+        {
+          "id": "microperforados",
+          "href": "/productos/ficha/microperforados"
+        },
+        {
+          "id": "backlite",
+          "href": "/productos/ficha/backlite"
+        },
+        {
+          "id": "marquesinas",
+          "href": "/productos/ficha/marquesinas"
+        },
+        {
+          "id": "vidrieras",
+          "href": "/productos/ficha/vidrieras"
+        },
+        {
+          "id": "ploteo-vehicular",
+          "href": "/productos/ficha/ploteo-vehicular"
+        },
+        {
+          "id": "stands-y-carteleria",
+          "href": "/productos/ficha/stands-y-carteleria"
+        }
+      ],
+      "groups": [
+        "Impresión ecosolvente",
+        "Cartelería y servicios"
+      ],
+      "groupActions": 0,
+      "overflow": false,
+      "menuClosed": true
+    },
+    {
+      "width": 1440,
+      "keyboard": "Enter navega; Escape devuelve foco al control; menú cerrado"
+    },
+    {
+      "width": 390,
+      "homeToCatalog": true
+    },
+    {
+      "width": 390,
+      "category": "indumentaria",
+      "products": [
+        {
+          "id": "remeras-personalizadas",
+          "href": "/productos/indumentaria/remeras-personalizadas"
+        },
+        {
+          "id": "camperas",
+          "href": "/productos/ficha/camperas"
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "href": "/productos/ficha/conjuntos-deportivos"
+        }
+      ],
+      "groups": [
+        "Egresados",
+        "Deportiva",
+        "Empresarial",
+        "Bandas",
+        "Personalizada"
+      ],
+      "groupActions": 0,
+      "overflow": false,
+      "menuClosed": true
+    },
+    {
+      "width": 390,
+      "category": "merchandising",
+      "products": [
+        {
+          "id": "gorras",
+          "href": "/productos/ficha/gorras"
+        },
+        {
+          "id": "tazas",
+          "href": "/productos/ficha/tazas"
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "href": "/productos/ficha/buzos-y-hoodies"
+        },
+        {
+          "id": "llaveros",
+          "href": "/productos/ficha/llaveros"
+        },
+        {
+          "id": "neceseres",
+          "href": "/productos/ficha/neceseres"
+        },
+        {
+          "id": "banderas",
+          "href": "/productos/ficha/banderas"
+        },
+        {
+          "id": "regalos-empresariales",
+          "href": "/productos/ficha/regalos-empresariales"
+        },
+        {
+          "id": "botineros",
+          "href": "/productos/ficha/botineros"
+        },
+        {
+          "id": "mochilas",
+          "href": "/productos/ficha/mochilas"
+        },
+        {
+          "id": "toallones",
+          "href": "/productos/ficha/toallones"
+        },
+        {
+          "id": "banderas-deportivas",
+          "href": "/productos/ficha/banderas-deportivas"
+        }
+      ],
+      "groups": [
+        "General",
+        "Deportiva"
+      ],
+      "groupActions": 0,
+      "overflow": false,
+      "menuClosed": true
+    },
+    {
+      "width": 390,
+      "category": "grafica",
+      "products": [
+        {
+          "id": "lonas",
+          "href": "/productos/ficha/lonas"
+        },
+        {
+          "id": "banners",
+          "href": "/productos/ficha/banners"
+        },
+        {
+          "id": "vinilos",
+          "href": "/productos/ficha/vinilos"
+        },
+        {
+          "id": "microperforados",
+          "href": "/productos/ficha/microperforados"
+        },
+        {
+          "id": "backlite",
+          "href": "/productos/ficha/backlite"
+        },
+        {
+          "id": "marquesinas",
+          "href": "/productos/ficha/marquesinas"
+        },
+        {
+          "id": "vidrieras",
+          "href": "/productos/ficha/vidrieras"
+        },
+        {
+          "id": "ploteo-vehicular",
+          "href": "/productos/ficha/ploteo-vehicular"
+        },
+        {
+          "id": "stands-y-carteleria",
+          "href": "/productos/ficha/stands-y-carteleria"
+        }
+      ],
+      "groups": [
+        "Impresión ecosolvente",
+        "Cartelería y servicios"
+      ],
+      "groupActions": 0,
+      "overflow": false,
+      "menuClosed": true
+    },
+    {
+      "width": 390,
+      "keyboard": "Enter navega; Escape devuelve foco al control; menú cerrado"
+    }
+  ],
+  "direct": [
+    {
+      "category": "indumentaria",
+      "products": [
+        {
+          "id": "remeras-personalizadas",
+          "href": "/productos/indumentaria/remeras-personalizadas"
+        },
+        {
+          "id": "camperas",
+          "href": "/productos/ficha/camperas"
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "href": "/productos/ficha/conjuntos-deportivos"
+        }
+      ],
+      "groups": [
+        "Egresados",
+        "Deportiva",
+        "Empresarial",
+        "Bandas",
+        "Personalizada"
+      ],
+      "groupActions": 0,
+      "overflow": false
+    },
+    {
+      "category": "merchandising",
+      "products": [
+        {
+          "id": "gorras",
+          "href": "/productos/ficha/gorras"
+        },
+        {
+          "id": "tazas",
+          "href": "/productos/ficha/tazas"
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "href": "/productos/ficha/buzos-y-hoodies"
+        },
+        {
+          "id": "llaveros",
+          "href": "/productos/ficha/llaveros"
+        },
+        {
+          "id": "neceseres",
+          "href": "/productos/ficha/neceseres"
+        },
+        {
+          "id": "banderas",
+          "href": "/productos/ficha/banderas"
+        },
+        {
+          "id": "regalos-empresariales",
+          "href": "/productos/ficha/regalos-empresariales"
+        },
+        {
+          "id": "botineros",
+          "href": "/productos/ficha/botineros"
+        },
+        {
+          "id": "mochilas",
+          "href": "/productos/ficha/mochilas"
+        },
+        {
+          "id": "toallones",
+          "href": "/productos/ficha/toallones"
+        },
+        {
+          "id": "banderas-deportivas",
+          "href": "/productos/ficha/banderas-deportivas"
+        }
+      ],
+      "groups": [
+        "General",
+        "Deportiva"
+      ],
+      "groupActions": 0,
+      "overflow": false
+    },
+    {
+      "category": "grafica",
+      "products": [
+        {
+          "id": "lonas",
+          "href": "/productos/ficha/lonas"
+        },
+        {
+          "id": "banners",
+          "href": "/productos/ficha/banners"
+        },
+        {
+          "id": "vinilos",
+          "href": "/productos/ficha/vinilos"
+        },
+        {
+          "id": "microperforados",
+          "href": "/productos/ficha/microperforados"
+        },
+        {
+          "id": "backlite",
+          "href": "/productos/ficha/backlite"
+        },
+        {
+          "id": "marquesinas",
+          "href": "/productos/ficha/marquesinas"
+        },
+        {
+          "id": "vidrieras",
+          "href": "/productos/ficha/vidrieras"
+        },
+        {
+          "id": "ploteo-vehicular",
+          "href": "/productos/ficha/ploteo-vehicular"
+        },
+        {
+          "id": "stands-y-carteleria",
+          "href": "/productos/ficha/stands-y-carteleria"
+        }
+      ],
+      "groups": [
+        "Impresión ecosolvente",
+        "Cartelería y servicios"
+      ],
+      "groupActions": 0,
+      "overflow": false
+    }
+  ],
+  "products": [
+    {
+      "id": "remeras-personalizadas",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "camperas",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "conjuntos-deportivos",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "gorras",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "tazas",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "buzos-y-hoodies",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "llaveros",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "neceseres",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "botineros",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "mochilas",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "toallones",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "banderas-deportivas",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "banderas",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "regalos-empresariales",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "lonas",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "banners",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "vinilos",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "microperforados",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "backlite",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "marquesinas",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "vidrieras",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "ploteo-vehicular",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "stands-y-carteleria",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    }
+  ],
+  "oldPages": [
+    {
+      "route": "/productos/indumentaria",
+      "status": 200
+    },
+    {
+      "route": "/productos/merchandising",
+      "status": 200
+    },
+    {
+      "route": "/productos/grafica",
+      "status": 200
+    },
+    {
+      "route": "/productos/ficha/egresados",
+      "status": 200
+    },
+    {
+      "route": "/productos/ficha/deportiva",
+      "status": 200
+    },
+    {
+      "route": "/productos/ficha/empresarial",
+      "status": 200
+    },
+    {
+      "route": "/productos/ficha/bandas",
+      "status": 200
+    },
+    {
+      "route": "/productos/ficha/personalizada",
+      "status": 200
+    }
+  ],
+  "contexts": [
+    "Nosotros: tres accesos generales directos",
+    "Soluciones: cinco accesos generales directos",
+    "Inicio: dos accesos generales actualizados; enlaces específicos conservados"
+  ],
+  "consultation": [
+    {
+      "remeras": "20 → recarga → edición a 25",
+      "lonas": "200 × 100 cm, cantidad 2",
+      "storedProducts": 2,
+      "configuration": [
+        {
+          "version": 1,
+          "kind": "remeras",
+          "source": "confirmed",
+          "choices": {},
+          "sizes": [],
+          "advice": []
+        },
+        {
+          "version": 1,
+          "kind": "lonas",
+          "source": "confirmed",
+          "choices": {},
+          "sizes": [],
+          "measurements": {
+            "width": 200,
+            "height": 100,
+            "unit": "cm"
+          },
+          "advice": []
+        }
+      ]
+    }
+  ],
+  "consoleErrors": [],
+  "exceptions": []
+}

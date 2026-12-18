@@ -1,0 +1,555 @@
+{
+  "literal": [
+    {
+      "file": "src/app/nosotros/page.tsx",
+      "line": 24,
+      "target": "/productos/indumentaria",
+      "code": "{ title: 'Indumentaria', text: 'Prendas personalizadas para clubes, equipos, empresas y proyectos independientes.', href: '/productos/indumentaria' },"
+    },
+    {
+      "file": "src/app/nosotros/page.tsx",
+      "line": 25,
+      "target": "/productos/grafica",
+      "code": "{ title: 'Gráfica', text: 'Impresión, cartelería y ploteos para comercios, vehículos, eventos y obras.', href: '/productos/grafica' },"
+    },
+    {
+      "file": "src/app/nosotros/page.tsx",
+      "line": 26,
+      "target": "/productos/merchandising",
+      "code": "{ title: 'Merchandising', text: 'Artículos y accesorios personalizados, como gorras, tazas y banderas.', href: '/productos/merchandising' },"
+    },
+    {
+      "file": "src/app/page.tsx",
+      "line": 56,
+      "target": "/productos/merchandising#articulos-clubes",
+      "code": "itemHrefs={['/productos/ficha/deportiva', '/productos/ficha/banderas-deportivas', '/productos/merchandising#articulos-clubes']}"
+    },
+    {
+      "file": "src/app/page.tsx",
+      "line": 63,
+      "target": "/productos/grafica",
+      "code": "itemHrefs={['/productos/ficha/empresarial', '/productos/ficha/regalos-empresariales', '/productos/grafica']}"
+    },
+    {
+      "file": "src/app/page.tsx",
+      "line": 70,
+      "target": "/productos/grafica#carteleria-servicios",
+      "code": "itemHrefs={['/productos/ficha/vidrieras', '/productos/grafica#carteleria-servicios', '/productos/grafica']}"
+    },
+    {
+      "file": "src/app/page.tsx",
+      "line": 70,
+      "target": "/productos/grafica",
+      "code": "itemHrefs={['/productos/ficha/vidrieras', '/productos/grafica#carteleria-servicios', '/productos/grafica']}"
+    },
+    {
+      "file": "src/app/page.tsx",
+      "line": 77,
+      "target": "/productos/grafica#impresion-ecosolvente",
+      "code": "itemHrefs={['/productos/grafica#impresion-ecosolvente', '/productos/ficha/stands-y-carteleria', '/productos/merchandising#articulos-generales']}"
+    },
+    {
+      "file": "src/app/page.tsx",
+      "line": 77,
+      "target": "/productos/merchandising#articulos-generales",
+      "code": "itemHrefs={['/productos/grafica#impresion-ecosolvente', '/productos/ficha/stands-y-carteleria', '/productos/merchandising#articulos-generales']}"
+    },
+    {
+      "file": "src/app/page.tsx",
+      "line": 84,
+      "target": "/productos/grafica#carteleria-servicios",
+      "code": "itemHrefs={['/productos/ficha/lonas', '/productos/grafica#carteleria-servicios', '/productos/grafica#carteleria-servicios']}"
+    },
+    {
+      "file": "src/app/page.tsx",
+      "line": 84,
+      "target": "/productos/grafica#carteleria-servicios",
+      "code": "itemHrefs={['/productos/ficha/lonas', '/productos/grafica#carteleria-servicios', '/productos/grafica#carteleria-servicios']}"
+    },
+    {
+      "file": "src/app/productos/ficha/[slug]/page.tsx",
+      "line": 39,
+      "target": "/productos/merchandising#articulos-clubes",
+      "code": "? { label: 'Artículos para clubes', href: '/productos/merchandising#articulos-clubes' }"
+    },
+    {
+      "file": "src/app/productos/ficha/[slug]/page.tsx",
+      "line": 40,
+      "target": "/productos/merchandising#articulos-generales",
+      "code": ": { label: 'Artículos generales', href: '/productos/merchandising#articulos-generales' };"
+    },
+    {
+      "file": "src/app/productos/grafica/page.tsx",
+      "line": 12,
+      "target": "/productos/grafica",
+      "code": "export const metadata = pageMetadata('/productos/grafica');"
+    },
+    {
+      "file": "src/app/productos/grafica/page.tsx",
+      "line": 17,
+      "target": "/productos/grafica",
+      "code": "<Breadcrumb currentPath=\"/productos/grafica\" wrap items={["
+    },
+    {
+      "file": "src/app/productos/indumentaria/page.tsx",
+      "line": 14,
+      "target": "/productos/indumentaria",
+      "code": "export const metadata = pageMetadata('/productos/indumentaria');"
+    },
+    {
+      "file": "src/app/productos/indumentaria/page.tsx",
+      "line": 19,
+      "target": "/productos/indumentaria",
+      "code": "<Breadcrumb currentPath=\"/productos/indumentaria\" wrap items={["
+    },
+    {
+      "file": "src/app/productos/merchandising/page.tsx",
+      "line": 12,
+      "target": "/productos/merchandising",
+      "code": "export const metadata = pageMetadata('/productos/merchandising');"
+    },
+    {
+      "file": "src/app/productos/merchandising/page.tsx",
+      "line": 17,
+      "target": "/productos/merchandising",
+      "code": "<Breadcrumb currentPath=\"/productos/merchandising\" wrap items={["
+    },
+    {
+      "file": "src/components/Header.tsx",
+      "line": 11,
+      "target": "/productos/indumentaria",
+      "code": "{ href: '/productos/indumentaria', label: 'Indumentaria' },"
+    },
+    {
+      "file": "src/components/Header.tsx",
+      "line": 12,
+      "target": "/productos/merchandising",
+      "code": "{ href: '/productos/merchandising', label: 'Merchandising' },"
+    },
+    {
+      "file": "src/components/Header.tsx",
+      "line": 13,
+      "target": "/productos/grafica",
+      "code": "{ href: '/productos/grafica', label: 'Gráfica' },"
+    },
+    {
+      "file": "src/components/IndumentariaGroup.tsx",
+      "line": 14,
+      "target": "/productos/indumentaria",
+      "code": "{ label: 'Indumentaria', href: '/productos/indumentaria' },"
+    },
+    {
+      "file": "src/data/solutionProfiles.ts",
+      "line": 20,
+      "target": "/productos/merchandising#articulos-clubes",
+      "code": "'Merchandising para hinchas': '/productos/merchandising#articulos-clubes',"
+    },
+    {
+      "file": "src/data/solutionProfiles.ts",
+      "line": 44,
+      "target": "/productos/indumentaria",
+      "code": "catalogHref: \"/productos/indumentaria\","
+    },
+    {
+      "file": "src/data/solutionProfiles.ts",
+      "line": 50,
+      "target": "/productos/indumentaria",
+      "code": "catalogHref: \"/productos/indumentaria\","
+    },
+    {
+      "file": "src/data/solutionProfiles.ts",
+      "line": 56,
+      "target": "/productos/grafica",
+      "code": "catalogHref: \"/productos/grafica\","
+    },
+    {
+      "file": "src/data/solutionProfiles.ts",
+      "line": 62,
+      "target": "/productos/grafica",
+      "code": "catalogHref: \"/productos/grafica\","
+    },
+    {
+      "file": "src/data/solutionProfiles.ts",
+      "line": 68,
+      "target": "/productos/grafica",
+      "code": "catalogHref: \"/productos/grafica\","
+    },
+    {
+      "file": "src/lib/seo.ts",
+      "line": 12,
+      "target": "/productos/indumentaria",
+      "code": "{ path: '/productos/indumentaria', title: 'Indumentaria personalizada', description: 'Remeras personalizadas, camperas y conjuntos deportivos. Explorá las líneas Egresados, Deportiva, Empresarial, Bandas y Personalizada.' },"
+    },
+    {
+      "file": "src/lib/seo.ts",
+      "line": 13,
+      "target": "/productos/merchandising",
+      "code": "{ path: '/productos/merchandising', title: 'Merchandising y artículos personalizados', description: 'Gorras, tazas, bolsos y otros artículos personalizados. Consultá las fichas de merchandising general y artículos para clubes.' },"
+    },
+    {
+      "file": "src/lib/seo.ts",
+      "line": 14,
+      "target": "/productos/grafica",
+      "code": "{ path: '/productos/grafica', title: 'Gráfica e impresión ecosolvente', description: 'Lonas, banners, vinilos y soportes de impresión ecosolvente. Conocé también las propuestas de cartelería, vidrieras, ploteo vehicular y stands.' },"
+    }
+  ],
+  "dynamic": [
+    {
+      "file": "src/components/CatalogMosaic.tsx",
+      "expression": "/productos/${category.slug}",
+      "instances": 3
+    },
+    {
+      "file": "src/components/ProductDetail.tsx",
+      "expression": "/productos/${product.categorySlug}",
+      "instances": 21
+    },
+    {
+      "file": "src/components/RemerasProductDetail.tsx",
+      "expression": "/productos/${product.categorySlug}",
+      "instances": 2
+    },
+    {
+      "file": "src/app/sitemap.ts",
+      "expression": "seoPages -> absoluteUrl(path)",
+      "instances": 3
+    },
+    {
+      "file": "src/components/Breadcrumb.tsx",
+      "expression": "item.href -> absoluteUrl -> BreadcrumbList",
+      "instances": "derivado de los breadcrumbs"
+    }
+  ],
+  "rendered": [
+    {
+      "sourceRoute": "/",
+      "href": "/productos/merchandising#articulos-clubes",
+      "text": "Merchandising para hinchas"
+    },
+    {
+      "sourceRoute": "/",
+      "href": "/productos/grafica",
+      "text": "Gráfica para oficinas"
+    },
+    {
+      "sourceRoute": "/",
+      "href": "/productos/grafica#carteleria-servicios",
+      "text": "Marquesinas y cartelería"
+    },
+    {
+      "sourceRoute": "/",
+      "href": "/productos/grafica",
+      "text": "Decoración interior"
+    },
+    {
+      "sourceRoute": "/",
+      "href": "/productos/grafica#impresion-ecosolvente",
+      "text": "Banners y fly banners"
+    },
+    {
+      "sourceRoute": "/",
+      "href": "/productos/merchandising#articulos-generales",
+      "text": "Souvenirs"
+    },
+    {
+      "sourceRoute": "/",
+      "href": "/productos/grafica#carteleria-servicios",
+      "text": "Cartelería de seguridad"
+    },
+    {
+      "sourceRoute": "/",
+      "href": "/productos/grafica#carteleria-servicios",
+      "text": "Señalética"
+    },
+    {
+      "sourceRoute": "/nosotros",
+      "href": "/productos/indumentaria",
+      "text": "Ver Indumentaria"
+    },
+    {
+      "sourceRoute": "/nosotros",
+      "href": "/productos/grafica",
+      "text": "Ver Gráfica"
+    },
+    {
+      "sourceRoute": "/nosotros",
+      "href": "/productos/merchandising",
+      "text": "Ver Merchandising"
+    },
+    {
+      "sourceRoute": "/productos",
+      "href": "/productos/indumentaria",
+      "text": "Ver categoría completa"
+    },
+    {
+      "sourceRoute": "/productos/ficha/egresados",
+      "href": "/productos/indumentaria",
+      "text": "Indumentaria"
+    },
+    {
+      "sourceRoute": "/productos/ficha/deportiva",
+      "href": "/productos/indumentaria",
+      "text": "Indumentaria"
+    },
+    {
+      "sourceRoute": "/productos/ficha/empresarial",
+      "href": "/productos/indumentaria",
+      "text": "Indumentaria"
+    },
+    {
+      "sourceRoute": "/productos/ficha/bandas",
+      "href": "/productos/indumentaria",
+      "text": "Indumentaria"
+    },
+    {
+      "sourceRoute": "/productos/ficha/personalizada",
+      "href": "/productos/indumentaria",
+      "text": "Indumentaria"
+    },
+    {
+      "sourceRoute": "/productos/indumentaria/remeras-personalizadas",
+      "href": "/productos/indumentaria",
+      "text": "Indumentaria"
+    },
+    {
+      "sourceRoute": "/productos/ficha/gorras",
+      "href": "/productos/merchandising",
+      "text": "Merchandising"
+    },
+    {
+      "sourceRoute": "/productos/ficha/gorras",
+      "href": "/productos/merchandising#articulos-generales",
+      "text": "Artículos generales"
+    },
+    {
+      "sourceRoute": "/productos/ficha/tazas",
+      "href": "/productos/merchandising",
+      "text": "Merchandising"
+    },
+    {
+      "sourceRoute": "/productos/ficha/tazas",
+      "href": "/productos/merchandising#articulos-generales",
+      "text": "Artículos generales"
+    },
+    {
+      "sourceRoute": "/productos/ficha/buzos-y-hoodies",
+      "href": "/productos/merchandising",
+      "text": "Merchandising"
+    },
+    {
+      "sourceRoute": "/productos/ficha/buzos-y-hoodies",
+      "href": "/productos/merchandising#articulos-generales",
+      "text": "Artículos generales"
+    },
+    {
+      "sourceRoute": "/productos/ficha/llaveros",
+      "href": "/productos/merchandising",
+      "text": "Merchandising"
+    },
+    {
+      "sourceRoute": "/productos/ficha/llaveros",
+      "href": "/productos/merchandising#articulos-generales",
+      "text": "Artículos generales"
+    },
+    {
+      "sourceRoute": "/productos/ficha/neceseres",
+      "href": "/productos/merchandising",
+      "text": "Merchandising"
+    },
+    {
+      "sourceRoute": "/productos/ficha/neceseres",
+      "href": "/productos/merchandising#articulos-generales",
+      "text": "Artículos generales"
+    },
+    {
+      "sourceRoute": "/productos/ficha/botineros",
+      "href": "/productos/merchandising",
+      "text": "Merchandising"
+    },
+    {
+      "sourceRoute": "/productos/ficha/botineros",
+      "href": "/productos/merchandising#articulos-clubes",
+      "text": "Artículos para clubes"
+    },
+    {
+      "sourceRoute": "/productos/ficha/mochilas",
+      "href": "/productos/merchandising",
+      "text": "Merchandising"
+    },
+    {
+      "sourceRoute": "/productos/ficha/mochilas",
+      "href": "/productos/merchandising#articulos-clubes",
+      "text": "Artículos para clubes"
+    },
+    {
+      "sourceRoute": "/productos/ficha/toallones",
+      "href": "/productos/merchandising",
+      "text": "Merchandising"
+    },
+    {
+      "sourceRoute": "/productos/ficha/toallones",
+      "href": "/productos/merchandising#articulos-clubes",
+      "text": "Artículos para clubes"
+    },
+    {
+      "sourceRoute": "/productos/ficha/banderas-deportivas",
+      "href": "/productos/merchandising",
+      "text": "Merchandising"
+    },
+    {
+      "sourceRoute": "/productos/ficha/banderas-deportivas",
+      "href": "/productos/merchandising#articulos-clubes",
+      "text": "Artículos para clubes"
+    },
+    {
+      "sourceRoute": "/productos/ficha/lonas",
+      "href": "/productos/grafica",
+      "text": "Gráfica"
+    },
+    {
+      "sourceRoute": "/productos/ficha/lonas",
+      "href": "/productos/grafica#impresion-ecosolvente",
+      "text": "Impresión ecosolvente"
+    },
+    {
+      "sourceRoute": "/productos/ficha/banners",
+      "href": "/productos/grafica",
+      "text": "Gráfica"
+    },
+    {
+      "sourceRoute": "/productos/ficha/banners",
+      "href": "/productos/grafica#impresion-ecosolvente",
+      "text": "Impresión ecosolvente"
+    },
+    {
+      "sourceRoute": "/productos/ficha/vinilos",
+      "href": "/productos/grafica",
+      "text": "Gráfica"
+    },
+    {
+      "sourceRoute": "/productos/ficha/vinilos",
+      "href": "/productos/grafica#impresion-ecosolvente",
+      "text": "Impresión ecosolvente"
+    },
+    {
+      "sourceRoute": "/productos/ficha/microperforados",
+      "href": "/productos/grafica",
+      "text": "Gráfica"
+    },
+    {
+      "sourceRoute": "/productos/ficha/microperforados",
+      "href": "/productos/grafica#impresion-ecosolvente",
+      "text": "Impresión ecosolvente"
+    },
+    {
+      "sourceRoute": "/productos/ficha/backlite",
+      "href": "/productos/grafica",
+      "text": "Gráfica"
+    },
+    {
+      "sourceRoute": "/productos/ficha/backlite",
+      "href": "/productos/grafica#impresion-ecosolvente",
+      "text": "Impresión ecosolvente"
+    },
+    {
+      "sourceRoute": "/productos/ficha/marquesinas",
+      "href": "/productos/grafica",
+      "text": "Gráfica"
+    },
+    {
+      "sourceRoute": "/productos/ficha/marquesinas",
+      "href": "/productos/grafica#carteleria-servicios",
+      "text": "Cartelería y servicios"
+    },
+    {
+      "sourceRoute": "/productos/ficha/vidrieras",
+      "href": "/productos/grafica",
+      "text": "Gráfica"
+    },
+    {
+      "sourceRoute": "/productos/ficha/vidrieras",
+      "href": "/productos/grafica#carteleria-servicios",
+      "text": "Cartelería y servicios"
+    },
+    {
+      "sourceRoute": "/productos/ficha/ploteo-vehicular",
+      "href": "/productos/grafica",
+      "text": "Gráfica"
+    },
+    {
+      "sourceRoute": "/productos/ficha/ploteo-vehicular",
+      "href": "/productos/grafica#carteleria-servicios",
+      "text": "Cartelería y servicios"
+    },
+    {
+      "sourceRoute": "/productos/ficha/stands-y-carteleria",
+      "href": "/productos/grafica",
+      "text": "Gráfica"
+    },
+    {
+      "sourceRoute": "/productos/ficha/stands-y-carteleria",
+      "href": "/productos/grafica#carteleria-servicios",
+      "text": "Cartelería y servicios"
+    },
+    {
+      "sourceRoute": "/productos/ficha/camperas",
+      "href": "/productos/indumentaria",
+      "text": "Indumentaria"
+    },
+    {
+      "sourceRoute": "/productos/ficha/conjuntos-deportivos",
+      "href": "/productos/indumentaria",
+      "text": "Indumentaria"
+    },
+    {
+      "sourceRoute": "/productos/ficha/banderas",
+      "href": "/productos/merchandising",
+      "text": "Merchandising"
+    },
+    {
+      "sourceRoute": "/productos/ficha/banderas",
+      "href": "/productos/merchandising#articulos-generales",
+      "text": "Artículos generales"
+    },
+    {
+      "sourceRoute": "/productos/ficha/regalos-empresariales",
+      "href": "/productos/merchandising",
+      "text": "Merchandising"
+    },
+    {
+      "sourceRoute": "/productos/ficha/regalos-empresariales",
+      "href": "/productos/merchandising#articulos-generales",
+      "text": "Artículos generales"
+    },
+    {
+      "sourceRoute": "/soluciones/clubes-y-equipos",
+      "href": "/productos/merchandising#articulos-clubes",
+      "text": "Merchandising para hinchas"
+    },
+    {
+      "sourceRoute": "/soluciones/clubes-y-equipos",
+      "href": "/productos/indumentaria",
+      "text": "Ver catálogo→"
+    },
+    {
+      "sourceRoute": "/soluciones/empresas",
+      "href": "/productos/indumentaria",
+      "text": "Ver catálogo→"
+    },
+    {
+      "sourceRoute": "/soluciones/comercios",
+      "href": "/productos/grafica",
+      "text": "Ver catálogo→"
+    },
+    {
+      "sourceRoute": "/soluciones/eventos",
+      "href": "/productos/grafica",
+      "text": "Ver catálogo→"
+    },
+    {
+      "sourceRoute": "/soluciones/obras",
+      "href": "/productos/grafica",
+      "text": "Ver catálogo→"
+    }
+  ]
+}

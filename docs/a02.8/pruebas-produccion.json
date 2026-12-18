@@ -1,0 +1,378 @@
+{
+  "before": false,
+  "production": true,
+  "views": [
+    {
+      "width": 390,
+      "category": "indumentaria",
+      "overflow": false,
+      "missingText": false,
+      "products": [
+        {
+          "id": "remeras-personalizadas",
+          "title": "Remeras Personalizadas",
+          "href": "/Chiks-web/productos/indumentaria/remeras-personalizadas",
+          "src": "http://localhost:3111/Chiks-web/_next/static/media/remeras-personalizadas.1dz2a1wwweqxv.webp",
+          "loaded": true,
+          "alt": "Imagen ilustrativa de Remeras Personalizadas, generada con IA y sin marca",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1
+        },
+        {
+          "id": "camperas",
+          "title": "Camperas",
+          "href": "/Chiks-web/productos/ficha/camperas",
+          "src": "http://localhost:3111/Chiks-web/_next/static/media/camperas.1ejlcejfndu4n.webp",
+          "loaded": true,
+          "alt": "Imagen ilustrativa de Camperas, generada con IA y sin marca",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "title": "Conjuntos Deportivos",
+          "href": "/Chiks-web/productos/ficha/conjuntos-deportivos",
+          "src": "http://localhost:3111/Chiks-web/_next/static/media/conjuntos-deportivos.2k_zeqifhmw98.webp",
+          "loaded": true,
+          "alt": "Imagen ilustrativa de Conjuntos Deportivos, generada con IA y sin marca",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "category": "merchandising",
+      "overflow": false,
+      "missingText": false,
+      "products": [
+        {
+          "id": "gorras",
+          "title": "Gorras",
+          "href": "/Chiks-web/productos/ficha/gorras",
+          "src": "http://localhost:3111/Chiks-web/_next/static/media/gorras.1y9ghcs-nwe1y.webp",
+          "loaded": true,
+          "alt": "Imagen ilustrativa de Gorras, generada con IA y sin marca",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1
+        },
+        {
+          "id": "tazas",
+          "title": "Tazas",
+          "href": "/Chiks-web/productos/ficha/tazas",
+          "src": "http://localhost:3111/Chiks-web/_next/static/media/tazas.0m1fj1qsbe_bm.webp",
+          "loaded": true,
+          "alt": "Imagen ilustrativa de Tazas, generada con IA y sin marca",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "title": "Buzos y Hoodies",
+          "href": "/Chiks-web/productos/ficha/buzos-y-hoodies",
+          "src": "http://localhost:3111/Chiks-web/_next/static/media/buzos-y-hoodies.1z_o5-be52cee.webp",
+          "loaded": true,
+          "alt": "Imagen ilustrativa de Buzos y Hoodies, generada con IA y sin marca",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1
+        },
+        {
+          "id": "llaveros",
+          "title": "Llaveros",
+          "href": "/Chiks-web/productos/ficha/llaveros",
+          "src": "http://localhost:3111/Chiks-web/_next/static/media/llaveros.0p8duf2yjrqy0.webp",
+          "loaded": true,
+          "alt": "Imagen ilustrativa de Llaveros, generada con IA y sin marca",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1
+        },
+        {
+          "id": "neceseres",
+          "title": "Neceseres",
+          "href": "/Chiks-web/productos/ficha/neceseres",
+          "src": "http://localhost:3111/Chiks-web/_next/static/media/neceseres.22d8cphw9zv8i.webp",
+          "loaded": true,
+          "alt": "Imagen ilustrativa de Neceseres, generada con IA y sin marca",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1
+        },
+        {
+          "id": "banderas",
+          "title": "Banderas",
+          "href": "/Chiks-web/productos/ficha/banderas",
+          "src": "http://localhost:3111/Chiks-web/_next/static/media/banderas.44un95-j--ul-.webp",
+          "loaded": true,
+          "alt": "Imagen ilustrativa de Banderas publicitarias, generada con IA y sin marca",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1
+        },
+        {
+          "id": "regalos-empresariales",
+          "title": "Regalos Empresariales",
+          "href": "/Chiks-web/productos/ficha/regalos-empresariales",
+          "src": "http://localhost:3111/Chiks-web/_next/static/media/regalos-empresariales.10ujwats_pl5b.webp",
+          "loaded": true,
+          "alt": "Imagen ilustrativa de Regalos Empresariales, generada con IA y sin marca",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1
+        },
+        {
+          "id": "botineros",
+          "title": "Botineros",
+          "href": "/Chiks-web/productos/ficha/botineros",
+          "src": "http://localhost:3111/Chiks-web/_next/static/media/botineros.1b2gi8uo8ulpt.webp",
+          "loaded": true,
+          "alt": "Imagen ilustrativa de Botineros, generada con IA y sin marca",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1
+        },
+        {
+          "id": "mochilas",
+          "title": "Mochilas",
+          "href": "/Chiks-web/productos/ficha/mochilas",
+          "src": "http://localhost:3111/Chiks-web/_next/static/media/mochilas.1ds1zjc0-eha3.webp",
+          "loaded": true,
+          "alt": "Imagen ilustrativa de Mochilas, generada con IA y sin marca",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1
+        },
+        {
+          "id": "toallones",
+          "title": "Toallones",
+          "href": "/Chiks-web/productos/ficha/toallones",
+          "src": "http://localhost:3111/Chiks-web/_next/static/media/toallones.3r5q1a8vveppv.webp",
+          "loaded": true,
+          "alt": "Imagen ilustrativa de Toallones, generada con IA y sin marca",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1
+        },
+        {
+          "id": "banderas-deportivas",
+          "title": "Banderas",
+          "href": "/Chiks-web/productos/ficha/banderas-deportivas",
+          "src": "http://localhost:3111/Chiks-web/_next/static/media/banderas-deportivas.3dk5eou1u-m79.webp",
+          "loaded": true,
+          "alt": "Imagen ilustrativa de Banderas deportivas, generada con IA y sin marca",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "category": "grafica",
+      "overflow": false,
+      "missingText": false,
+      "products": [
+        {
+          "id": "lonas",
+          "title": "Lonas",
+          "href": "/Chiks-web/productos/ficha/lonas",
+          "src": "http://localhost:3111/Chiks-web/_next/static/media/lonas.0z0ae4mwm_7_h.webp",
+          "loaded": true,
+          "alt": "Imagen ilustrativa de Lonas, generada con IA y sin marca",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1
+        },
+        {
+          "id": "banners",
+          "title": "Banners",
+          "href": "/Chiks-web/productos/ficha/banners",
+          "src": "http://localhost:3111/Chiks-web/_next/static/media/banners.3dun8-8i1518e.webp",
+          "loaded": true,
+          "alt": "Imagen ilustrativa de Banners, generada con IA y sin marca",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1
+        },
+        {
+          "id": "vinilos",
+          "title": "Vinilos",
+          "href": "/Chiks-web/productos/ficha/vinilos",
+          "src": "http://localhost:3111/Chiks-web/_next/static/media/vinilos.2o5tep85qh0hf.webp",
+          "loaded": true,
+          "alt": "Imagen ilustrativa de Vinilos, generada con IA y sin marca",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1
+        },
+        {
+          "id": "microperforados",
+          "title": "Microperforados",
+          "href": "/Chiks-web/productos/ficha/microperforados",
+          "src": "http://localhost:3111/Chiks-web/_next/static/media/microperforados.20gi69yng-oxp.webp",
+          "loaded": true,
+          "alt": "Imagen ilustrativa de Microperforados, generada con IA y sin marca",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1
+        },
+        {
+          "id": "backlite",
+          "title": "Backlite",
+          "href": "/Chiks-web/productos/ficha/backlite",
+          "src": "http://localhost:3111/Chiks-web/_next/static/media/backlite.26bvgnafbawsv.webp",
+          "loaded": true,
+          "alt": "Imagen ilustrativa de Backlite, generada con IA y sin marca",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1
+        },
+        {
+          "id": "marquesinas",
+          "title": "Marquesinas",
+          "href": "/Chiks-web/productos/ficha/marquesinas",
+          "src": "http://localhost:3111/Chiks-web/_next/static/media/marquesinas.3wuk8_n64kpsz.webp",
+          "loaded": true,
+          "alt": "Imagen ilustrativa de Marquesinas, generada con IA y sin marca",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1
+        },
+        {
+          "id": "vidrieras",
+          "title": "Vidrieras",
+          "href": "/Chiks-web/productos/ficha/vidrieras",
+          "src": "http://localhost:3111/Chiks-web/_next/static/media/vidrieras.1_3z1ftc3jz1l.webp",
+          "loaded": true,
+          "alt": "Imagen ilustrativa de Vidrieras, generada con IA y sin marca",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1
+        },
+        {
+          "id": "ploteo-vehicular",
+          "title": "Ploteo Vehicular",
+          "href": "/Chiks-web/productos/ficha/ploteo-vehicular",
+          "src": "http://localhost:3111/Chiks-web/_next/static/media/ploteo-vehicular.1a-3ygjaepvm0.webp",
+          "loaded": true,
+          "alt": "Imagen ilustrativa de Ploteo Vehicular, generada con IA y sin marca",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1
+        },
+        {
+          "id": "stands-y-carteleria",
+          "title": "Stands y Cartelería",
+          "href": "/Chiks-web/productos/ficha/stands-y-carteleria",
+          "src": "http://localhost:3111/Chiks-web/_next/static/media/stands-y-carteleria.3y6lgmfi3z9gd.webp",
+          "loaded": true,
+          "alt": "Imagen ilustrativa de Stands y Cartelería, generada con IA y sin marca",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "remeras-personalizadas",
+      "status": 200
+    },
+    {
+      "id": "camperas",
+      "status": 200
+    },
+    {
+      "id": "conjuntos-deportivos",
+      "status": 200
+    },
+    {
+      "id": "gorras",
+      "status": 200
+    },
+    {
+      "id": "tazas",
+      "status": 200
+    },
+    {
+      "id": "buzos-y-hoodies",
+      "status": 200
+    },
+    {
+      "id": "llaveros",
+      "status": 200
+    },
+    {
+      "id": "neceseres",
+      "status": 200
+    },
+    {
+      "id": "banderas",
+      "status": 200
+    },
+    {
+      "id": "regalos-empresariales",
+      "status": 200
+    },
+    {
+      "id": "botineros",
+      "status": 200
+    },
+    {
+      "id": "mochilas",
+      "status": 200
+    },
+    {
+      "id": "toallones",
+      "status": 200
+    },
+    {
+      "id": "banderas-deportivas",
+      "status": 200
+    },
+    {
+      "id": "lonas",
+      "status": 200
+    },
+    {
+      "id": "banners",
+      "status": 200
+    },
+    {
+      "id": "vinilos",
+      "status": 200
+    },
+    {
+      "id": "microperforados",
+      "status": 200
+    },
+    {
+      "id": "backlite",
+      "status": 200
+    },
+    {
+      "id": "marquesinas",
+      "status": 200
+    },
+    {
+      "id": "vidrieras",
+      "status": 200
+    },
+    {
+      "id": "ploteo-vehicular",
+      "status": 200
+    },
+    {
+      "id": "stands-y-carteleria",
+      "status": 200
+    }
+  ],
+  "keyboard": true
+}

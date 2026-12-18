@@ -1,20 +1,56 @@
 import React from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
+import Image, { type StaticImageData } from 'next/image';
 import styles from './SolutionCard.module.css';
 import { PROFILE_PHOTOS } from '@/data/solutionProfiles';
 
-interface SolutionCardProps {
+interface ExistingSolutionCardProps {
   title: string;
   items: string[];
   itemHrefs?: readonly [string, string, string];
+  photo?: { src: StaticImageData; alt: string; position?: string; caption?: string };
   href: string;
   variant?: 'default' | 'clubes' | 'empresas' | 'comercios' | 'eventos' | 'obras';
 }
 
-export default function SolutionCard({ title, items, itemHrefs, href, variant = 'default' }: SolutionCardProps) {
+interface SelectableSolutionCardProps {
+  variant: 'selector';
+  id: string;
+  title: string;
+  description: string;
+  photo: { src: StaticImageData; alt: string; position?: string };
+  selected: boolean;
+  controls: string;
+  onSelect: () => void;
+}
+
+type SolutionCardProps = ExistingSolutionCardProps | SelectableSolutionCardProps;
+
+function SelectorArrow({ className }: { className?: string }) {
+  return <svg className={className} viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" /></svg>;
+}
+
+export default function SolutionCard(props: SolutionCardProps) {
+  if (props.variant === 'selector') {
+    return <button type="button" id={`perfil-${props.id}`} data-solution-profile={props.id}
+      className={styles.selectorCard} aria-pressed={props.selected} aria-controls={props.controls}
+      aria-label={`Ver productos para ${props.title}`} onClick={props.onSelect}>
+      <span className={styles.selectorMedia}>
+        <Image src={props.photo.src} alt="" fill loading="eager" sizes="(max-width: 639px) 80px, (min-width: 1280px) 250px, (min-width: 1000px) 33vw, 50vw" style={{ objectPosition: props.photo.position }} />
+        {props.selected && <span className={styles.selectionCheck} aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="m6 12 4 4 8-9" /></svg></span>}
+      </span>
+      <span className={styles.selectorCopy}>
+        <span className={styles.selectorTitle} data-profile-title>{props.title}</span>
+        <span className={styles.selectorDescription}>{props.description}</span>
+        <span className={styles.selectorAction} data-profile-action>Ver productos <SelectorArrow /></span>
+      </span>
+      <SelectorArrow className={styles.compactArrow} />
+    </button>;
+  }
+
+  const { title, items, itemHrefs, href, variant = 'default' } = props;
   if (variant !== 'default') {
-    const photo = PROFILE_PHOTOS[variant];
+    const photo = props.photo ?? PROFILE_PHOTOS[variant];
     return (
       <div className={`${styles.profileCard} ${styles[variant]}`}>
         <div className={styles.photograph}>
@@ -26,6 +62,7 @@ export default function SolutionCard({ title, items, itemHrefs, href, variant = 
             className={styles.photo}
             style={{ objectPosition: photo.position }}
           />
+          {props.photo?.caption && <span className="absolute right-2 top-2 rounded bg-[#07134b] px-2 py-1 text-[11px] font-semibold text-white">{props.photo.caption}</span>}
         </div>
         <div className={styles.panel}>
           <svg className={styles.curve} viewBox="0 0 320 64" preserveAspectRatio="none" aria-hidden="true">

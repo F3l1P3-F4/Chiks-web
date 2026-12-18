@@ -1,3 +1,4 @@
+import { catalogFamilyDescriptions } from '@/data/catalogNavigation';
 import { pageMetadata } from '@/lib/seo';
 import React from 'react';
 import Breadcrumb from '@/components/Breadcrumb';
@@ -21,7 +22,7 @@ export default function IndumentariaPage() {
       ]} />
       
       <CatalogIntro title="Indumentaria" context="CATÁLOGO TEXTIL" metadata="CONFECCIÓN Y ESTAMPADO PROPIO">
-          Prendas confeccionadas y estampadas en nuestro taller para colegios, clubes, empresas y proyectos independientes. Producción directa sin intermediarios.
+        {catalogFamilyDescriptions.indumentaria}
       </CatalogIntro>
 
       <p className="text-sm text-gray-600 mb-8">Para preparar un presupuesto, abrí una ficha y agregá el producto a Mi consulta con la cantidad y las observaciones que necesites.</p>

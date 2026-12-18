@@ -1,0 +1,976 @@
+{
+  "production": true,
+  "views": [
+    {
+      "width": 390,
+      "title": "TRABAJOS REALIZADOS",
+      "overflow": false,
+      "cards": [
+        {
+          "id": "indumentaria-personalizada",
+          "title": "Indumentaria personalizada",
+          "href": "/Chiks-web/trabajos-realizados/indumentaria-personalizada",
+          "box": {
+            "x": 20,
+            "y": 342.1875,
+            "width": 335,
+            "height": 223.328125
+          },
+          "frame": {
+            "x": 20,
+            "y": 342.1875,
+            "width": 335,
+            "height": 223.328125
+          },
+          "label": {
+            "x": 124.99140930175781,
+            "y": 518.328125,
+            "width": 228.03282165527344,
+            "height": 52.1875
+          },
+          "image": "/Chiks-web/_next/static/media/indumentaria-corporativa.03vcim0q9hwvv.webp",
+          "loaded": true,
+          "fit": "cover"
+        },
+        {
+          "id": "grafica-comercial",
+          "title": "Gráfica comercial",
+          "href": "/Chiks-web/trabajos-realizados/grafica-comercial",
+          "box": {
+            "x": 20,
+            "y": 591.515625,
+            "width": 335,
+            "height": 223.328125
+          },
+          "frame": {
+            "x": 20,
+            "y": 591.515625,
+            "width": 335,
+            "height": 223.328125
+          },
+          "label": {
+            "x": 133.50253295898438,
+            "y": 773.84375,
+            "width": 218.80743408203125,
+            "height": 46
+          },
+          "image": "/Chiks-web/_next/static/media/vidriera.0e335yi06ai4g.webp",
+          "loaded": true,
+          "fit": "cover"
+        },
+        {
+          "id": "produccion-de-eventos",
+          "title": "Producción de eventos",
+          "href": "/Chiks-web/trabajos-realizados/produccion-de-eventos",
+          "box": {
+            "x": 20,
+            "y": 840.84375,
+            "width": 335,
+            "height": 223.328125
+          },
+          "frame": {
+            "x": 20,
+            "y": 840.84375,
+            "width": 335,
+            "height": 223.328125
+          },
+          "label": {
+            "x": 124.99140930175781,
+            "y": 1016.984375,
+            "width": 228.03282165527344,
+            "height": 52.1875
+          },
+          "image": "/Chiks-web/_next/static/media/trabajo-03-stand.1mg-ncbd6lj5q.webp",
+          "loaded": true,
+          "fit": "cover"
+        },
+        {
+          "id": "merchandising-personalizado",
+          "title": "Merchandising personalizado",
+          "href": "/Chiks-web/trabajos-realizados/merchandising-personalizado",
+          "box": {
+            "x": 20,
+            "y": 1090.171875,
+            "width": 335,
+            "height": 223.328125
+          },
+          "frame": {
+            "x": 20,
+            "y": 1090.171875,
+            "width": 335,
+            "height": 223.328125
+          },
+          "label": {
+            "x": 124.99140930175781,
+            "y": 1266.3125,
+            "width": 228.03282165527344,
+            "height": 52.1875
+          },
+          "image": "/Chiks-web/_next/static/media/merchandising.33y-3w4b1cf-5.webp",
+          "loaded": true,
+          "fit": "cover"
+        },
+        {
+          "id": "grafica-para-obras",
+          "title": "Gráfica para obras",
+          "href": "/Chiks-web/trabajos-realizados/grafica-para-obras",
+          "box": {
+            "x": 20,
+            "y": 1339.5,
+            "width": 335,
+            "height": 223.328125
+          },
+          "frame": {
+            "x": 20,
+            "y": 1339.5,
+            "width": 335,
+            "height": 223.328125
+          },
+          "label": {
+            "x": 128.23690795898438,
+            "y": 1521.828125,
+            "width": 224.07305908203125,
+            "height": 46
+          },
+          "image": "/Chiks-web/_next/static/media/ploteo-vehicular.41m630z_r_bs3.webp",
+          "loaded": true,
+          "fit": "cover"
+        }
+      ],
+      "reference": "Imagen de referencia: ploteo vehicular"
+    },
+    {
+      "width": 1440,
+      "title": "TRABAJOS\nREALIZADOS",
+      "overflow": false,
+      "cards": [
+        {
+          "id": "indumentaria-personalizada",
+          "title": "Indumentaria personalizada",
+          "href": "/Chiks-web/trabajos-realizados/indumentaria-personalizada",
+          "box": {
+            "x": 446.375,
+            "y": 185,
+            "width": 470.953125,
+            "height": 368.59375
+          },
+          "frame": {
+            "x": 411.1866149902344,
+            "y": 174.28424072265625,
+            "width": 541.329833984375,
+            "height": 390.0252685546875
+          },
+          "label": {
+            "x": 407.25054931640625,
+            "y": 199.734375,
+            "width": 283.5301513671875,
+            "height": 61.71875
+          },
+          "image": "/Chiks-web/_next/static/media/indumentaria-corporativa.03vcim0q9hwvv.webp",
+          "loaded": true,
+          "fit": "cover"
+        },
+        {
+          "id": "grafica-comercial",
+          "title": "Gráfica comercial",
+          "href": "/Chiks-web/trabajos-realizados/grafica-comercial",
+          "box": {
+            "x": 931.328125,
+            "y": 203,
+            "width": 401.671875,
+            "height": 274.078125
+          },
+          "frame": {
+            "x": 919.542236328125,
+            "y": 191.6688995361328,
+            "width": 425.24365234375,
+            "height": 296.7403564453125
+          },
+          "label": {
+            "x": 1091.0947265625,
+            "y": 371.015625,
+            "width": 272.138671875,
+            "height": 54
+          },
+          "image": "/Chiks-web/_next/static/media/vidriera.0e335yi06ai4g.webp",
+          "loaded": true,
+          "fit": "cover"
+        },
+        {
+          "id": "produccion-de-eventos",
+          "title": "Producción de eventos",
+          "href": "/Chiks-web/trabajos-realizados/produccion-de-eventos",
+          "box": {
+            "x": 100,
+            "y": 414.546875,
+            "width": 401.65625,
+            "height": 368.609375
+          },
+          "frame": {
+            "x": 84.05415344238281,
+            "y": 402.93328857421875,
+            "width": 433.54791259765625,
+            "height": 391.8365478515625
+          },
+          "label": {
+            "x": 80.87554931640625,
+            "y": 725.4375,
+            "width": 283.5301513671875,
+            "height": 61.71875
+          },
+          "image": "/Chiks-web/_next/static/media/trabajo-03-stand.1mg-ncbd6lj5q.webp",
+          "loaded": true,
+          "fit": "cover"
+        },
+        {
+          "id": "merchandising-personalizado",
+          "title": "Merchandising personalizado",
+          "href": "/Chiks-web/trabajos-realizados/merchandising-personalizado",
+          "box": {
+            "x": 515.65625,
+            "y": 491.078125,
+            "width": 401.671875,
+            "height": 292.078125
+          },
+          "frame": {
+            "x": 500.36334228515625,
+            "y": 483.44171142578125,
+            "width": 432.2576904296875,
+            "height": 307.3509521484375
+          },
+          "label": {
+            "x": 656.9224243164062,
+            "y": 729.4375,
+            "width": 283.5301513671875,
+            "height": 61.71875
+          },
+          "image": "/Chiks-web/_next/static/media/merchandising.33y-3w4b1cf-5.webp",
+          "loaded": true,
+          "fit": "cover"
+        },
+        {
+          "id": "grafica-para-obras",
+          "title": "Gráfica para obras",
+          "href": "/Chiks-web/trabajos-realizados/grafica-para-obras",
+          "box": {
+            "x": 931.328125,
+            "y": 491.078125,
+            "width": 401.671875,
+            "height": 292.078125
+          },
+          "frame": {
+            "x": 918.7501220703125,
+            "y": 479.6931457519531,
+            "width": 426.827880859375,
+            "height": 314.8481140136719
+          },
+          "label": {
+            "x": 1082.5947265625,
+            "y": 731.15625,
+            "width": 278.638671875,
+            "height": 54
+          },
+          "image": "/Chiks-web/_next/static/media/ploteo-vehicular.41m630z_r_bs3.webp",
+          "loaded": true,
+          "fit": "cover"
+        }
+      ],
+      "reference": "Imagen de referencia: ploteo vehicular"
+    }
+  ],
+  "hover": [
+    {
+      "id": "indumentaria-personalizada",
+      "states": [
+        {
+          "id": "indumentaria-personalizada",
+          "focused": false,
+          "filter": "none",
+          "opacity": "1",
+          "labelFilter": "none",
+          "transform": "matrix(1.0166, 0.053278, -0.196153, 1.00912, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "grafica-comercial",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, -0.052336, -0.0880123, 1.00598, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "produccion-de-eventos",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, -0.052336, -0.0880123, 1.00598, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "merchandising-personalizado",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.999391, -0.0348995, -0.105556, 1.0043, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "grafica-para-obras",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, -0.052336, -0.0880123, 1.00598, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        }
+      ]
+    },
+    {
+      "id": "grafica-comercial",
+      "states": [
+        {
+          "id": "indumentaria-personalizada",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, 0.052336, -0.192684, 0.991274, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "grafica-comercial",
+          "focused": false,
+          "filter": "none",
+          "opacity": "1",
+          "labelFilter": "none",
+          "transform": "matrix(1.0166, -0.053278, -0.0895965, 1.02409, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "produccion-de-eventos",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, -0.052336, -0.0880123, 1.00598, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "merchandising-personalizado",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.999391, -0.0348995, -0.105556, 1.0043, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "grafica-para-obras",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, -0.052336, -0.0880123, 1.00598, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        }
+      ]
+    },
+    {
+      "id": "produccion-de-eventos",
+      "states": [
+        {
+          "id": "indumentaria-personalizada",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, 0.052336, -0.192684, 0.991274, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "grafica-comercial",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, -0.052336, -0.0880123, 1.00598, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "produccion-de-eventos",
+          "focused": false,
+          "filter": "none",
+          "opacity": "1",
+          "labelFilter": "none",
+          "transform": "matrix(1.0166, -0.053278, -0.0895965, 1.02409, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "merchandising-personalizado",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.999391, -0.0348995, -0.105556, 1.0043, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "grafica-para-obras",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, -0.052336, -0.0880123, 1.00598, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        }
+      ]
+    },
+    {
+      "id": "merchandising-personalizado",
+      "states": [
+        {
+          "id": "indumentaria-personalizada",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, 0.052336, -0.192684, 0.991274, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "grafica-comercial",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, -0.052336, -0.0880123, 1.00598, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "produccion-de-eventos",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, -0.052336, -0.0880123, 1.00598, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "merchandising-personalizado",
+          "focused": false,
+          "filter": "none",
+          "opacity": "1",
+          "labelFilter": "none",
+          "transform": "matrix(1.01738, -0.0355277, -0.107456, 1.02237, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "grafica-para-obras",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, -0.052336, -0.0880123, 1.00598, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        }
+      ]
+    },
+    {
+      "id": "grafica-para-obras",
+      "states": [
+        {
+          "id": "indumentaria-personalizada",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, 0.052336, -0.192684, 0.991274, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "grafica-comercial",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, -0.052336, -0.0880123, 1.00598, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "produccion-de-eventos",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, -0.052336, -0.0880123, 1.00598, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "merchandising-personalizado",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.999391, -0.0348995, -0.105556, 1.0043, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "grafica-para-obras",
+          "focused": false,
+          "filter": "none",
+          "opacity": "1",
+          "labelFilter": "none",
+          "transform": "matrix(1.0166, -0.053278, -0.0895965, 1.02409, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        }
+      ]
+    }
+  ],
+  "galleries": [
+    {
+      "id": "indumentaria-personalizada",
+      "title": "Indumentaria personalizada",
+      "empty": true,
+      "photos": 0,
+      "robots": "noindex, follow",
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/trabajos-realizados/indumentaria-personalizada",
+      "back": "/Chiks-web/trabajos-realizados",
+      "overflow": false
+    },
+    {
+      "id": "grafica-comercial",
+      "title": "Gráfica comercial",
+      "empty": true,
+      "photos": 0,
+      "robots": "noindex, follow",
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/trabajos-realizados/grafica-comercial",
+      "back": "/Chiks-web/trabajos-realizados",
+      "overflow": false
+    },
+    {
+      "id": "produccion-de-eventos",
+      "title": "Producción de eventos",
+      "empty": true,
+      "photos": 0,
+      "robots": "noindex, follow",
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/trabajos-realizados/produccion-de-eventos",
+      "back": "/Chiks-web/trabajos-realizados",
+      "overflow": false
+    },
+    {
+      "id": "merchandising-personalizado",
+      "title": "Merchandising personalizado",
+      "empty": true,
+      "photos": 0,
+      "robots": "noindex, follow",
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/trabajos-realizados/merchandising-personalizado",
+      "back": "/Chiks-web/trabajos-realizados",
+      "overflow": false
+    },
+    {
+      "id": "grafica-para-obras",
+      "title": "Gráfica para obras",
+      "empty": true,
+      "photos": 0,
+      "robots": "noindex, follow",
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/trabajos-realizados/grafica-para-obras",
+      "back": "/Chiks-web/trabajos-realizados",
+      "overflow": false
+    }
+  ],
+  "touch": [
+    {
+      "id": "indumentaria-personalizada",
+      "width": 320,
+      "opened": true,
+      "overflow": false
+    },
+    {
+      "id": "grafica-comercial",
+      "width": 320,
+      "opened": true,
+      "overflow": false
+    },
+    {
+      "id": "produccion-de-eventos",
+      "width": 320,
+      "opened": true,
+      "overflow": false
+    },
+    {
+      "id": "merchandising-personalizado",
+      "width": 320,
+      "opened": true,
+      "overflow": false
+    },
+    {
+      "id": "grafica-para-obras",
+      "width": 320,
+      "opened": true,
+      "overflow": false
+    }
+  ],
+  "console": [],
+  "exceptions": [],
+  "lastMediaState": {
+    "phase": "hover",
+    "id": "grafica-para-obras",
+    "states": [
+      {
+        "id": "indumentaria-personalizada",
+        "focused": false,
+        "filter": "blur(2.4px) brightness(0.78)",
+        "opacity": "0.88",
+        "labelFilter": "none",
+        "transform": "matrix(0.99863, 0.052336, -0.192684, 0.991274, 0, 0)",
+        "transition": "0.26s, 0.22s"
+      },
+      {
+        "id": "grafica-comercial",
+        "focused": false,
+        "filter": "blur(2.4px) brightness(0.78)",
+        "opacity": "0.88",
+        "labelFilter": "none",
+        "transform": "matrix(0.99863, -0.052336, -0.0880123, 1.00598, 0, 0)",
+        "transition": "0.26s, 0.22s"
+      },
+      {
+        "id": "produccion-de-eventos",
+        "focused": false,
+        "filter": "blur(2.4px) brightness(0.78)",
+        "opacity": "0.88",
+        "labelFilter": "none",
+        "transform": "matrix(0.99863, -0.052336, -0.0880123, 1.00598, 0, 0)",
+        "transition": "0.26s, 0.22s"
+      },
+      {
+        "id": "merchandising-personalizado",
+        "focused": false,
+        "filter": "blur(2.4px) brightness(0.78)",
+        "opacity": "0.88",
+        "labelFilter": "none",
+        "transform": "matrix(0.999391, -0.0348995, -0.105556, 1.0043, 0, 0)",
+        "transition": "0.26s, 0.22s"
+      },
+      {
+        "id": "grafica-para-obras",
+        "focused": false,
+        "filter": "none",
+        "opacity": "1",
+        "labelFilter": "none",
+        "transform": "matrix(1.0166, -0.053278, -0.0895965, 1.02409, 0, 0)",
+        "transition": "0.26s, 0.22s"
+      }
+    ],
+    "environment": {
+      "hover": true,
+      "pointer": true,
+      "reduce": false,
+      "hovered": "grafica-para-obras"
+    }
+  },
+  "reducedMotion": [
+    {
+      "id": "indumentaria-personalizada",
+      "focused": false,
+      "filter": "none",
+      "opacity": "1",
+      "labelFilter": "none",
+      "transform": "matrix(0.99863, 0.052336, -0.192684, 0.991274, 0, 0)",
+      "transition": "0s"
+    },
+    {
+      "id": "grafica-comercial",
+      "focused": false,
+      "filter": "none",
+      "opacity": "1",
+      "labelFilter": "none",
+      "transform": "matrix(0.99863, -0.052336, -0.0880123, 1.00598, 0, 0)",
+      "transition": "0s"
+    },
+    {
+      "id": "produccion-de-eventos",
+      "focused": false,
+      "filter": "none",
+      "opacity": "1",
+      "labelFilter": "none",
+      "transform": "matrix(0.99863, -0.052336, -0.0880123, 1.00598, 0, 0)",
+      "transition": "0s"
+    },
+    {
+      "id": "merchandising-personalizado",
+      "focused": false,
+      "filter": "none",
+      "opacity": "1",
+      "labelFilter": "none",
+      "transform": "matrix(0.999391, -0.0348995, -0.105556, 1.0043, 0, 0)",
+      "transition": "0s"
+    },
+    {
+      "id": "grafica-para-obras",
+      "focused": false,
+      "filter": "none",
+      "opacity": "1",
+      "labelFilter": "none",
+      "transform": "matrix(0.99863, -0.052336, -0.0880123, 1.00598, 0, 0)",
+      "transition": "0s"
+    }
+  ],
+  "keyboard": [
+    {
+      "id": "indumentaria-personalizada",
+      "states": [
+        {
+          "id": "indumentaria-personalizada",
+          "focused": true,
+          "filter": "none",
+          "opacity": "1",
+          "labelFilter": "none",
+          "transform": "matrix(1.0166, 0.053278, -0.196153, 1.00912, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "grafica-comercial",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, -0.052336, -0.0880123, 1.00598, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "produccion-de-eventos",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, -0.052336, -0.0880123, 1.00598, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "merchandising-personalizado",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.999391, -0.0348995, -0.105556, 1.0043, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "grafica-para-obras",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, -0.052336, -0.0880123, 1.00598, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        }
+      ]
+    },
+    {
+      "id": "grafica-comercial",
+      "states": [
+        {
+          "id": "indumentaria-personalizada",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, 0.052336, -0.192684, 0.991274, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "grafica-comercial",
+          "focused": true,
+          "filter": "none",
+          "opacity": "1",
+          "labelFilter": "none",
+          "transform": "matrix(1.0166, -0.053278, -0.0895965, 1.02409, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "produccion-de-eventos",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, -0.052336, -0.0880123, 1.00598, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "merchandising-personalizado",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.999391, -0.0348995, -0.105556, 1.0043, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "grafica-para-obras",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, -0.052336, -0.0880123, 1.00598, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        }
+      ]
+    },
+    {
+      "id": "produccion-de-eventos",
+      "states": [
+        {
+          "id": "indumentaria-personalizada",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, 0.052336, -0.192684, 0.991274, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "grafica-comercial",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, -0.052336, -0.0880123, 1.00598, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "produccion-de-eventos",
+          "focused": true,
+          "filter": "none",
+          "opacity": "1",
+          "labelFilter": "none",
+          "transform": "matrix(1.0166, -0.053278, -0.0895965, 1.02409, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "merchandising-personalizado",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.999391, -0.0348995, -0.105556, 1.0043, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "grafica-para-obras",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, -0.052336, -0.0880123, 1.00598, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        }
+      ]
+    },
+    {
+      "id": "merchandising-personalizado",
+      "states": [
+        {
+          "id": "indumentaria-personalizada",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, 0.052336, -0.192684, 0.991274, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "grafica-comercial",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, -0.052336, -0.0880123, 1.00598, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "produccion-de-eventos",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, -0.052336, -0.0880123, 1.00598, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "merchandising-personalizado",
+          "focused": true,
+          "filter": "none",
+          "opacity": "1",
+          "labelFilter": "none",
+          "transform": "matrix(1.01738, -0.0355277, -0.107456, 1.02237, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "grafica-para-obras",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, -0.052336, -0.0880123, 1.00598, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        }
+      ]
+    },
+    {
+      "id": "grafica-para-obras",
+      "states": [
+        {
+          "id": "indumentaria-personalizada",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, 0.052336, -0.192684, 0.991274, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "grafica-comercial",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, -0.052336, -0.0880123, 1.00598, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "produccion-de-eventos",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.99863, -0.052336, -0.0880123, 1.00598, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "merchandising-personalizado",
+          "focused": false,
+          "filter": "blur(2.4px) brightness(0.78)",
+          "opacity": "0.88",
+          "labelFilter": "none",
+          "transform": "matrix(0.999391, -0.0348995, -0.105556, 1.0043, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        },
+        {
+          "id": "grafica-para-obras",
+          "focused": true,
+          "filter": "none",
+          "opacity": "1",
+          "labelFilter": "none",
+          "transform": "matrix(1.0166, -0.053278, -0.0895965, 1.02409, 0, 0)",
+          "transition": "0.26s, 0.22s"
+        }
+      ]
+    }
+  ],
+  "passed": true
+}

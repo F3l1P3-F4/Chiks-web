@@ -1,0 +1,1683 @@
+{
+  "server": [
+    {
+      "route": "/productos",
+      "initialCategory": "indumentaria",
+      "groups": [
+        {
+          "id": "egresados",
+          "tag": "DIV"
+        },
+        {
+          "id": "deportiva",
+          "tag": "DIV"
+        },
+        {
+          "id": "empresarial",
+          "tag": "DIV"
+        },
+        {
+          "id": "bandas",
+          "tag": "DIV"
+        },
+        {
+          "id": "personalizada",
+          "tag": "DIV"
+        }
+      ]
+    },
+    {
+      "route": "/productos?categoria=merchandising",
+      "initialCategory": "indumentaria",
+      "groups": [
+        {
+          "id": "egresados",
+          "tag": "DIV"
+        },
+        {
+          "id": "deportiva",
+          "tag": "DIV"
+        },
+        {
+          "id": "empresarial",
+          "tag": "DIV"
+        },
+        {
+          "id": "bandas",
+          "tag": "DIV"
+        },
+        {
+          "id": "personalizada",
+          "tag": "DIV"
+        }
+      ]
+    },
+    {
+      "route": "/productos?categoria=grafica",
+      "initialCategory": "indumentaria",
+      "groups": [
+        {
+          "id": "egresados",
+          "tag": "DIV"
+        },
+        {
+          "id": "deportiva",
+          "tag": "DIV"
+        },
+        {
+          "id": "empresarial",
+          "tag": "DIV"
+        },
+        {
+          "id": "bandas",
+          "tag": "DIV"
+        },
+        {
+          "id": "personalizada",
+          "tag": "DIV"
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "phase": "primera-carga-1440",
+      "width": 1440,
+      "category": "indumentaria",
+      "url": "http://localhost:3000/productos",
+      "groups": [
+        {
+          "id": "egresados",
+          "tag": "DIV",
+          "title": "Egresados"
+        },
+        {
+          "id": "deportiva",
+          "tag": "DIV",
+          "title": "Deportiva"
+        },
+        {
+          "id": "empresarial",
+          "tag": "DIV",
+          "title": "Empresarial"
+        },
+        {
+          "id": "bandas",
+          "tag": "DIV",
+          "title": "Bandas"
+        },
+        {
+          "id": "personalizada",
+          "tag": "DIV",
+          "title": "Personalizada"
+        }
+      ],
+      "actions": 0,
+      "products": [
+        {
+          "id": "remeras-personalizadas",
+          "href": "/productos/indumentaria/remeras-personalizadas",
+          "loaded": true
+        },
+        {
+          "id": "camperas",
+          "href": "/productos/ficha/camperas",
+          "loaded": true
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "href": "/productos/ficha/conjuntos-deportivos",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "mosaics": {
+        "top": 311.890625,
+        "bottom": 1124.875,
+        "height": 812.984375
+      },
+      "panel": {
+        "top": 311.890625,
+        "bottom": 1124.875,
+        "height": 812.984375
+      }
+    },
+    {
+      "phase": "recarga-completa-1440",
+      "width": 1440,
+      "category": "indumentaria",
+      "url": "http://localhost:3000/productos",
+      "groups": [
+        {
+          "id": "egresados",
+          "tag": "DIV",
+          "title": "Egresados"
+        },
+        {
+          "id": "deportiva",
+          "tag": "DIV",
+          "title": "Deportiva"
+        },
+        {
+          "id": "empresarial",
+          "tag": "DIV",
+          "title": "Empresarial"
+        },
+        {
+          "id": "bandas",
+          "tag": "DIV",
+          "title": "Bandas"
+        },
+        {
+          "id": "personalizada",
+          "tag": "DIV",
+          "title": "Personalizada"
+        }
+      ],
+      "actions": 0,
+      "products": [
+        {
+          "id": "remeras-personalizadas",
+          "href": "/productos/indumentaria/remeras-personalizadas",
+          "loaded": true
+        },
+        {
+          "id": "camperas",
+          "href": "/productos/ficha/camperas",
+          "loaded": true
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "href": "/productos/ficha/conjuntos-deportivos",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "mosaics": {
+        "top": 311.890625,
+        "bottom": 1124.875,
+        "height": 812.984375
+      },
+      "panel": {
+        "top": 311.890625,
+        "bottom": 1124.875,
+        "height": 812.984375
+      }
+    },
+    {
+      "phase": "seleccion-indumentaria-1440",
+      "width": 1440,
+      "category": "indumentaria",
+      "url": "http://localhost:3000/productos?categoria=indumentaria",
+      "groups": [
+        {
+          "id": "egresados",
+          "tag": "DIV",
+          "title": "Egresados"
+        },
+        {
+          "id": "deportiva",
+          "tag": "DIV",
+          "title": "Deportiva"
+        },
+        {
+          "id": "empresarial",
+          "tag": "DIV",
+          "title": "Empresarial"
+        },
+        {
+          "id": "bandas",
+          "tag": "DIV",
+          "title": "Bandas"
+        },
+        {
+          "id": "personalizada",
+          "tag": "DIV",
+          "title": "Personalizada"
+        }
+      ],
+      "actions": 0,
+      "products": [
+        {
+          "id": "remeras-personalizadas",
+          "href": "/productos/indumentaria/remeras-personalizadas",
+          "loaded": true
+        },
+        {
+          "id": "camperas",
+          "href": "/productos/ficha/camperas",
+          "loaded": true
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "href": "/productos/ficha/conjuntos-deportivos",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "mosaics": {
+        "top": 93.890625,
+        "bottom": 906.875,
+        "height": 812.984375
+      },
+      "panel": {
+        "top": 93.890625,
+        "bottom": 906.875,
+        "height": 812.984375
+      }
+    },
+    {
+      "phase": "seleccion-merchandising-1440",
+      "width": 1440,
+      "category": "merchandising",
+      "url": "http://localhost:3000/productos?categoria=merchandising",
+      "groups": [
+        {
+          "id": "general",
+          "tag": "DIV",
+          "title": "General"
+        },
+        {
+          "id": "deportiva",
+          "tag": "DIV",
+          "title": "Deportiva"
+        }
+      ],
+      "actions": 0,
+      "products": [
+        {
+          "id": "gorras",
+          "href": "/productos/ficha/gorras",
+          "loaded": true
+        },
+        {
+          "id": "tazas",
+          "href": "/productos/ficha/tazas",
+          "loaded": true
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "href": "/productos/ficha/buzos-y-hoodies",
+          "loaded": true
+        },
+        {
+          "id": "llaveros",
+          "href": "/productos/ficha/llaveros",
+          "loaded": true
+        },
+        {
+          "id": "neceseres",
+          "href": "/productos/ficha/neceseres",
+          "loaded": true
+        },
+        {
+          "id": "banderas",
+          "href": "/productos/ficha/banderas",
+          "loaded": true
+        },
+        {
+          "id": "regalos-empresariales",
+          "href": "/productos/ficha/regalos-empresariales",
+          "loaded": true
+        },
+        {
+          "id": "botineros",
+          "href": "/productos/ficha/botineros",
+          "loaded": true
+        },
+        {
+          "id": "mochilas",
+          "href": "/productos/ficha/mochilas",
+          "loaded": true
+        },
+        {
+          "id": "toallones",
+          "href": "/productos/ficha/toallones",
+          "loaded": true
+        },
+        {
+          "id": "banderas-deportivas",
+          "href": "/productos/ficha/banderas-deportivas",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "mosaics": {
+        "top": 93.890625,
+        "bottom": 1263.375,
+        "height": 1169.484375
+      },
+      "panel": {
+        "top": 93.890625,
+        "bottom": 1263.375,
+        "height": 1169.484375
+      }
+    },
+    {
+      "phase": "seleccion-grafica-1440",
+      "width": 1440,
+      "category": "grafica",
+      "url": "http://localhost:3000/productos?categoria=grafica",
+      "groups": [
+        {
+          "id": "impresion-ecosolvente",
+          "tag": "DIV",
+          "title": "Impresión ecosolvente"
+        },
+        {
+          "id": "carteleria-servicios",
+          "tag": "DIV",
+          "title": "Cartelería y servicios"
+        }
+      ],
+      "actions": 0,
+      "products": [
+        {
+          "id": "lonas",
+          "href": "/productos/ficha/lonas",
+          "loaded": true
+        },
+        {
+          "id": "banners",
+          "href": "/productos/ficha/banners",
+          "loaded": true
+        },
+        {
+          "id": "vinilos",
+          "href": "/productos/ficha/vinilos",
+          "loaded": true
+        },
+        {
+          "id": "microperforados",
+          "href": "/productos/ficha/microperforados",
+          "loaded": true
+        },
+        {
+          "id": "backlite",
+          "href": "/productos/ficha/backlite",
+          "loaded": true
+        },
+        {
+          "id": "marquesinas",
+          "href": "/productos/ficha/marquesinas",
+          "loaded": true
+        },
+        {
+          "id": "vidrieras",
+          "href": "/productos/ficha/vidrieras",
+          "loaded": true
+        },
+        {
+          "id": "ploteo-vehicular",
+          "href": "/productos/ficha/ploteo-vehicular",
+          "loaded": true
+        },
+        {
+          "id": "stands-y-carteleria",
+          "href": "/productos/ficha/stands-y-carteleria",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "mosaics": {
+        "top": -85.109375,
+        "bottom": 979.875,
+        "height": 1064.984375
+      },
+      "panel": {
+        "top": -85.109375,
+        "bottom": 979.875,
+        "height": 1064.984375
+      }
+    },
+    {
+      "phase": "entrada-directa-merchandising-1440",
+      "width": 1440,
+      "category": "merchandising",
+      "url": "http://localhost:3000/productos?categoria=merchandising",
+      "groups": [
+        {
+          "id": "general",
+          "tag": "DIV",
+          "title": "General"
+        },
+        {
+          "id": "deportiva",
+          "tag": "DIV",
+          "title": "Deportiva"
+        }
+      ],
+      "actions": 0,
+      "products": [
+        {
+          "id": "gorras",
+          "href": "/productos/ficha/gorras",
+          "loaded": true
+        },
+        {
+          "id": "tazas",
+          "href": "/productos/ficha/tazas",
+          "loaded": true
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "href": "/productos/ficha/buzos-y-hoodies",
+          "loaded": true
+        },
+        {
+          "id": "llaveros",
+          "href": "/productos/ficha/llaveros",
+          "loaded": true
+        },
+        {
+          "id": "neceseres",
+          "href": "/productos/ficha/neceseres",
+          "loaded": true
+        },
+        {
+          "id": "banderas",
+          "href": "/productos/ficha/banderas",
+          "loaded": true
+        },
+        {
+          "id": "regalos-empresariales",
+          "href": "/productos/ficha/regalos-empresariales",
+          "loaded": true
+        },
+        {
+          "id": "botineros",
+          "href": "/productos/ficha/botineros",
+          "loaded": true
+        },
+        {
+          "id": "mochilas",
+          "href": "/productos/ficha/mochilas",
+          "loaded": true
+        },
+        {
+          "id": "toallones",
+          "href": "/productos/ficha/toallones",
+          "loaded": true
+        },
+        {
+          "id": "banderas-deportivas",
+          "href": "/productos/ficha/banderas-deportivas",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "mosaics": {
+        "top": 311.890625,
+        "bottom": 1481.375,
+        "height": 1169.484375
+      },
+      "panel": {
+        "top": 311.890625,
+        "bottom": 1481.375,
+        "height": 1169.484375
+      }
+    },
+    {
+      "phase": "recarga-directa-merchandising-1440",
+      "width": 1440,
+      "category": "merchandising",
+      "url": "http://localhost:3000/productos?categoria=merchandising",
+      "groups": [
+        {
+          "id": "general",
+          "tag": "DIV",
+          "title": "General"
+        },
+        {
+          "id": "deportiva",
+          "tag": "DIV",
+          "title": "Deportiva"
+        }
+      ],
+      "actions": 0,
+      "products": [
+        {
+          "id": "gorras",
+          "href": "/productos/ficha/gorras",
+          "loaded": true
+        },
+        {
+          "id": "tazas",
+          "href": "/productos/ficha/tazas",
+          "loaded": true
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "href": "/productos/ficha/buzos-y-hoodies",
+          "loaded": true
+        },
+        {
+          "id": "llaveros",
+          "href": "/productos/ficha/llaveros",
+          "loaded": true
+        },
+        {
+          "id": "neceseres",
+          "href": "/productos/ficha/neceseres",
+          "loaded": true
+        },
+        {
+          "id": "banderas",
+          "href": "/productos/ficha/banderas",
+          "loaded": true
+        },
+        {
+          "id": "regalos-empresariales",
+          "href": "/productos/ficha/regalos-empresariales",
+          "loaded": true
+        },
+        {
+          "id": "botineros",
+          "href": "/productos/ficha/botineros",
+          "loaded": true
+        },
+        {
+          "id": "mochilas",
+          "href": "/productos/ficha/mochilas",
+          "loaded": true
+        },
+        {
+          "id": "toallones",
+          "href": "/productos/ficha/toallones",
+          "loaded": true
+        },
+        {
+          "id": "banderas-deportivas",
+          "href": "/productos/ficha/banderas-deportivas",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "mosaics": {
+        "top": 311.890625,
+        "bottom": 1481.375,
+        "height": 1169.484375
+      },
+      "panel": {
+        "top": 311.890625,
+        "bottom": 1481.375,
+        "height": 1169.484375
+      }
+    },
+    {
+      "phase": "entrada-directa-grafica-1440",
+      "width": 1440,
+      "category": "grafica",
+      "url": "http://localhost:3000/productos?categoria=grafica",
+      "groups": [
+        {
+          "id": "impresion-ecosolvente",
+          "tag": "DIV",
+          "title": "Impresión ecosolvente"
+        },
+        {
+          "id": "carteleria-servicios",
+          "tag": "DIV",
+          "title": "Cartelería y servicios"
+        }
+      ],
+      "actions": 0,
+      "products": [
+        {
+          "id": "lonas",
+          "href": "/productos/ficha/lonas",
+          "loaded": true
+        },
+        {
+          "id": "banners",
+          "href": "/productos/ficha/banners",
+          "loaded": true
+        },
+        {
+          "id": "vinilos",
+          "href": "/productos/ficha/vinilos",
+          "loaded": true
+        },
+        {
+          "id": "microperforados",
+          "href": "/productos/ficha/microperforados",
+          "loaded": true
+        },
+        {
+          "id": "backlite",
+          "href": "/productos/ficha/backlite",
+          "loaded": true
+        },
+        {
+          "id": "marquesinas",
+          "href": "/productos/ficha/marquesinas",
+          "loaded": true
+        },
+        {
+          "id": "vidrieras",
+          "href": "/productos/ficha/vidrieras",
+          "loaded": true
+        },
+        {
+          "id": "ploteo-vehicular",
+          "href": "/productos/ficha/ploteo-vehicular",
+          "loaded": true
+        },
+        {
+          "id": "stands-y-carteleria",
+          "href": "/productos/ficha/stands-y-carteleria",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "mosaics": {
+        "top": 311.890625,
+        "bottom": 1376.875,
+        "height": 1064.984375
+      },
+      "panel": {
+        "top": 311.890625,
+        "bottom": 1376.875,
+        "height": 1064.984375
+      }
+    },
+    {
+      "phase": "recarga-directa-grafica-1440",
+      "width": 1440,
+      "category": "grafica",
+      "url": "http://localhost:3000/productos?categoria=grafica",
+      "groups": [
+        {
+          "id": "impresion-ecosolvente",
+          "tag": "DIV",
+          "title": "Impresión ecosolvente"
+        },
+        {
+          "id": "carteleria-servicios",
+          "tag": "DIV",
+          "title": "Cartelería y servicios"
+        }
+      ],
+      "actions": 0,
+      "products": [
+        {
+          "id": "lonas",
+          "href": "/productos/ficha/lonas",
+          "loaded": true
+        },
+        {
+          "id": "banners",
+          "href": "/productos/ficha/banners",
+          "loaded": true
+        },
+        {
+          "id": "vinilos",
+          "href": "/productos/ficha/vinilos",
+          "loaded": true
+        },
+        {
+          "id": "microperforados",
+          "href": "/productos/ficha/microperforados",
+          "loaded": true
+        },
+        {
+          "id": "backlite",
+          "href": "/productos/ficha/backlite",
+          "loaded": true
+        },
+        {
+          "id": "marquesinas",
+          "href": "/productos/ficha/marquesinas",
+          "loaded": true
+        },
+        {
+          "id": "vidrieras",
+          "href": "/productos/ficha/vidrieras",
+          "loaded": true
+        },
+        {
+          "id": "ploteo-vehicular",
+          "href": "/productos/ficha/ploteo-vehicular",
+          "loaded": true
+        },
+        {
+          "id": "stands-y-carteleria",
+          "href": "/productos/ficha/stands-y-carteleria",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "mosaics": {
+        "top": 311.890625,
+        "bottom": 1376.875,
+        "height": 1064.984375
+      },
+      "panel": {
+        "top": 311.890625,
+        "bottom": 1376.875,
+        "height": 1064.984375
+      }
+    },
+    {
+      "phase": "primera-carga-390",
+      "width": 390,
+      "category": "indumentaria",
+      "url": "http://localhost:3000/productos",
+      "groups": [
+        {
+          "id": "egresados",
+          "tag": "DIV",
+          "title": "Egresados"
+        },
+        {
+          "id": "deportiva",
+          "tag": "DIV",
+          "title": "Deportiva"
+        },
+        {
+          "id": "empresarial",
+          "tag": "DIV",
+          "title": "Empresarial"
+        },
+        {
+          "id": "bandas",
+          "tag": "DIV",
+          "title": "Bandas"
+        },
+        {
+          "id": "personalizada",
+          "tag": "DIV",
+          "title": "Personalizada"
+        }
+      ],
+      "actions": 0,
+      "products": [
+        {
+          "id": "remeras-personalizadas",
+          "href": "/productos/indumentaria/remeras-personalizadas",
+          "loaded": true
+        },
+        {
+          "id": "camperas",
+          "href": "/productos/ficha/camperas",
+          "loaded": true
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "href": "/productos/ficha/conjuntos-deportivos",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "mosaics": {
+        "top": 261.6875,
+        "bottom": 543.6875,
+        "height": 282
+      },
+      "panel": {
+        "top": 563.6875,
+        "bottom": 1443.015625,
+        "height": 879.328125
+      }
+    },
+    {
+      "phase": "recarga-completa-390",
+      "width": 390,
+      "category": "indumentaria",
+      "url": "http://localhost:3000/productos",
+      "groups": [
+        {
+          "id": "egresados",
+          "tag": "DIV",
+          "title": "Egresados"
+        },
+        {
+          "id": "deportiva",
+          "tag": "DIV",
+          "title": "Deportiva"
+        },
+        {
+          "id": "empresarial",
+          "tag": "DIV",
+          "title": "Empresarial"
+        },
+        {
+          "id": "bandas",
+          "tag": "DIV",
+          "title": "Bandas"
+        },
+        {
+          "id": "personalizada",
+          "tag": "DIV",
+          "title": "Personalizada"
+        }
+      ],
+      "actions": 0,
+      "products": [
+        {
+          "id": "remeras-personalizadas",
+          "href": "/productos/indumentaria/remeras-personalizadas",
+          "loaded": true
+        },
+        {
+          "id": "camperas",
+          "href": "/productos/ficha/camperas",
+          "loaded": true
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "href": "/productos/ficha/conjuntos-deportivos",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "mosaics": {
+        "top": 261.6875,
+        "bottom": 543.6875,
+        "height": 282
+      },
+      "panel": {
+        "top": 563.6875,
+        "bottom": 1443.015625,
+        "height": 879.328125
+      }
+    },
+    {
+      "phase": "seleccion-indumentaria-390",
+      "width": 390,
+      "category": "indumentaria",
+      "url": "http://localhost:3000/productos?categoria=indumentaria",
+      "groups": [
+        {
+          "id": "egresados",
+          "tag": "DIV",
+          "title": "Egresados"
+        },
+        {
+          "id": "deportiva",
+          "tag": "DIV",
+          "title": "Deportiva"
+        },
+        {
+          "id": "empresarial",
+          "tag": "DIV",
+          "title": "Empresarial"
+        },
+        {
+          "id": "bandas",
+          "tag": "DIV",
+          "title": "Bandas"
+        },
+        {
+          "id": "personalizada",
+          "tag": "DIV",
+          "title": "Personalizada"
+        }
+      ],
+      "actions": 0,
+      "products": [
+        {
+          "id": "remeras-personalizadas",
+          "href": "/productos/indumentaria/remeras-personalizadas",
+          "loaded": true
+        },
+        {
+          "id": "camperas",
+          "href": "/productos/ficha/camperas",
+          "loaded": true
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "href": "/productos/ficha/conjuntos-deportivos",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "mosaics": {
+        "top": 261.6875,
+        "bottom": 543.6875,
+        "height": 282
+      },
+      "panel": {
+        "top": 563.6875,
+        "bottom": 1443.015625,
+        "height": 879.328125
+      }
+    },
+    {
+      "phase": "seleccion-merchandising-390",
+      "width": 390,
+      "category": "merchandising",
+      "url": "http://localhost:3000/productos?categoria=merchandising",
+      "groups": [
+        {
+          "id": "general",
+          "tag": "DIV",
+          "title": "General"
+        },
+        {
+          "id": "deportiva",
+          "tag": "DIV",
+          "title": "Deportiva"
+        }
+      ],
+      "actions": 0,
+      "products": [
+        {
+          "id": "gorras",
+          "href": "/productos/ficha/gorras",
+          "loaded": true
+        },
+        {
+          "id": "tazas",
+          "href": "/productos/ficha/tazas",
+          "loaded": true
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "href": "/productos/ficha/buzos-y-hoodies",
+          "loaded": true
+        },
+        {
+          "id": "llaveros",
+          "href": "/productos/ficha/llaveros",
+          "loaded": true
+        },
+        {
+          "id": "neceseres",
+          "href": "/productos/ficha/neceseres",
+          "loaded": true
+        },
+        {
+          "id": "banderas",
+          "href": "/productos/ficha/banderas",
+          "loaded": true
+        },
+        {
+          "id": "regalos-empresariales",
+          "href": "/productos/ficha/regalos-empresariales",
+          "loaded": true
+        },
+        {
+          "id": "botineros",
+          "href": "/productos/ficha/botineros",
+          "loaded": true
+        },
+        {
+          "id": "mochilas",
+          "href": "/productos/ficha/mochilas",
+          "loaded": true
+        },
+        {
+          "id": "toallones",
+          "href": "/productos/ficha/toallones",
+          "loaded": true
+        },
+        {
+          "id": "banderas-deportivas",
+          "href": "/productos/ficha/banderas-deportivas",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "mosaics": {
+        "top": 261.6875,
+        "bottom": 543.6875,
+        "height": 282
+      },
+      "panel": {
+        "top": 563.6875,
+        "bottom": 2227.015625,
+        "height": 1663.328125
+      }
+    },
+    {
+      "phase": "seleccion-grafica-390",
+      "width": 390,
+      "category": "grafica",
+      "url": "http://localhost:3000/productos?categoria=grafica",
+      "groups": [
+        {
+          "id": "impresion-ecosolvente",
+          "tag": "DIV",
+          "title": "Impresión ecosolvente"
+        },
+        {
+          "id": "carteleria-servicios",
+          "tag": "DIV",
+          "title": "Cartelería y servicios"
+        }
+      ],
+      "actions": 0,
+      "products": [
+        {
+          "id": "lonas",
+          "href": "/productos/ficha/lonas",
+          "loaded": true
+        },
+        {
+          "id": "banners",
+          "href": "/productos/ficha/banners",
+          "loaded": true
+        },
+        {
+          "id": "vinilos",
+          "href": "/productos/ficha/vinilos",
+          "loaded": true
+        },
+        {
+          "id": "microperforados",
+          "href": "/productos/ficha/microperforados",
+          "loaded": true
+        },
+        {
+          "id": "backlite",
+          "href": "/productos/ficha/backlite",
+          "loaded": true
+        },
+        {
+          "id": "marquesinas",
+          "href": "/productos/ficha/marquesinas",
+          "loaded": true
+        },
+        {
+          "id": "vidrieras",
+          "href": "/productos/ficha/vidrieras",
+          "loaded": true
+        },
+        {
+          "id": "ploteo-vehicular",
+          "href": "/productos/ficha/ploteo-vehicular",
+          "loaded": true
+        },
+        {
+          "id": "stands-y-carteleria",
+          "href": "/productos/ficha/stands-y-carteleria",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "mosaics": {
+        "top": 261.6875,
+        "bottom": 543.6875,
+        "height": 282
+      },
+      "panel": {
+        "top": 563.6875,
+        "bottom": 2039.203125,
+        "height": 1475.515625
+      }
+    },
+    {
+      "phase": "entrada-directa-merchandising-390",
+      "width": 390,
+      "category": "merchandising",
+      "url": "http://localhost:3000/productos?categoria=merchandising",
+      "groups": [
+        {
+          "id": "general",
+          "tag": "DIV",
+          "title": "General"
+        },
+        {
+          "id": "deportiva",
+          "tag": "DIV",
+          "title": "Deportiva"
+        }
+      ],
+      "actions": 0,
+      "products": [
+        {
+          "id": "gorras",
+          "href": "/productos/ficha/gorras",
+          "loaded": true
+        },
+        {
+          "id": "tazas",
+          "href": "/productos/ficha/tazas",
+          "loaded": true
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "href": "/productos/ficha/buzos-y-hoodies",
+          "loaded": true
+        },
+        {
+          "id": "llaveros",
+          "href": "/productos/ficha/llaveros",
+          "loaded": true
+        },
+        {
+          "id": "neceseres",
+          "href": "/productos/ficha/neceseres",
+          "loaded": true
+        },
+        {
+          "id": "banderas",
+          "href": "/productos/ficha/banderas",
+          "loaded": true
+        },
+        {
+          "id": "regalos-empresariales",
+          "href": "/productos/ficha/regalos-empresariales",
+          "loaded": true
+        },
+        {
+          "id": "botineros",
+          "href": "/productos/ficha/botineros",
+          "loaded": true
+        },
+        {
+          "id": "mochilas",
+          "href": "/productos/ficha/mochilas",
+          "loaded": true
+        },
+        {
+          "id": "toallones",
+          "href": "/productos/ficha/toallones",
+          "loaded": true
+        },
+        {
+          "id": "banderas-deportivas",
+          "href": "/productos/ficha/banderas-deportivas",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "mosaics": {
+        "top": 261.6875,
+        "bottom": 543.6875,
+        "height": 282
+      },
+      "panel": {
+        "top": 563.6875,
+        "bottom": 2227.015625,
+        "height": 1663.328125
+      }
+    },
+    {
+      "phase": "recarga-directa-merchandising-390",
+      "width": 390,
+      "category": "merchandising",
+      "url": "http://localhost:3000/productos?categoria=merchandising",
+      "groups": [
+        {
+          "id": "general",
+          "tag": "DIV",
+          "title": "General"
+        },
+        {
+          "id": "deportiva",
+          "tag": "DIV",
+          "title": "Deportiva"
+        }
+      ],
+      "actions": 0,
+      "products": [
+        {
+          "id": "gorras",
+          "href": "/productos/ficha/gorras",
+          "loaded": true
+        },
+        {
+          "id": "tazas",
+          "href": "/productos/ficha/tazas",
+          "loaded": true
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "href": "/productos/ficha/buzos-y-hoodies",
+          "loaded": true
+        },
+        {
+          "id": "llaveros",
+          "href": "/productos/ficha/llaveros",
+          "loaded": true
+        },
+        {
+          "id": "neceseres",
+          "href": "/productos/ficha/neceseres",
+          "loaded": true
+        },
+        {
+          "id": "banderas",
+          "href": "/productos/ficha/banderas",
+          "loaded": true
+        },
+        {
+          "id": "regalos-empresariales",
+          "href": "/productos/ficha/regalos-empresariales",
+          "loaded": true
+        },
+        {
+          "id": "botineros",
+          "href": "/productos/ficha/botineros",
+          "loaded": true
+        },
+        {
+          "id": "mochilas",
+          "href": "/productos/ficha/mochilas",
+          "loaded": true
+        },
+        {
+          "id": "toallones",
+          "href": "/productos/ficha/toallones",
+          "loaded": true
+        },
+        {
+          "id": "banderas-deportivas",
+          "href": "/productos/ficha/banderas-deportivas",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "mosaics": {
+        "top": 261.6875,
+        "bottom": 543.6875,
+        "height": 282
+      },
+      "panel": {
+        "top": 563.6875,
+        "bottom": 2227.015625,
+        "height": 1663.328125
+      }
+    },
+    {
+      "phase": "entrada-directa-grafica-390",
+      "width": 390,
+      "category": "grafica",
+      "url": "http://localhost:3000/productos?categoria=grafica",
+      "groups": [
+        {
+          "id": "impresion-ecosolvente",
+          "tag": "DIV",
+          "title": "Impresión ecosolvente"
+        },
+        {
+          "id": "carteleria-servicios",
+          "tag": "DIV",
+          "title": "Cartelería y servicios"
+        }
+      ],
+      "actions": 0,
+      "products": [
+        {
+          "id": "lonas",
+          "href": "/productos/ficha/lonas",
+          "loaded": true
+        },
+        {
+          "id": "banners",
+          "href": "/productos/ficha/banners",
+          "loaded": true
+        },
+        {
+          "id": "vinilos",
+          "href": "/productos/ficha/vinilos",
+          "loaded": true
+        },
+        {
+          "id": "microperforados",
+          "href": "/productos/ficha/microperforados",
+          "loaded": true
+        },
+        {
+          "id": "backlite",
+          "href": "/productos/ficha/backlite",
+          "loaded": true
+        },
+        {
+          "id": "marquesinas",
+          "href": "/productos/ficha/marquesinas",
+          "loaded": true
+        },
+        {
+          "id": "vidrieras",
+          "href": "/productos/ficha/vidrieras",
+          "loaded": true
+        },
+        {
+          "id": "ploteo-vehicular",
+          "href": "/productos/ficha/ploteo-vehicular",
+          "loaded": true
+        },
+        {
+          "id": "stands-y-carteleria",
+          "href": "/productos/ficha/stands-y-carteleria",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "mosaics": {
+        "top": 261.6875,
+        "bottom": 543.6875,
+        "height": 282
+      },
+      "panel": {
+        "top": 563.6875,
+        "bottom": 2039.203125,
+        "height": 1475.515625
+      }
+    },
+    {
+      "phase": "recarga-directa-grafica-390",
+      "width": 390,
+      "category": "grafica",
+      "url": "http://localhost:3000/productos?categoria=grafica",
+      "groups": [
+        {
+          "id": "impresion-ecosolvente",
+          "tag": "DIV",
+          "title": "Impresión ecosolvente"
+        },
+        {
+          "id": "carteleria-servicios",
+          "tag": "DIV",
+          "title": "Cartelería y servicios"
+        }
+      ],
+      "actions": 0,
+      "products": [
+        {
+          "id": "lonas",
+          "href": "/productos/ficha/lonas",
+          "loaded": true
+        },
+        {
+          "id": "banners",
+          "href": "/productos/ficha/banners",
+          "loaded": true
+        },
+        {
+          "id": "vinilos",
+          "href": "/productos/ficha/vinilos",
+          "loaded": true
+        },
+        {
+          "id": "microperforados",
+          "href": "/productos/ficha/microperforados",
+          "loaded": true
+        },
+        {
+          "id": "backlite",
+          "href": "/productos/ficha/backlite",
+          "loaded": true
+        },
+        {
+          "id": "marquesinas",
+          "href": "/productos/ficha/marquesinas",
+          "loaded": true
+        },
+        {
+          "id": "vidrieras",
+          "href": "/productos/ficha/vidrieras",
+          "loaded": true
+        },
+        {
+          "id": "ploteo-vehicular",
+          "href": "/productos/ficha/ploteo-vehicular",
+          "loaded": true
+        },
+        {
+          "id": "stands-y-carteleria",
+          "href": "/productos/ficha/stands-y-carteleria",
+          "loaded": true
+        }
+      ],
+      "overflow": false,
+      "mosaics": {
+        "top": 261.6875,
+        "bottom": 543.6875,
+        "height": 282
+      },
+      "panel": {
+        "top": 563.6875,
+        "bottom": 2039.203125,
+        "height": 1475.515625
+      }
+    }
+  ],
+  "links": [
+    {
+      "id": "remeras-personalizadas",
+      "href": "/productos/indumentaria/remeras-personalizadas",
+      "status": 200
+    },
+    {
+      "id": "camperas",
+      "href": "/productos/ficha/camperas",
+      "status": 200
+    },
+    {
+      "id": "conjuntos-deportivos",
+      "href": "/productos/ficha/conjuntos-deportivos",
+      "status": 200
+    },
+    {
+      "id": "gorras",
+      "href": "/productos/ficha/gorras",
+      "status": 200
+    },
+    {
+      "id": "tazas",
+      "href": "/productos/ficha/tazas",
+      "status": 200
+    },
+    {
+      "id": "buzos-y-hoodies",
+      "href": "/productos/ficha/buzos-y-hoodies",
+      "status": 200
+    },
+    {
+      "id": "llaveros",
+      "href": "/productos/ficha/llaveros",
+      "status": 200
+    },
+    {
+      "id": "neceseres",
+      "href": "/productos/ficha/neceseres",
+      "status": 200
+    },
+    {
+      "id": "banderas",
+      "href": "/productos/ficha/banderas",
+      "status": 200
+    },
+    {
+      "id": "regalos-empresariales",
+      "href": "/productos/ficha/regalos-empresariales",
+      "status": 200
+    },
+    {
+      "id": "botineros",
+      "href": "/productos/ficha/botineros",
+      "status": 200
+    },
+    {
+      "id": "mochilas",
+      "href": "/productos/ficha/mochilas",
+      "status": 200
+    },
+    {
+      "id": "toallones",
+      "href": "/productos/ficha/toallones",
+      "status": 200
+    },
+    {
+      "id": "banderas-deportivas",
+      "href": "/productos/ficha/banderas-deportivas",
+      "status": 200
+    },
+    {
+      "id": "lonas",
+      "href": "/productos/ficha/lonas",
+      "status": 200
+    },
+    {
+      "id": "banners",
+      "href": "/productos/ficha/banners",
+      "status": 200
+    },
+    {
+      "id": "vinilos",
+      "href": "/productos/ficha/vinilos",
+      "status": 200
+    },
+    {
+      "id": "microperforados",
+      "href": "/productos/ficha/microperforados",
+      "status": 200
+    },
+    {
+      "id": "backlite",
+      "href": "/productos/ficha/backlite",
+      "status": 200
+    },
+    {
+      "id": "marquesinas",
+      "href": "/productos/ficha/marquesinas",
+      "status": 200
+    },
+    {
+      "id": "vidrieras",
+      "href": "/productos/ficha/vidrieras",
+      "status": 200
+    },
+    {
+      "id": "ploteo-vehicular",
+      "href": "/productos/ficha/ploteo-vehicular",
+      "status": 200
+    },
+    {
+      "id": "stands-y-carteleria",
+      "href": "/productos/ficha/stands-y-carteleria",
+      "status": 200
+    }
+  ],
+  "console": [
+    {
+      "phase": "primera-carga-1440",
+      "type": "info",
+      "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+    },
+    {
+      "phase": "primera-carga-1440",
+      "type": "log",
+      "text": "[HMR] connected"
+    },
+    {
+      "phase": "recarga-completa-1440",
+      "type": "info",
+      "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+    },
+    {
+      "phase": "recarga-completa-1440",
+      "type": "log",
+      "text": "[HMR] connected"
+    },
+    {
+      "phase": "entrada-directa-merchandising-1440",
+      "type": "info",
+      "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+    },
+    {
+      "phase": "entrada-directa-merchandising-1440",
+      "type": "log",
+      "text": "[HMR] connected"
+    },
+    {
+      "phase": "recarga-directa-merchandising-1440",
+      "type": "info",
+      "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+    },
+    {
+      "phase": "recarga-directa-merchandising-1440",
+      "type": "log",
+      "text": "[HMR] connected"
+    },
+    {
+      "phase": "entrada-directa-grafica-1440",
+      "type": "info",
+      "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+    },
+    {
+      "phase": "entrada-directa-grafica-1440",
+      "type": "log",
+      "text": "[HMR] connected"
+    },
+    {
+      "phase": "recarga-directa-grafica-1440",
+      "type": "info",
+      "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+    },
+    {
+      "phase": "recarga-directa-grafica-1440",
+      "type": "log",
+      "text": "[HMR] connected"
+    },
+    {
+      "phase": "primera-carga-390",
+      "type": "info",
+      "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+    },
+    {
+      "phase": "primera-carga-390",
+      "type": "log",
+      "text": "[HMR] connected"
+    },
+    {
+      "phase": "recarga-completa-390",
+      "type": "info",
+      "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+    },
+    {
+      "phase": "recarga-completa-390",
+      "type": "log",
+      "text": "[HMR] connected"
+    },
+    {
+      "phase": "entrada-directa-merchandising-390",
+      "type": "info",
+      "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+    },
+    {
+      "phase": "entrada-directa-merchandising-390",
+      "type": "log",
+      "text": "[HMR] connected"
+    },
+    {
+      "phase": "recarga-directa-merchandising-390",
+      "type": "info",
+      "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+    },
+    {
+      "phase": "recarga-directa-merchandising-390",
+      "type": "log",
+      "text": "[HMR] connected"
+    },
+    {
+      "phase": "entrada-directa-grafica-390",
+      "type": "info",
+      "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+    },
+    {
+      "phase": "entrada-directa-grafica-390",
+      "type": "log",
+      "text": "[HMR] connected"
+    },
+    {
+      "phase": "recarga-directa-grafica-390",
+      "type": "info",
+      "text": "%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"
+    },
+    {
+      "phase": "recarga-directa-grafica-390",
+      "type": "log",
+      "text": "[HMR] connected"
+    }
+  ],
+  "exceptions": [],
+  "browserLog": [],
+  "hydrationMessages": [],
+  "passed": true
+}

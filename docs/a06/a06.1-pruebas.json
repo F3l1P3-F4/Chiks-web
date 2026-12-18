@@ -1,0 +1,1409 @@
+{
+  "production": false,
+  "before": false,
+  "views": [
+    {
+      "width": 320,
+      "title": "¿Qué querés hacer?",
+      "description": "Encontrá productos y servicios para darle forma a tu idea.",
+      "overflow": false,
+      "cards": [
+        {
+          "id": "clubes-y-equipos",
+          "title": "Clubes y Equipos",
+          "box": {
+            "x": 16,
+            "y": 377.4375,
+            "width": 273,
+            "height": 154.5625
+          },
+          "image": {
+            "x": 27,
+            "y": 388.4375,
+            "width": 66,
+            "height": 132.5625
+          },
+          "loaded": true,
+          "fit": "cover",
+          "actionBottom": 517,
+          "pressed": "true"
+        },
+        {
+          "id": "comercios",
+          "title": "Comercio",
+          "box": {
+            "x": 16,
+            "y": 544,
+            "width": 273,
+            "height": 154.5625
+          },
+          "image": {
+            "x": 27,
+            "y": 555,
+            "width": 66,
+            "height": 132.5625
+          },
+          "loaded": true,
+          "fit": "cover",
+          "actionBottom": 674.140625,
+          "pressed": "false"
+        },
+        {
+          "id": "eventos",
+          "title": "Eventos",
+          "box": {
+            "x": 16,
+            "y": 710.5625,
+            "width": 273,
+            "height": 154.5625
+          },
+          "image": {
+            "x": 27,
+            "y": 721.5625,
+            "width": 66,
+            "height": 132.5625
+          },
+          "loaded": true,
+          "fit": "cover",
+          "actionBottom": 850.125,
+          "pressed": "false"
+        },
+        {
+          "id": "empresas",
+          "title": "Empresas",
+          "box": {
+            "x": 16,
+            "y": 877.125,
+            "width": 273,
+            "height": 154.5625
+          },
+          "image": {
+            "x": 27,
+            "y": 888.125,
+            "width": 66,
+            "height": 132.5625
+          },
+          "loaded": true,
+          "fit": "cover",
+          "actionBottom": 1016.6875,
+          "pressed": "false"
+        },
+        {
+          "id": "obras",
+          "title": "Obras",
+          "box": {
+            "x": 16,
+            "y": 1043.6875,
+            "width": 273,
+            "height": 154.5625
+          },
+          "image": {
+            "x": 27,
+            "y": 1054.6875,
+            "width": 66,
+            "height": 132.5625
+          },
+          "loaded": true,
+          "fit": "cover",
+          "actionBottom": 1173.828125,
+          "pressed": "false"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "title": "¿Qué querés hacer?",
+      "description": "Encontrá productos y servicios para darle forma a tu idea.",
+      "overflow": false,
+      "cards": [
+        {
+          "id": "clubes-y-equipos",
+          "title": "Clubes y Equipos",
+          "box": {
+            "x": 16,
+            "y": 340.71875,
+            "width": 343,
+            "height": 138.921875
+          },
+          "image": {
+            "x": 28,
+            "y": 352.71875,
+            "width": 80,
+            "height": 114.921875
+          },
+          "loaded": true,
+          "fit": "cover",
+          "actionBottom": 463.640625,
+          "pressed": "true"
+        },
+        {
+          "id": "comercios",
+          "title": "Comercio",
+          "box": {
+            "x": 16,
+            "y": 491.640625,
+            "width": 343,
+            "height": 138.921875
+          },
+          "image": {
+            "x": 28,
+            "y": 503.640625,
+            "width": 80,
+            "height": 114.921875
+          },
+          "loaded": true,
+          "fit": "cover",
+          "actionBottom": 605.140625,
+          "pressed": "false"
+        },
+        {
+          "id": "eventos",
+          "title": "Eventos",
+          "box": {
+            "x": 16,
+            "y": 642.5625,
+            "width": 343,
+            "height": 138.921875
+          },
+          "image": {
+            "x": 28,
+            "y": 654.5625,
+            "width": 80,
+            "height": 114.921875
+          },
+          "loaded": true,
+          "fit": "cover",
+          "actionBottom": 765.484375,
+          "pressed": "false"
+        },
+        {
+          "id": "empresas",
+          "title": "Empresas",
+          "box": {
+            "x": 16,
+            "y": 793.484375,
+            "width": 343,
+            "height": 138.921875
+          },
+          "image": {
+            "x": 28,
+            "y": 805.484375,
+            "width": 80,
+            "height": 114.921875
+          },
+          "loaded": true,
+          "fit": "cover",
+          "actionBottom": 916.40625,
+          "pressed": "false"
+        },
+        {
+          "id": "obras",
+          "title": "Obras",
+          "box": {
+            "x": 16,
+            "y": 944.40625,
+            "width": 343,
+            "height": 138.921875
+          },
+          "image": {
+            "x": 28,
+            "y": 956.40625,
+            "width": 80,
+            "height": 114.921875
+          },
+          "loaded": true,
+          "fit": "cover",
+          "actionBottom": 1067.328125,
+          "pressed": "false"
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "title": "¿Qué querés hacer?",
+      "description": "Encontrá productos y servicios para darle forma a tu idea.",
+      "overflow": false,
+      "cards": [
+        {
+          "id": "clubes-y-equipos",
+          "title": "Clubes y Equipos",
+          "box": {
+            "x": 32,
+            "y": 344.71875,
+            "width": 336.5,
+            "height": 389.1875
+          },
+          "image": {
+            "x": 34,
+            "y": 346.71875,
+            "width": 332.5,
+            "height": 207.8125
+          },
+          "loaded": true,
+          "fit": "cover",
+          "actionBottom": 713.90625,
+          "pressed": "true"
+        },
+        {
+          "id": "comercios",
+          "title": "Comercio",
+          "box": {
+            "x": 384.5,
+            "y": 344.71875,
+            "width": 336.5,
+            "height": 389.1875
+          },
+          "image": {
+            "x": 386.5,
+            "y": 346.71875,
+            "width": 332.5,
+            "height": 207.8125
+          },
+          "loaded": true,
+          "fit": "cover",
+          "actionBottom": 713.90625,
+          "pressed": "false"
+        },
+        {
+          "id": "eventos",
+          "title": "Eventos",
+          "box": {
+            "x": 32,
+            "y": 749.90625,
+            "width": 336.5,
+            "height": 389.1875
+          },
+          "image": {
+            "x": 34,
+            "y": 751.90625,
+            "width": 332.5,
+            "height": 207.8125
+          },
+          "loaded": true,
+          "fit": "cover",
+          "actionBottom": 1119.09375,
+          "pressed": "false"
+        },
+        {
+          "id": "empresas",
+          "title": "Empresas",
+          "box": {
+            "x": 384.5,
+            "y": 749.90625,
+            "width": 336.5,
+            "height": 389.1875
+          },
+          "image": {
+            "x": 386.5,
+            "y": 751.90625,
+            "width": 332.5,
+            "height": 207.8125
+          },
+          "loaded": true,
+          "fit": "cover",
+          "actionBottom": 1119.09375,
+          "pressed": "false"
+        },
+        {
+          "id": "obras",
+          "title": "Obras",
+          "box": {
+            "x": 32,
+            "y": 1155.09375,
+            "width": 336.5,
+            "height": 389.1875
+          },
+          "image": {
+            "x": 34,
+            "y": 1157.09375,
+            "width": 332.5,
+            "height": 207.8125
+          },
+          "loaded": true,
+          "fit": "cover",
+          "actionBottom": 1524.28125,
+          "pressed": "false"
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "title": "¿Qué querés hacer?",
+      "description": "Encontrá productos y servicios para darle forma a tu idea.",
+      "overflow": false,
+      "cards": [
+        {
+          "id": "clubes-y-equipos",
+          "title": "Clubes y Equipos",
+          "box": {
+            "x": 32,
+            "y": 354.453125,
+            "width": 304.328125,
+            "height": 369.078125
+          },
+          "image": {
+            "x": 34,
+            "y": 356.453125,
+            "width": 300.328125,
+            "height": 187.703125
+          },
+          "loaded": true,
+          "fit": "cover",
+          "actionBottom": 703.53125,
+          "pressed": "true"
+        },
+        {
+          "id": "comercios",
+          "title": "Comercio",
+          "box": {
+            "x": 352.328125,
+            "y": 354.453125,
+            "width": 304.328125,
+            "height": 369.078125
+          },
+          "image": {
+            "x": 354.328125,
+            "y": 356.453125,
+            "width": 300.328125,
+            "height": 187.703125
+          },
+          "loaded": true,
+          "fit": "cover",
+          "actionBottom": 703.53125,
+          "pressed": "false"
+        },
+        {
+          "id": "eventos",
+          "title": "Eventos",
+          "box": {
+            "x": 672.65625,
+            "y": 354.453125,
+            "width": 304.34375,
+            "height": 369.078125
+          },
+          "image": {
+            "x": 674.65625,
+            "y": 356.453125,
+            "width": 300.34375,
+            "height": 187.703125
+          },
+          "loaded": true,
+          "fit": "cover",
+          "actionBottom": 703.53125,
+          "pressed": "false"
+        },
+        {
+          "id": "empresas",
+          "title": "Empresas",
+          "box": {
+            "x": 32,
+            "y": 739.53125,
+            "width": 304.328125,
+            "height": 369.078125
+          },
+          "image": {
+            "x": 34,
+            "y": 741.53125,
+            "width": 300.328125,
+            "height": 187.703125
+          },
+          "loaded": true,
+          "fit": "cover",
+          "actionBottom": 1088.609375,
+          "pressed": "false"
+        },
+        {
+          "id": "obras",
+          "title": "Obras",
+          "box": {
+            "x": 352.328125,
+            "y": 739.53125,
+            "width": 304.328125,
+            "height": 369.078125
+          },
+          "image": {
+            "x": 354.328125,
+            "y": 741.53125,
+            "width": 300.328125,
+            "height": 187.703125
+          },
+          "loaded": true,
+          "fit": "cover",
+          "actionBottom": 1088.609375,
+          "pressed": "false"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "title": "¿Qué querés hacer?",
+      "description": "Encontrá productos y servicios para darle forma a tu idea.",
+      "overflow": false,
+      "cards": [
+        {
+          "id": "clubes-y-equipos",
+          "title": "Clubes y Equipos",
+          "box": {
+            "x": 32.5,
+            "y": 377.296875,
+            "width": 259.1875,
+            "height": 362.5625
+          },
+          "image": {
+            "x": 34.5,
+            "y": 379.296875,
+            "width": 255.1875,
+            "height": 159.484375
+          },
+          "loaded": true,
+          "fit": "cover",
+          "actionBottom": 719.859375,
+          "pressed": "true"
+        },
+        {
+          "id": "comercios",
+          "title": "Comercio",
+          "box": {
+            "x": 307.6875,
+            "y": 377.296875,
+            "width": 259.203125,
+            "height": 362.5625
+          },
+          "image": {
+            "x": 309.6875,
+            "y": 379.296875,
+            "width": 255.203125,
+            "height": 159.5
+          },
+          "loaded": true,
+          "fit": "cover",
+          "actionBottom": 719.859375,
+          "pressed": "false"
+        },
+        {
+          "id": "eventos",
+          "title": "Eventos",
+          "box": {
+            "x": 582.890625,
+            "y": 377.296875,
+            "width": 259.203125,
+            "height": 362.5625
+          },
+          "image": {
+            "x": 584.890625,
+            "y": 379.296875,
+            "width": 255.203125,
+            "height": 159.5
+          },
+          "loaded": true,
+          "fit": "cover",
+          "actionBottom": 719.859375,
+          "pressed": "false"
+        },
+        {
+          "id": "empresas",
+          "title": "Empresas",
+          "box": {
+            "x": 858.09375,
+            "y": 377.296875,
+            "width": 259.203125,
+            "height": 362.5625
+          },
+          "image": {
+            "x": 860.09375,
+            "y": 379.296875,
+            "width": 255.203125,
+            "height": 159.5
+          },
+          "loaded": true,
+          "fit": "cover",
+          "actionBottom": 719.859375,
+          "pressed": "false"
+        },
+        {
+          "id": "obras",
+          "title": "Obras",
+          "box": {
+            "x": 1133.296875,
+            "y": 377.296875,
+            "width": 259.203125,
+            "height": 362.5625
+          },
+          "image": {
+            "x": 1135.296875,
+            "y": 379.296875,
+            "width": 255.203125,
+            "height": 159.5
+          },
+          "loaded": true,
+          "fit": "cover",
+          "actionBottom": 719.859375,
+          "pressed": "false"
+        }
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "width": 320,
+      "id": "clubes-y-equipos",
+      "ids": [
+        "conjuntos-deportivos",
+        "remeras-personalizadas",
+        "botineros",
+        "banderas-deportivas"
+      ],
+      "links": [
+        {
+          "id": "conjuntos-deportivos",
+          "href": "/productos/ficha/conjuntos-deportivos"
+        },
+        {
+          "id": "remeras-personalizadas",
+          "href": "/productos/indumentaria/remeras-personalizadas"
+        },
+        {
+          "id": "botineros",
+          "href": "/productos/ficha/botineros"
+        },
+        {
+          "id": "banderas-deportivas",
+          "href": "/productos/ficha/banderas-deportivas"
+        }
+      ],
+      "overflow": false,
+      "pressed": [
+        "clubes-y-equipos"
+      ]
+    },
+    {
+      "width": 320,
+      "id": "comercios",
+      "ids": [
+        "vinilos",
+        "marquesinas",
+        "vidrieras",
+        "ploteo-vehicular"
+      ],
+      "links": [
+        {
+          "id": "vinilos",
+          "href": "/productos/ficha/vinilos"
+        },
+        {
+          "id": "marquesinas",
+          "href": "/productos/ficha/marquesinas"
+        },
+        {
+          "id": "vidrieras",
+          "href": "/productos/ficha/vidrieras"
+        },
+        {
+          "id": "ploteo-vehicular",
+          "href": "/productos/ficha/ploteo-vehicular"
+        }
+      ],
+      "overflow": false,
+      "pressed": [
+        "comercios"
+      ]
+    },
+    {
+      "width": 320,
+      "id": "eventos",
+      "ids": [
+        "banners",
+        "stands-y-carteleria",
+        "tazas",
+        "gorras"
+      ],
+      "links": [
+        {
+          "id": "banners",
+          "href": "/productos/ficha/banners"
+        },
+        {
+          "id": "stands-y-carteleria",
+          "href": "/productos/ficha/stands-y-carteleria"
+        },
+        {
+          "id": "tazas",
+          "href": "/productos/ficha/tazas"
+        },
+        {
+          "id": "gorras",
+          "href": "/productos/ficha/gorras"
+        }
+      ],
+      "overflow": false,
+      "pressed": [
+        "eventos"
+      ]
+    },
+    {
+      "width": 320,
+      "id": "empresas",
+      "ids": [
+        "remeras-personalizadas",
+        "regalos-empresariales",
+        "buzos-y-hoodies",
+        "tazas"
+      ],
+      "links": [
+        {
+          "id": "remeras-personalizadas",
+          "href": "/productos/indumentaria/remeras-personalizadas"
+        },
+        {
+          "id": "regalos-empresariales",
+          "href": "/productos/ficha/regalos-empresariales"
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "href": "/productos/ficha/buzos-y-hoodies"
+        },
+        {
+          "id": "tazas",
+          "href": "/productos/ficha/tazas"
+        }
+      ],
+      "overflow": false,
+      "pressed": [
+        "empresas"
+      ]
+    },
+    {
+      "width": 320,
+      "id": "obras",
+      "ids": [
+        "lonas",
+        "banners",
+        "stands-y-carteleria"
+      ],
+      "links": [
+        {
+          "id": "lonas",
+          "href": "/productos/ficha/lonas"
+        },
+        {
+          "id": "banners",
+          "href": "/productos/ficha/banners"
+        },
+        {
+          "id": "stands-y-carteleria",
+          "href": "/productos/ficha/stands-y-carteleria"
+        }
+      ],
+      "overflow": false,
+      "pressed": [
+        "obras"
+      ]
+    },
+    {
+      "width": 390,
+      "id": "clubes-y-equipos",
+      "ids": [
+        "conjuntos-deportivos",
+        "remeras-personalizadas",
+        "botineros",
+        "banderas-deportivas"
+      ],
+      "links": [
+        {
+          "id": "conjuntos-deportivos",
+          "href": "/productos/ficha/conjuntos-deportivos"
+        },
+        {
+          "id": "remeras-personalizadas",
+          "href": "/productos/indumentaria/remeras-personalizadas"
+        },
+        {
+          "id": "botineros",
+          "href": "/productos/ficha/botineros"
+        },
+        {
+          "id": "banderas-deportivas",
+          "href": "/productos/ficha/banderas-deportivas"
+        }
+      ],
+      "overflow": false,
+      "pressed": [
+        "clubes-y-equipos"
+      ]
+    },
+    {
+      "width": 390,
+      "id": "comercios",
+      "ids": [
+        "vinilos",
+        "marquesinas",
+        "vidrieras",
+        "ploteo-vehicular"
+      ],
+      "links": [
+        {
+          "id": "vinilos",
+          "href": "/productos/ficha/vinilos"
+        },
+        {
+          "id": "marquesinas",
+          "href": "/productos/ficha/marquesinas"
+        },
+        {
+          "id": "vidrieras",
+          "href": "/productos/ficha/vidrieras"
+        },
+        {
+          "id": "ploteo-vehicular",
+          "href": "/productos/ficha/ploteo-vehicular"
+        }
+      ],
+      "overflow": false,
+      "pressed": [
+        "comercios"
+      ]
+    },
+    {
+      "width": 390,
+      "id": "eventos",
+      "ids": [
+        "banners",
+        "stands-y-carteleria",
+        "tazas",
+        "gorras"
+      ],
+      "links": [
+        {
+          "id": "banners",
+          "href": "/productos/ficha/banners"
+        },
+        {
+          "id": "stands-y-carteleria",
+          "href": "/productos/ficha/stands-y-carteleria"
+        },
+        {
+          "id": "tazas",
+          "href": "/productos/ficha/tazas"
+        },
+        {
+          "id": "gorras",
+          "href": "/productos/ficha/gorras"
+        }
+      ],
+      "overflow": false,
+      "pressed": [
+        "eventos"
+      ]
+    },
+    {
+      "width": 390,
+      "id": "empresas",
+      "ids": [
+        "remeras-personalizadas",
+        "regalos-empresariales",
+        "buzos-y-hoodies",
+        "tazas"
+      ],
+      "links": [
+        {
+          "id": "remeras-personalizadas",
+          "href": "/productos/indumentaria/remeras-personalizadas"
+        },
+        {
+          "id": "regalos-empresariales",
+          "href": "/productos/ficha/regalos-empresariales"
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "href": "/productos/ficha/buzos-y-hoodies"
+        },
+        {
+          "id": "tazas",
+          "href": "/productos/ficha/tazas"
+        }
+      ],
+      "overflow": false,
+      "pressed": [
+        "empresas"
+      ]
+    },
+    {
+      "width": 390,
+      "id": "obras",
+      "ids": [
+        "lonas",
+        "banners",
+        "stands-y-carteleria"
+      ],
+      "links": [
+        {
+          "id": "lonas",
+          "href": "/productos/ficha/lonas"
+        },
+        {
+          "id": "banners",
+          "href": "/productos/ficha/banners"
+        },
+        {
+          "id": "stands-y-carteleria",
+          "href": "/productos/ficha/stands-y-carteleria"
+        }
+      ],
+      "overflow": false,
+      "pressed": [
+        "obras"
+      ]
+    },
+    {
+      "width": 768,
+      "id": "clubes-y-equipos",
+      "ids": [
+        "conjuntos-deportivos",
+        "remeras-personalizadas",
+        "botineros",
+        "banderas-deportivas"
+      ],
+      "links": [
+        {
+          "id": "conjuntos-deportivos",
+          "href": "/productos/ficha/conjuntos-deportivos"
+        },
+        {
+          "id": "remeras-personalizadas",
+          "href": "/productos/indumentaria/remeras-personalizadas"
+        },
+        {
+          "id": "botineros",
+          "href": "/productos/ficha/botineros"
+        },
+        {
+          "id": "banderas-deportivas",
+          "href": "/productos/ficha/banderas-deportivas"
+        }
+      ],
+      "overflow": false,
+      "pressed": [
+        "clubes-y-equipos"
+      ]
+    },
+    {
+      "width": 768,
+      "id": "comercios",
+      "ids": [
+        "vinilos",
+        "marquesinas",
+        "vidrieras",
+        "ploteo-vehicular"
+      ],
+      "links": [
+        {
+          "id": "vinilos",
+          "href": "/productos/ficha/vinilos"
+        },
+        {
+          "id": "marquesinas",
+          "href": "/productos/ficha/marquesinas"
+        },
+        {
+          "id": "vidrieras",
+          "href": "/productos/ficha/vidrieras"
+        },
+        {
+          "id": "ploteo-vehicular",
+          "href": "/productos/ficha/ploteo-vehicular"
+        }
+      ],
+      "overflow": false,
+      "pressed": [
+        "comercios"
+      ]
+    },
+    {
+      "width": 768,
+      "id": "eventos",
+      "ids": [
+        "banners",
+        "stands-y-carteleria",
+        "tazas",
+        "gorras"
+      ],
+      "links": [
+        {
+          "id": "banners",
+          "href": "/productos/ficha/banners"
+        },
+        {
+          "id": "stands-y-carteleria",
+          "href": "/productos/ficha/stands-y-carteleria"
+        },
+        {
+          "id": "tazas",
+          "href": "/productos/ficha/tazas"
+        },
+        {
+          "id": "gorras",
+          "href": "/productos/ficha/gorras"
+        }
+      ],
+      "overflow": false,
+      "pressed": [
+        "eventos"
+      ]
+    },
+    {
+      "width": 768,
+      "id": "empresas",
+      "ids": [
+        "remeras-personalizadas",
+        "regalos-empresariales",
+        "buzos-y-hoodies",
+        "tazas"
+      ],
+      "links": [
+        {
+          "id": "remeras-personalizadas",
+          "href": "/productos/indumentaria/remeras-personalizadas"
+        },
+        {
+          "id": "regalos-empresariales",
+          "href": "/productos/ficha/regalos-empresariales"
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "href": "/productos/ficha/buzos-y-hoodies"
+        },
+        {
+          "id": "tazas",
+          "href": "/productos/ficha/tazas"
+        }
+      ],
+      "overflow": false,
+      "pressed": [
+        "empresas"
+      ]
+    },
+    {
+      "width": 768,
+      "id": "obras",
+      "ids": [
+        "lonas",
+        "banners",
+        "stands-y-carteleria"
+      ],
+      "links": [
+        {
+          "id": "lonas",
+          "href": "/productos/ficha/lonas"
+        },
+        {
+          "id": "banners",
+          "href": "/productos/ficha/banners"
+        },
+        {
+          "id": "stands-y-carteleria",
+          "href": "/productos/ficha/stands-y-carteleria"
+        }
+      ],
+      "overflow": false,
+      "pressed": [
+        "obras"
+      ]
+    },
+    {
+      "width": 1024,
+      "id": "clubes-y-equipos",
+      "ids": [
+        "conjuntos-deportivos",
+        "remeras-personalizadas",
+        "botineros",
+        "banderas-deportivas"
+      ],
+      "links": [
+        {
+          "id": "conjuntos-deportivos",
+          "href": "/productos/ficha/conjuntos-deportivos"
+        },
+        {
+          "id": "remeras-personalizadas",
+          "href": "/productos/indumentaria/remeras-personalizadas"
+        },
+        {
+          "id": "botineros",
+          "href": "/productos/ficha/botineros"
+        },
+        {
+          "id": "banderas-deportivas",
+          "href": "/productos/ficha/banderas-deportivas"
+        }
+      ],
+      "overflow": false,
+      "pressed": [
+        "clubes-y-equipos"
+      ]
+    },
+    {
+      "width": 1024,
+      "id": "comercios",
+      "ids": [
+        "vinilos",
+        "marquesinas",
+        "vidrieras",
+        "ploteo-vehicular"
+      ],
+      "links": [
+        {
+          "id": "vinilos",
+          "href": "/productos/ficha/vinilos"
+        },
+        {
+          "id": "marquesinas",
+          "href": "/productos/ficha/marquesinas"
+        },
+        {
+          "id": "vidrieras",
+          "href": "/productos/ficha/vidrieras"
+        },
+        {
+          "id": "ploteo-vehicular",
+          "href": "/productos/ficha/ploteo-vehicular"
+        }
+      ],
+      "overflow": false,
+      "pressed": [
+        "comercios"
+      ]
+    },
+    {
+      "width": 1024,
+      "id": "eventos",
+      "ids": [
+        "banners",
+        "stands-y-carteleria",
+        "tazas",
+        "gorras"
+      ],
+      "links": [
+        {
+          "id": "banners",
+          "href": "/productos/ficha/banners"
+        },
+        {
+          "id": "stands-y-carteleria",
+          "href": "/productos/ficha/stands-y-carteleria"
+        },
+        {
+          "id": "tazas",
+          "href": "/productos/ficha/tazas"
+        },
+        {
+          "id": "gorras",
+          "href": "/productos/ficha/gorras"
+        }
+      ],
+      "overflow": false,
+      "pressed": [
+        "eventos"
+      ]
+    },
+    {
+      "width": 1024,
+      "id": "empresas",
+      "ids": [
+        "remeras-personalizadas",
+        "regalos-empresariales",
+        "buzos-y-hoodies",
+        "tazas"
+      ],
+      "links": [
+        {
+          "id": "remeras-personalizadas",
+          "href": "/productos/indumentaria/remeras-personalizadas"
+        },
+        {
+          "id": "regalos-empresariales",
+          "href": "/productos/ficha/regalos-empresariales"
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "href": "/productos/ficha/buzos-y-hoodies"
+        },
+        {
+          "id": "tazas",
+          "href": "/productos/ficha/tazas"
+        }
+      ],
+      "overflow": false,
+      "pressed": [
+        "empresas"
+      ]
+    },
+    {
+      "width": 1024,
+      "id": "obras",
+      "ids": [
+        "lonas",
+        "banners",
+        "stands-y-carteleria"
+      ],
+      "links": [
+        {
+          "id": "lonas",
+          "href": "/productos/ficha/lonas"
+        },
+        {
+          "id": "banners",
+          "href": "/productos/ficha/banners"
+        },
+        {
+          "id": "stands-y-carteleria",
+          "href": "/productos/ficha/stands-y-carteleria"
+        }
+      ],
+      "overflow": false,
+      "pressed": [
+        "obras"
+      ]
+    },
+    {
+      "width": 1440,
+      "id": "clubes-y-equipos",
+      "ids": [
+        "conjuntos-deportivos",
+        "remeras-personalizadas",
+        "botineros",
+        "banderas-deportivas"
+      ],
+      "links": [
+        {
+          "id": "conjuntos-deportivos",
+          "href": "/productos/ficha/conjuntos-deportivos"
+        },
+        {
+          "id": "remeras-personalizadas",
+          "href": "/productos/indumentaria/remeras-personalizadas"
+        },
+        {
+          "id": "botineros",
+          "href": "/productos/ficha/botineros"
+        },
+        {
+          "id": "banderas-deportivas",
+          "href": "/productos/ficha/banderas-deportivas"
+        }
+      ],
+      "overflow": false,
+      "pressed": [
+        "clubes-y-equipos"
+      ]
+    },
+    {
+      "width": 1440,
+      "id": "comercios",
+      "ids": [
+        "vinilos",
+        "marquesinas",
+        "vidrieras",
+        "ploteo-vehicular"
+      ],
+      "links": [
+        {
+          "id": "vinilos",
+          "href": "/productos/ficha/vinilos"
+        },
+        {
+          "id": "marquesinas",
+          "href": "/productos/ficha/marquesinas"
+        },
+        {
+          "id": "vidrieras",
+          "href": "/productos/ficha/vidrieras"
+        },
+        {
+          "id": "ploteo-vehicular",
+          "href": "/productos/ficha/ploteo-vehicular"
+        }
+      ],
+      "overflow": false,
+      "pressed": [
+        "comercios"
+      ]
+    },
+    {
+      "width": 1440,
+      "id": "eventos",
+      "ids": [
+        "banners",
+        "stands-y-carteleria",
+        "tazas",
+        "gorras"
+      ],
+      "links": [
+        {
+          "id": "banners",
+          "href": "/productos/ficha/banners"
+        },
+        {
+          "id": "stands-y-carteleria",
+          "href": "/productos/ficha/stands-y-carteleria"
+        },
+        {
+          "id": "tazas",
+          "href": "/productos/ficha/tazas"
+        },
+        {
+          "id": "gorras",
+          "href": "/productos/ficha/gorras"
+        }
+      ],
+      "overflow": false,
+      "pressed": [
+        "eventos"
+      ]
+    },
+    {
+      "width": 1440,
+      "id": "empresas",
+      "ids": [
+        "remeras-personalizadas",
+        "regalos-empresariales",
+        "buzos-y-hoodies",
+        "tazas"
+      ],
+      "links": [
+        {
+          "id": "remeras-personalizadas",
+          "href": "/productos/indumentaria/remeras-personalizadas"
+        },
+        {
+          "id": "regalos-empresariales",
+          "href": "/productos/ficha/regalos-empresariales"
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "href": "/productos/ficha/buzos-y-hoodies"
+        },
+        {
+          "id": "tazas",
+          "href": "/productos/ficha/tazas"
+        }
+      ],
+      "overflow": false,
+      "pressed": [
+        "empresas"
+      ]
+    },
+    {
+      "width": 1440,
+      "id": "obras",
+      "ids": [
+        "lonas",
+        "banners",
+        "stands-y-carteleria"
+      ],
+      "links": [
+        {
+          "id": "lonas",
+          "href": "/productos/ficha/lonas"
+        },
+        {
+          "id": "banners",
+          "href": "/productos/ficha/banners"
+        },
+        {
+          "id": "stands-y-carteleria",
+          "href": "/productos/ficha/stands-y-carteleria"
+        }
+      ],
+      "overflow": false,
+      "pressed": [
+        "obras"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "route": "/productos/ficha/conjuntos-deportivos",
+      "status": 200
+    },
+    {
+      "route": "/productos/indumentaria/remeras-personalizadas",
+      "status": 200
+    },
+    {
+      "route": "/productos/ficha/botineros",
+      "status": 200
+    },
+    {
+      "route": "/productos/ficha/banderas-deportivas",
+      "status": 200
+    },
+    {
+      "route": "/productos/ficha/vinilos",
+      "status": 200
+    },
+    {
+      "route": "/productos/ficha/marquesinas",
+      "status": 200
+    },
+    {
+      "route": "/productos/ficha/vidrieras",
+      "status": 200
+    },
+    {
+      "route": "/productos/ficha/ploteo-vehicular",
+      "status": 200
+    },
+    {
+      "route": "/productos/ficha/banners",
+      "status": 200
+    },
+    {
+      "route": "/productos/ficha/stands-y-carteleria",
+      "status": 200
+    },
+    {
+      "route": "/productos/ficha/tazas",
+      "status": 200
+    },
+    {
+      "route": "/productos/ficha/gorras",
+      "status": 200
+    },
+    {
+      "route": "/productos/ficha/regalos-empresariales",
+      "status": 200
+    },
+    {
+      "route": "/productos/ficha/buzos-y-hoodies",
+      "status": 200
+    },
+    {
+      "route": "/productos/ficha/lonas",
+      "status": 200
+    },
+    {
+      "route": "/soluciones/clubes-y-equipos",
+      "status": 200
+    },
+    {
+      "route": "/soluciones/comercios",
+      "status": 200
+    },
+    {
+      "route": "/soluciones/eventos",
+      "status": 200
+    },
+    {
+      "route": "/soluciones/empresas",
+      "status": 200
+    },
+    {
+      "route": "/soluciones/obras",
+      "status": 200
+    }
+  ],
+  "console": [],
+  "keyboard": "Enter selecciona, foco en resultados, Tab llega a Cambiar perfil, retorno al selector, enlace a ficha funcional",
+  "regression": "Inicio y Catálogo: mismas dimensiones, textos, enlaces, colores y radios de referencia en 390/1440",
+  "passed": true
+}

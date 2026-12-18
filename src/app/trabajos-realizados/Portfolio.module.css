@@ -1,0 +1,26 @@
+.page { padding: 28px clamp(16px, 5vw, 80px) 48px; background-image: radial-gradient(ellipse 65% 22% at 100% 0, rgb(0 191 255 / 19%), transparent 78%), radial-gradient(ellipse 65% 22% at 0 100%, rgb(0 191 255 / 14%), transparent 78%); }
+.content { max-width: 1480px; margin-inline: auto; }
+.intro .heading { margin-bottom: 18px; font-size: clamp(2rem, 3.5vw, 3.75rem); font-style: italic; line-height: 1.05; text-transform: uppercase; overflow-wrap: normal; }
+.heading span { display: block; }
+.intro .heading::after { background: #ed0084; width: 6rem; margin-top: 18px; }
+.intro p { max-width: 32ch; color: #e1ecff; font-size: clamp(15px, 1.4vw, 20px); line-height: 1.5; }
+.consultation { display: flex; width: fit-content; max-width: 100%; align-items: center; gap: 28px; margin: 32px auto 0; padding: 8px 10px 8px 28px; border: 1px solid #cbeaff; border-radius: 999px; }
+.consultation > p { font-size: clamp(16px, 1.6vw, 23px); font-style: italic; font-weight: 800; line-height: 1.25; }
+.consultation [data-button-variant] { min-height: 48px; letter-spacing: .025em; }
+.empty { max-width: 52rem; padding: clamp(24px, 4vw, 48px); margin-block: 28px; }
+.empty h2 { margin-bottom: 12px; font-size: 24px; text-transform: none; }
+.empty p { color: #354560; font-size: 16px; line-height: 1.65; }
+.galleryActions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; }
+.back { display: inline-flex; min-height: 44px; align-items: center; padding-block: 8px; text-decoration: underline; text-underline-offset: 4px; }
+
+@media (max-width: 1099px) {
+  .intro .heading { font-size: clamp(32px, 5vw, 54px); }
+  .heading span { display: inline; }
+  .heading span + span::before { content: ' '; }
+  .intro p { max-width: 60ch; }
+}
+@media (max-width: 599px) {
+  .page { padding: 22px 20px 32px; }
+  .consultation { flex-direction: column; gap: 14px; padding: 20px; margin-top: 20px; border-radius: 18px; text-align: center; }
+  .consultation [data-button-variant] { width: 100%; padding-inline: 16px; }
+}

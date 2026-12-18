@@ -1,0 +1,578 @@
+{
+  "production": true,
+  "navigation": [
+    {
+      "width": 1440,
+      "homeToCatalog": true
+    },
+    {
+      "width": 1440,
+      "category": "indumentaria",
+      "products": [
+        {
+          "id": "remeras-personalizadas",
+          "href": "/Chiks-web/productos/indumentaria/remeras-personalizadas"
+        },
+        {
+          "id": "camperas",
+          "href": "/Chiks-web/productos/ficha/camperas"
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "href": "/Chiks-web/productos/ficha/conjuntos-deportivos"
+        }
+      ],
+      "groups": [
+        "Egresados",
+        "Deportiva",
+        "Empresarial",
+        "Bandas",
+        "Personalizada"
+      ],
+      "groupActions": 0,
+      "overflow": false,
+      "menuClosed": true
+    },
+    {
+      "width": 1440,
+      "category": "merchandising",
+      "products": [
+        {
+          "id": "gorras",
+          "href": "/Chiks-web/productos/ficha/gorras"
+        },
+        {
+          "id": "tazas",
+          "href": "/Chiks-web/productos/ficha/tazas"
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "href": "/Chiks-web/productos/ficha/buzos-y-hoodies"
+        },
+        {
+          "id": "llaveros",
+          "href": "/Chiks-web/productos/ficha/llaveros"
+        },
+        {
+          "id": "neceseres",
+          "href": "/Chiks-web/productos/ficha/neceseres"
+        },
+        {
+          "id": "banderas",
+          "href": "/Chiks-web/productos/ficha/banderas"
+        },
+        {
+          "id": "regalos-empresariales",
+          "href": "/Chiks-web/productos/ficha/regalos-empresariales"
+        },
+        {
+          "id": "botineros",
+          "href": "/Chiks-web/productos/ficha/botineros"
+        },
+        {
+          "id": "mochilas",
+          "href": "/Chiks-web/productos/ficha/mochilas"
+        },
+        {
+          "id": "toallones",
+          "href": "/Chiks-web/productos/ficha/toallones"
+        },
+        {
+          "id": "banderas-deportivas",
+          "href": "/Chiks-web/productos/ficha/banderas-deportivas"
+        }
+      ],
+      "groups": [
+        "General",
+        "Deportiva"
+      ],
+      "groupActions": 0,
+      "overflow": false,
+      "menuClosed": true
+    },
+    {
+      "width": 1440,
+      "category": "grafica",
+      "products": [
+        {
+          "id": "lonas",
+          "href": "/Chiks-web/productos/ficha/lonas"
+        },
+        {
+          "id": "banners",
+          "href": "/Chiks-web/productos/ficha/banners"
+        },
+        {
+          "id": "vinilos",
+          "href": "/Chiks-web/productos/ficha/vinilos"
+        },
+        {
+          "id": "microperforados",
+          "href": "/Chiks-web/productos/ficha/microperforados"
+        },
+        {
+          "id": "backlite",
+          "href": "/Chiks-web/productos/ficha/backlite"
+        },
+        {
+          "id": "marquesinas",
+          "href": "/Chiks-web/productos/ficha/marquesinas"
+        },
+        {
+          "id": "vidrieras",
+          "href": "/Chiks-web/productos/ficha/vidrieras"
+        },
+        {
+          "id": "ploteo-vehicular",
+          "href": "/Chiks-web/productos/ficha/ploteo-vehicular"
+        },
+        {
+          "id": "stands-y-carteleria",
+          "href": "/Chiks-web/productos/ficha/stands-y-carteleria"
+        }
+      ],
+      "groups": [
+        "Impresión ecosolvente",
+        "Cartelería y servicios"
+      ],
+      "groupActions": 0,
+      "overflow": false,
+      "menuClosed": true
+    },
+    {
+      "width": 1440,
+      "keyboard": "Enter navega; Escape devuelve foco al control; menú cerrado"
+    },
+    {
+      "width": 390,
+      "homeToCatalog": true
+    },
+    {
+      "width": 390,
+      "category": "indumentaria",
+      "products": [
+        {
+          "id": "remeras-personalizadas",
+          "href": "/Chiks-web/productos/indumentaria/remeras-personalizadas"
+        },
+        {
+          "id": "camperas",
+          "href": "/Chiks-web/productos/ficha/camperas"
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "href": "/Chiks-web/productos/ficha/conjuntos-deportivos"
+        }
+      ],
+      "groups": [
+        "Egresados",
+        "Deportiva",
+        "Empresarial",
+        "Bandas",
+        "Personalizada"
+      ],
+      "groupActions": 0,
+      "overflow": false,
+      "menuClosed": true
+    },
+    {
+      "width": 390,
+      "category": "merchandising",
+      "products": [
+        {
+          "id": "gorras",
+          "href": "/Chiks-web/productos/ficha/gorras"
+        },
+        {
+          "id": "tazas",
+          "href": "/Chiks-web/productos/ficha/tazas"
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "href": "/Chiks-web/productos/ficha/buzos-y-hoodies"
+        },
+        {
+          "id": "llaveros",
+          "href": "/Chiks-web/productos/ficha/llaveros"
+        },
+        {
+          "id": "neceseres",
+          "href": "/Chiks-web/productos/ficha/neceseres"
+        },
+        {
+          "id": "banderas",
+          "href": "/Chiks-web/productos/ficha/banderas"
+        },
+        {
+          "id": "regalos-empresariales",
+          "href": "/Chiks-web/productos/ficha/regalos-empresariales"
+        },
+        {
+          "id": "botineros",
+          "href": "/Chiks-web/productos/ficha/botineros"
+        },
+        {
+          "id": "mochilas",
+          "href": "/Chiks-web/productos/ficha/mochilas"
+        },
+        {
+          "id": "toallones",
+          "href": "/Chiks-web/productos/ficha/toallones"
+        },
+        {
+          "id": "banderas-deportivas",
+          "href": "/Chiks-web/productos/ficha/banderas-deportivas"
+        }
+      ],
+      "groups": [
+        "General",
+        "Deportiva"
+      ],
+      "groupActions": 0,
+      "overflow": false,
+      "menuClosed": true
+    },
+    {
+      "width": 390,
+      "category": "grafica",
+      "products": [
+        {
+          "id": "lonas",
+          "href": "/Chiks-web/productos/ficha/lonas"
+        },
+        {
+          "id": "banners",
+          "href": "/Chiks-web/productos/ficha/banners"
+        },
+        {
+          "id": "vinilos",
+          "href": "/Chiks-web/productos/ficha/vinilos"
+        },
+        {
+          "id": "microperforados",
+          "href": "/Chiks-web/productos/ficha/microperforados"
+        },
+        {
+          "id": "backlite",
+          "href": "/Chiks-web/productos/ficha/backlite"
+        },
+        {
+          "id": "marquesinas",
+          "href": "/Chiks-web/productos/ficha/marquesinas"
+        },
+        {
+          "id": "vidrieras",
+          "href": "/Chiks-web/productos/ficha/vidrieras"
+        },
+        {
+          "id": "ploteo-vehicular",
+          "href": "/Chiks-web/productos/ficha/ploteo-vehicular"
+        },
+        {
+          "id": "stands-y-carteleria",
+          "href": "/Chiks-web/productos/ficha/stands-y-carteleria"
+        }
+      ],
+      "groups": [
+        "Impresión ecosolvente",
+        "Cartelería y servicios"
+      ],
+      "groupActions": 0,
+      "overflow": false,
+      "menuClosed": true
+    },
+    {
+      "width": 390,
+      "keyboard": "Enter navega; Escape devuelve foco al control; menú cerrado"
+    }
+  ],
+  "direct": [
+    {
+      "category": "indumentaria",
+      "products": [
+        {
+          "id": "remeras-personalizadas",
+          "href": "/Chiks-web/productos/indumentaria/remeras-personalizadas"
+        },
+        {
+          "id": "camperas",
+          "href": "/Chiks-web/productos/ficha/camperas"
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "href": "/Chiks-web/productos/ficha/conjuntos-deportivos"
+        }
+      ],
+      "groups": [
+        "Egresados",
+        "Deportiva",
+        "Empresarial",
+        "Bandas",
+        "Personalizada"
+      ],
+      "groupActions": 0,
+      "overflow": false
+    },
+    {
+      "category": "merchandising",
+      "products": [
+        {
+          "id": "gorras",
+          "href": "/Chiks-web/productos/ficha/gorras"
+        },
+        {
+          "id": "tazas",
+          "href": "/Chiks-web/productos/ficha/tazas"
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "href": "/Chiks-web/productos/ficha/buzos-y-hoodies"
+        },
+        {
+          "id": "llaveros",
+          "href": "/Chiks-web/productos/ficha/llaveros"
+        },
+        {
+          "id": "neceseres",
+          "href": "/Chiks-web/productos/ficha/neceseres"
+        },
+        {
+          "id": "banderas",
+          "href": "/Chiks-web/productos/ficha/banderas"
+        },
+        {
+          "id": "regalos-empresariales",
+          "href": "/Chiks-web/productos/ficha/regalos-empresariales"
+        },
+        {
+          "id": "botineros",
+          "href": "/Chiks-web/productos/ficha/botineros"
+        },
+        {
+          "id": "mochilas",
+          "href": "/Chiks-web/productos/ficha/mochilas"
+        },
+        {
+          "id": "toallones",
+          "href": "/Chiks-web/productos/ficha/toallones"
+        },
+        {
+          "id": "banderas-deportivas",
+          "href": "/Chiks-web/productos/ficha/banderas-deportivas"
+        }
+      ],
+      "groups": [
+        "General",
+        "Deportiva"
+      ],
+      "groupActions": 0,
+      "overflow": false
+    },
+    {
+      "category": "grafica",
+      "products": [
+        {
+          "id": "lonas",
+          "href": "/Chiks-web/productos/ficha/lonas"
+        },
+        {
+          "id": "banners",
+          "href": "/Chiks-web/productos/ficha/banners"
+        },
+        {
+          "id": "vinilos",
+          "href": "/Chiks-web/productos/ficha/vinilos"
+        },
+        {
+          "id": "microperforados",
+          "href": "/Chiks-web/productos/ficha/microperforados"
+        },
+        {
+          "id": "backlite",
+          "href": "/Chiks-web/productos/ficha/backlite"
+        },
+        {
+          "id": "marquesinas",
+          "href": "/Chiks-web/productos/ficha/marquesinas"
+        },
+        {
+          "id": "vidrieras",
+          "href": "/Chiks-web/productos/ficha/vidrieras"
+        },
+        {
+          "id": "ploteo-vehicular",
+          "href": "/Chiks-web/productos/ficha/ploteo-vehicular"
+        },
+        {
+          "id": "stands-y-carteleria",
+          "href": "/Chiks-web/productos/ficha/stands-y-carteleria"
+        }
+      ],
+      "groups": [
+        "Impresión ecosolvente",
+        "Cartelería y servicios"
+      ],
+      "groupActions": 0,
+      "overflow": false
+    }
+  ],
+  "products": [
+    {
+      "id": "remeras-personalizadas",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "camperas",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "conjuntos-deportivos",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "gorras",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "tazas",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "buzos-y-hoodies",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "llaveros",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "neceseres",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "botineros",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "mochilas",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "toallones",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "banderas-deportivas",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "banderas",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "regalos-empresariales",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "lonas",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "banners",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "vinilos",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "microperforados",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "backlite",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "marquesinas",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "vidrieras",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "ploteo-vehicular",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    },
+    {
+      "id": "stands-y-carteleria",
+      "status": 200,
+      "breadcrumb": "catálogo con categoría"
+    }
+  ],
+  "oldPages": [
+    {
+      "route": "/productos/indumentaria",
+      "status": 200
+    },
+    {
+      "route": "/productos/merchandising",
+      "status": 200
+    },
+    {
+      "route": "/productos/grafica",
+      "status": 200
+    },
+    {
+      "route": "/productos/ficha/egresados",
+      "status": 200
+    },
+    {
+      "route": "/productos/ficha/deportiva",
+      "status": 200
+    },
+    {
+      "route": "/productos/ficha/empresarial",
+      "status": 200
+    },
+    {
+      "route": "/productos/ficha/bandas",
+      "status": 200
+    },
+    {
+      "route": "/productos/ficha/personalizada",
+      "status": 200
+    }
+  ],
+  "contexts": [
+    "Nosotros: tres accesos generales directos",
+    "Soluciones: cinco accesos generales directos",
+    "Inicio: dos accesos generales actualizados; enlaces específicos conservados"
+  ],
+  "consultation": [],
+  "consoleErrors": [],
+  "exceptions": []
+}

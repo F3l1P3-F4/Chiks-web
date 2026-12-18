@@ -1,0 +1,8 @@
+{
+  "failure": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert(!state.overflow)\n",
+  "url": "http://localhost:3000/productos?categoria=indumentaria",
+  "category": "indumentaria",
+  "navigationPassed": 10,
+  "consoleErrors": [],
+  "exceptions": []
+}

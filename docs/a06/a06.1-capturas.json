@@ -1,0 +1,44 @@
+[
+  {
+    "name": "a06.1-320",
+    "width": 320,
+    "height": 2689,
+    "footerBottom": 2688.8125
+  },
+  {
+    "name": "a06.1-390",
+    "width": 390,
+    "height": 2645,
+    "footerBottom": 2644.734375
+  },
+  {
+    "name": "a06.1-obras-390",
+    "width": 390,
+    "height": 2502,
+    "footerBottom": 2502.34375
+  },
+  {
+    "name": "a06.1-768",
+    "width": 768,
+    "height": 2438,
+    "footerBottom": 2437.6875
+  },
+  {
+    "name": "a06.1-1024",
+    "width": 1024,
+    "height": 1995,
+    "footerBottom": 1994.84375
+  },
+  {
+    "name": "a06.1-1440",
+    "width": 1440,
+    "height": 1395,
+    "footerBottom": 1394.703125
+  },
+  {
+    "name": "a06.1-obras-1440",
+    "width": 1440,
+    "height": 1395,
+    "footerBottom": 1394.703125
+  }
+]

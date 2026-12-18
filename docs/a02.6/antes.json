@@ -1,0 +1,1743 @@
+{
+  "views": [
+    {
+      "width": 320,
+      "category": "indumentaria",
+      "mosaic": [
+        {
+          "category": "indumentaria",
+          "box": {
+            "x": 16,
+            "y": 261.6875,
+            "w": 273,
+            "h": 88
+          },
+          "images": [
+            {
+              "src": "http://localhost:3000/_next/static/media/indumentaria-corporativa.03vcim0q9hwvv.webp",
+              "position": "80% 50%"
+            },
+            {
+              "src": "http://localhost:3000/_next/static/media/indumentaria-clubes.1wbvf9xybc-le.webp",
+              "position": "55% 38%"
+            }
+          ]
+        },
+        {
+          "category": "merchandising",
+          "box": {
+            "x": 16,
+            "y": 358.6875,
+            "w": 273,
+            "h": 88
+          },
+          "images": [
+            {
+              "src": "http://localhost:3000/_next/static/media/merchandising.33y-3w4b1cf-5.webp",
+              "position": "54% 28%"
+            },
+            {
+              "src": "http://localhost:3000/_next/static/media/gorras-personalizadas.3n2pczl-ozus7.webp",
+              "position": "50% 52%"
+            }
+          ]
+        },
+        {
+          "category": "grafica",
+          "box": {
+            "x": 16,
+            "y": 455.6875,
+            "w": 273,
+            "h": 88
+          },
+          "images": [
+            {
+              "src": "http://localhost:3000/_next/static/media/trabajo-03-stand.1mg-ncbd6lj5q.webp",
+              "position": "80% 56%"
+            },
+            {
+              "src": "http://localhost:3000/_next/static/media/vidriera.0e335yi06ai4g.webp",
+              "position": "34% 25%"
+            }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "id": "remeras-personalizadas",
+          "title": "Remeras Personalizadas",
+          "href": "/productos/indumentaria/remeras-personalizadas",
+          "box": {
+            "x": 35,
+            "y": 782.03125,
+            "w": 235,
+            "h": 102
+          },
+          "photo": "http://localhost:3000/_next/static/media/indumentaria-corporativa.03vcim0q9hwvv.webp",
+          "photoFit": "cover",
+          "photoPosition": "50% 35%",
+          "photoTransform": "none",
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "camperas",
+          "title": "Camperas",
+          "href": "/productos/ficha/camperas",
+          "box": {
+            "x": 35,
+            "y": 894.03125,
+            "w": 235,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "title": "Conjuntos Deportivos",
+          "href": "/productos/ficha/conjuntos-deportivos",
+          "box": {
+            "x": 35,
+            "y": 1006.03125,
+            "w": 235,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        }
+      ],
+      "missingLabel": true,
+      "broken": 0,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "category": "merchandising",
+      "mosaic": [
+        {
+          "category": "indumentaria",
+          "box": {
+            "x": 16,
+            "y": 261.6875,
+            "w": 273,
+            "h": 88
+          },
+          "images": [
+            {
+              "src": "http://localhost:3000/_next/static/media/indumentaria-corporativa.03vcim0q9hwvv.webp",
+              "position": "80% 50%"
+            },
+            {
+              "src": "http://localhost:3000/_next/static/media/indumentaria-clubes.1wbvf9xybc-le.webp",
+              "position": "55% 38%"
+            }
+          ]
+        },
+        {
+          "category": "merchandising",
+          "box": {
+            "x": 16,
+            "y": 358.6875,
+            "w": 273,
+            "h": 88
+          },
+          "images": [
+            {
+              "src": "http://localhost:3000/_next/static/media/merchandising.33y-3w4b1cf-5.webp",
+              "position": "54% 28%"
+            },
+            {
+              "src": "http://localhost:3000/_next/static/media/gorras-personalizadas.3n2pczl-ozus7.webp",
+              "position": "50% 52%"
+            }
+          ]
+        },
+        {
+          "category": "grafica",
+          "box": {
+            "x": 16,
+            "y": 455.6875,
+            "w": 273,
+            "h": 88
+          },
+          "images": [
+            {
+              "src": "http://localhost:3000/_next/static/media/trabajo-03-stand.1mg-ncbd6lj5q.webp",
+              "position": "80% 56%"
+            },
+            {
+              "src": "http://localhost:3000/_next/static/media/vidriera.0e335yi06ai4g.webp",
+              "position": "34% 25%"
+            }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "id": "gorras",
+          "title": "Gorras",
+          "href": "/productos/ficha/gorras",
+          "box": {
+            "x": 35,
+            "y": 782.03125,
+            "w": 235,
+            "h": 102
+          },
+          "photo": "http://localhost:3000/_next/static/media/gorras-personalizadas.3n2pczl-ozus7.webp",
+          "photoFit": "contain",
+          "photoPosition": "50% 50%",
+          "photoTransform": "none",
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "tazas",
+          "title": "Tazas",
+          "href": "/productos/ficha/tazas",
+          "box": {
+            "x": 35,
+            "y": 894.03125,
+            "w": 235,
+            "h": 102
+          },
+          "photo": "http://localhost:3000/_next/static/media/tazas-personalizadas.0-r7z-ld52ccp.webp",
+          "photoFit": "cover",
+          "photoPosition": "48% 0%",
+          "photoTransform": "matrix(1.6, 0, 0, 1.6, 0, 0)",
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "title": "Buzos y Hoodies",
+          "href": "/productos/ficha/buzos-y-hoodies",
+          "box": {
+            "x": 35,
+            "y": 1006.03125,
+            "w": 235,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "llaveros",
+          "title": "Llaveros",
+          "href": "/productos/ficha/llaveros",
+          "box": {
+            "x": 35,
+            "y": 1118.03125,
+            "w": 235,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "neceseres",
+          "title": "Neceseres",
+          "href": "/productos/ficha/neceseres",
+          "box": {
+            "x": 35,
+            "y": 1230.03125,
+            "w": 235,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "banderas",
+          "title": "Banderas",
+          "href": "/productos/ficha/banderas",
+          "box": {
+            "x": 35,
+            "y": 1342.03125,
+            "w": 235,
+            "h": 102
+          },
+          "photo": "http://localhost:3000/_next/static/media/banderas-publicitarias.0_hvus8e2w5wd.webp",
+          "photoFit": "contain",
+          "photoPosition": "50% 50%",
+          "photoTransform": "none",
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "regalos-empresariales",
+          "title": "Regalos Empresariales",
+          "href": "/productos/ficha/regalos-empresariales",
+          "box": {
+            "x": 35,
+            "y": 1454.03125,
+            "w": 235,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "botineros",
+          "title": "Botineros",
+          "href": "/productos/ficha/botineros",
+          "box": {
+            "x": 35,
+            "y": 1566.03125,
+            "w": 235,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "mochilas",
+          "title": "Mochilas",
+          "href": "/productos/ficha/mochilas",
+          "box": {
+            "x": 35,
+            "y": 1678.03125,
+            "w": 235,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "toallones",
+          "title": "Toallones",
+          "href": "/productos/ficha/toallones",
+          "box": {
+            "x": 35,
+            "y": 1790.03125,
+            "w": 235,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "banderas-deportivas",
+          "title": "Banderas",
+          "href": "/productos/ficha/banderas-deportivas",
+          "box": {
+            "x": 35,
+            "y": 1902.03125,
+            "w": 235,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        }
+      ],
+      "missingLabel": true,
+      "broken": 0,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "category": "grafica",
+      "mosaic": [
+        {
+          "category": "indumentaria",
+          "box": {
+            "x": 16,
+            "y": 261.6875,
+            "w": 273,
+            "h": 88
+          },
+          "images": [
+            {
+              "src": "http://localhost:3000/_next/static/media/indumentaria-corporativa.03vcim0q9hwvv.webp",
+              "position": "80% 50%"
+            },
+            {
+              "src": "http://localhost:3000/_next/static/media/indumentaria-clubes.1wbvf9xybc-le.webp",
+              "position": "55% 38%"
+            }
+          ]
+        },
+        {
+          "category": "merchandising",
+          "box": {
+            "x": 16,
+            "y": 358.6875,
+            "w": 273,
+            "h": 88
+          },
+          "images": [
+            {
+              "src": "http://localhost:3000/_next/static/media/merchandising.33y-3w4b1cf-5.webp",
+              "position": "54% 28%"
+            },
+            {
+              "src": "http://localhost:3000/_next/static/media/gorras-personalizadas.3n2pczl-ozus7.webp",
+              "position": "50% 52%"
+            }
+          ]
+        },
+        {
+          "category": "grafica",
+          "box": {
+            "x": 16,
+            "y": 455.6875,
+            "w": 273,
+            "h": 88
+          },
+          "images": [
+            {
+              "src": "http://localhost:3000/_next/static/media/trabajo-03-stand.1mg-ncbd6lj5q.webp",
+              "position": "80% 56%"
+            },
+            {
+              "src": "http://localhost:3000/_next/static/media/vidriera.0e335yi06ai4g.webp",
+              "position": "34% 25%"
+            }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "id": "lonas",
+          "title": "Lonas",
+          "href": "/productos/ficha/lonas",
+          "box": {
+            "x": 35,
+            "y": 800.03125,
+            "w": 235,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "banners",
+          "title": "Banners",
+          "href": "/productos/ficha/banners",
+          "box": {
+            "x": 35,
+            "y": 912.03125,
+            "w": 235,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "vinilos",
+          "title": "Vinilos",
+          "href": "/productos/ficha/vinilos",
+          "box": {
+            "x": 35,
+            "y": 1024.03125,
+            "w": 235,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "microperforados",
+          "title": "Microperforados",
+          "href": "/productos/ficha/microperforados",
+          "box": {
+            "x": 35,
+            "y": 1136.03125,
+            "w": 235,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "backlite",
+          "title": "Backlite",
+          "href": "/productos/ficha/backlite",
+          "box": {
+            "x": 35,
+            "y": 1248.03125,
+            "w": 235,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "marquesinas",
+          "title": "Marquesinas",
+          "href": "/productos/ficha/marquesinas",
+          "box": {
+            "x": 35,
+            "y": 1360.03125,
+            "w": 235,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "vidrieras",
+          "title": "Vidrieras",
+          "href": "/productos/ficha/vidrieras",
+          "box": {
+            "x": 35,
+            "y": 1472.03125,
+            "w": 235,
+            "h": 102
+          },
+          "photo": "http://localhost:3000/_next/static/media/vidriera.0e335yi06ai4g.webp",
+          "photoFit": "contain",
+          "photoPosition": "50% 50%",
+          "photoTransform": "none",
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "ploteo-vehicular",
+          "title": "Ploteo Vehicular",
+          "href": "/productos/ficha/ploteo-vehicular",
+          "box": {
+            "x": 35,
+            "y": 1584.03125,
+            "w": 235,
+            "h": 102
+          },
+          "photo": "http://localhost:3000/_next/static/media/ploteo-vehicular.41m630z_r_bs3.webp",
+          "photoFit": "contain",
+          "photoPosition": "50% 50%",
+          "photoTransform": "none",
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "stands-y-carteleria",
+          "title": "Stands y Cartelería",
+          "href": "/productos/ficha/stands-y-carteleria",
+          "box": {
+            "x": 35,
+            "y": 1696.03125,
+            "w": 235,
+            "h": 102
+          },
+          "photo": "http://localhost:3000/_next/static/media/trabajo-03-stand.1mg-ncbd6lj5q.webp",
+          "photoFit": "contain",
+          "photoPosition": "50% 50%",
+          "photoTransform": "none",
+          "guide": false,
+          "titleFits": true
+        }
+      ],
+      "missingLabel": true,
+      "broken": 0,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "category": "indumentaria",
+      "mosaic": [
+        {
+          "category": "indumentaria",
+          "box": {
+            "x": 16,
+            "y": 261.6875,
+            "w": 343,
+            "h": 88
+          },
+          "images": [
+            {
+              "src": "http://localhost:3000/_next/static/media/indumentaria-corporativa.03vcim0q9hwvv.webp",
+              "position": "80% 50%"
+            },
+            {
+              "src": "http://localhost:3000/_next/static/media/indumentaria-clubes.1wbvf9xybc-le.webp",
+              "position": "55% 38%"
+            }
+          ]
+        },
+        {
+          "category": "merchandising",
+          "box": {
+            "x": 16,
+            "y": 358.6875,
+            "w": 343,
+            "h": 88
+          },
+          "images": [
+            {
+              "src": "http://localhost:3000/_next/static/media/merchandising.33y-3w4b1cf-5.webp",
+              "position": "54% 28%"
+            },
+            {
+              "src": "http://localhost:3000/_next/static/media/gorras-personalizadas.3n2pczl-ozus7.webp",
+              "position": "50% 52%"
+            }
+          ]
+        },
+        {
+          "category": "grafica",
+          "box": {
+            "x": 16,
+            "y": 455.6875,
+            "w": 343,
+            "h": 88
+          },
+          "images": [
+            {
+              "src": "http://localhost:3000/_next/static/media/trabajo-03-stand.1mg-ncbd6lj5q.webp",
+              "position": "80% 56%"
+            },
+            {
+              "src": "http://localhost:3000/_next/static/media/vidriera.0e335yi06ai4g.webp",
+              "position": "34% 25%"
+            }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "id": "remeras-personalizadas",
+          "title": "Remeras Personalizadas",
+          "href": "/productos/indumentaria/remeras-personalizadas",
+          "box": {
+            "x": 35,
+            "y": 748.4375,
+            "w": 305,
+            "h": 102
+          },
+          "photo": "http://localhost:3000/_next/static/media/indumentaria-corporativa.03vcim0q9hwvv.webp",
+          "photoFit": "cover",
+          "photoPosition": "50% 35%",
+          "photoTransform": "none",
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "camperas",
+          "title": "Camperas",
+          "href": "/productos/ficha/camperas",
+          "box": {
+            "x": 35,
+            "y": 860.4375,
+            "w": 305,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "title": "Conjuntos Deportivos",
+          "href": "/productos/ficha/conjuntos-deportivos",
+          "box": {
+            "x": 35,
+            "y": 972.4375,
+            "w": 305,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        }
+      ],
+      "missingLabel": true,
+      "broken": 0,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "category": "merchandising",
+      "mosaic": [
+        {
+          "category": "indumentaria",
+          "box": {
+            "x": 16,
+            "y": 261.6875,
+            "w": 343,
+            "h": 88
+          },
+          "images": [
+            {
+              "src": "http://localhost:3000/_next/static/media/indumentaria-corporativa.03vcim0q9hwvv.webp",
+              "position": "80% 50%"
+            },
+            {
+              "src": "http://localhost:3000/_next/static/media/indumentaria-clubes.1wbvf9xybc-le.webp",
+              "position": "55% 38%"
+            }
+          ]
+        },
+        {
+          "category": "merchandising",
+          "box": {
+            "x": 16,
+            "y": 358.6875,
+            "w": 343,
+            "h": 88
+          },
+          "images": [
+            {
+              "src": "http://localhost:3000/_next/static/media/merchandising.33y-3w4b1cf-5.webp",
+              "position": "54% 28%"
+            },
+            {
+              "src": "http://localhost:3000/_next/static/media/gorras-personalizadas.3n2pczl-ozus7.webp",
+              "position": "50% 52%"
+            }
+          ]
+        },
+        {
+          "category": "grafica",
+          "box": {
+            "x": 16,
+            "y": 455.6875,
+            "w": 343,
+            "h": 88
+          },
+          "images": [
+            {
+              "src": "http://localhost:3000/_next/static/media/trabajo-03-stand.1mg-ncbd6lj5q.webp",
+              "position": "80% 56%"
+            },
+            {
+              "src": "http://localhost:3000/_next/static/media/vidriera.0e335yi06ai4g.webp",
+              "position": "34% 25%"
+            }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "id": "gorras",
+          "title": "Gorras",
+          "href": "/productos/ficha/gorras",
+          "box": {
+            "x": 35,
+            "y": 748.4375,
+            "w": 305,
+            "h": 102
+          },
+          "photo": "http://localhost:3000/_next/static/media/gorras-personalizadas.3n2pczl-ozus7.webp",
+          "photoFit": "contain",
+          "photoPosition": "50% 50%",
+          "photoTransform": "none",
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "tazas",
+          "title": "Tazas",
+          "href": "/productos/ficha/tazas",
+          "box": {
+            "x": 35,
+            "y": 860.4375,
+            "w": 305,
+            "h": 102
+          },
+          "photo": "http://localhost:3000/_next/static/media/tazas-personalizadas.0-r7z-ld52ccp.webp",
+          "photoFit": "cover",
+          "photoPosition": "48% 0%",
+          "photoTransform": "matrix(1.6, 0, 0, 1.6, 0, 0)",
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "title": "Buzos y Hoodies",
+          "href": "/productos/ficha/buzos-y-hoodies",
+          "box": {
+            "x": 35,
+            "y": 972.4375,
+            "w": 305,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "llaveros",
+          "title": "Llaveros",
+          "href": "/productos/ficha/llaveros",
+          "box": {
+            "x": 35,
+            "y": 1084.4375,
+            "w": 305,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "neceseres",
+          "title": "Neceseres",
+          "href": "/productos/ficha/neceseres",
+          "box": {
+            "x": 35,
+            "y": 1196.4375,
+            "w": 305,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "banderas",
+          "title": "Banderas",
+          "href": "/productos/ficha/banderas",
+          "box": {
+            "x": 35,
+            "y": 1308.4375,
+            "w": 305,
+            "h": 102
+          },
+          "photo": "http://localhost:3000/_next/static/media/banderas-publicitarias.0_hvus8e2w5wd.webp",
+          "photoFit": "contain",
+          "photoPosition": "50% 50%",
+          "photoTransform": "none",
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "regalos-empresariales",
+          "title": "Regalos Empresariales",
+          "href": "/productos/ficha/regalos-empresariales",
+          "box": {
+            "x": 35,
+            "y": 1420.4375,
+            "w": 305,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "botineros",
+          "title": "Botineros",
+          "href": "/productos/ficha/botineros",
+          "box": {
+            "x": 35,
+            "y": 1532.4375,
+            "w": 305,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "mochilas",
+          "title": "Mochilas",
+          "href": "/productos/ficha/mochilas",
+          "box": {
+            "x": 35,
+            "y": 1644.4375,
+            "w": 305,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "toallones",
+          "title": "Toallones",
+          "href": "/productos/ficha/toallones",
+          "box": {
+            "x": 35,
+            "y": 1756.4375,
+            "w": 305,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "banderas-deportivas",
+          "title": "Banderas",
+          "href": "/productos/ficha/banderas-deportivas",
+          "box": {
+            "x": 35,
+            "y": 1868.4375,
+            "w": 305,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        }
+      ],
+      "missingLabel": true,
+      "broken": 0,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "category": "grafica",
+      "mosaic": [
+        {
+          "category": "indumentaria",
+          "box": {
+            "x": 16,
+            "y": 261.6875,
+            "w": 343,
+            "h": 88
+          },
+          "images": [
+            {
+              "src": "http://localhost:3000/_next/static/media/indumentaria-corporativa.03vcim0q9hwvv.webp",
+              "position": "80% 50%"
+            },
+            {
+              "src": "http://localhost:3000/_next/static/media/indumentaria-clubes.1wbvf9xybc-le.webp",
+              "position": "55% 38%"
+            }
+          ]
+        },
+        {
+          "category": "merchandising",
+          "box": {
+            "x": 16,
+            "y": 358.6875,
+            "w": 343,
+            "h": 88
+          },
+          "images": [
+            {
+              "src": "http://localhost:3000/_next/static/media/merchandising.33y-3w4b1cf-5.webp",
+              "position": "54% 28%"
+            },
+            {
+              "src": "http://localhost:3000/_next/static/media/gorras-personalizadas.3n2pczl-ozus7.webp",
+              "position": "50% 52%"
+            }
+          ]
+        },
+        {
+          "category": "grafica",
+          "box": {
+            "x": 16,
+            "y": 455.6875,
+            "w": 343,
+            "h": 88
+          },
+          "images": [
+            {
+              "src": "http://localhost:3000/_next/static/media/trabajo-03-stand.1mg-ncbd6lj5q.webp",
+              "position": "80% 56%"
+            },
+            {
+              "src": "http://localhost:3000/_next/static/media/vidriera.0e335yi06ai4g.webp",
+              "position": "34% 25%"
+            }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "id": "lonas",
+          "title": "Lonas",
+          "href": "/productos/ficha/lonas",
+          "box": {
+            "x": 35,
+            "y": 766.4375,
+            "w": 305,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "banners",
+          "title": "Banners",
+          "href": "/productos/ficha/banners",
+          "box": {
+            "x": 35,
+            "y": 878.4375,
+            "w": 305,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "vinilos",
+          "title": "Vinilos",
+          "href": "/productos/ficha/vinilos",
+          "box": {
+            "x": 35,
+            "y": 990.4375,
+            "w": 305,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "microperforados",
+          "title": "Microperforados",
+          "href": "/productos/ficha/microperforados",
+          "box": {
+            "x": 35,
+            "y": 1102.4375,
+            "w": 305,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "backlite",
+          "title": "Backlite",
+          "href": "/productos/ficha/backlite",
+          "box": {
+            "x": 35,
+            "y": 1214.4375,
+            "w": 305,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "marquesinas",
+          "title": "Marquesinas",
+          "href": "/productos/ficha/marquesinas",
+          "box": {
+            "x": 35,
+            "y": 1326.4375,
+            "w": 305,
+            "h": 102
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "vidrieras",
+          "title": "Vidrieras",
+          "href": "/productos/ficha/vidrieras",
+          "box": {
+            "x": 35,
+            "y": 1438.4375,
+            "w": 305,
+            "h": 102
+          },
+          "photo": "http://localhost:3000/_next/static/media/vidriera.0e335yi06ai4g.webp",
+          "photoFit": "contain",
+          "photoPosition": "50% 50%",
+          "photoTransform": "none",
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "ploteo-vehicular",
+          "title": "Ploteo Vehicular",
+          "href": "/productos/ficha/ploteo-vehicular",
+          "box": {
+            "x": 35,
+            "y": 1550.4375,
+            "w": 305,
+            "h": 102
+          },
+          "photo": "http://localhost:3000/_next/static/media/ploteo-vehicular.41m630z_r_bs3.webp",
+          "photoFit": "contain",
+          "photoPosition": "50% 50%",
+          "photoTransform": "none",
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "stands-y-carteleria",
+          "title": "Stands y Cartelería",
+          "href": "/productos/ficha/stands-y-carteleria",
+          "box": {
+            "x": 35,
+            "y": 1662.4375,
+            "w": 305,
+            "h": 102
+          },
+          "photo": "http://localhost:3000/_next/static/media/trabajo-03-stand.1mg-ncbd6lj5q.webp",
+          "photoFit": "contain",
+          "photoPosition": "50% 50%",
+          "photoTransform": "none",
+          "guide": false,
+          "titleFits": true
+        }
+      ],
+      "missingLabel": true,
+      "broken": 0,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "category": "indumentaria",
+      "mosaic": [
+        {
+          "category": "indumentaria",
+          "box": {
+            "x": 28,
+            "y": 311.890625,
+            "w": 238.578125,
+            "h": 650
+          },
+          "images": [
+            {
+              "src": "http://localhost:3000/_next/static/media/indumentaria-corporativa.03vcim0q9hwvv.webp",
+              "position": "80% 50%"
+            },
+            {
+              "src": "http://localhost:3000/_next/static/media/indumentaria-clubes.1wbvf9xybc-le.webp",
+              "position": "55% 38%"
+            }
+          ]
+        },
+        {
+          "category": "merchandising",
+          "box": {
+            "x": 278.578125,
+            "y": 311.890625,
+            "w": 238.578125,
+            "h": 650
+          },
+          "images": [
+            {
+              "src": "http://localhost:3000/_next/static/media/merchandising.33y-3w4b1cf-5.webp",
+              "position": "54% 28%"
+            },
+            {
+              "src": "http://localhost:3000/_next/static/media/gorras-personalizadas.3n2pczl-ozus7.webp",
+              "position": "50% 52%"
+            }
+          ]
+        },
+        {
+          "category": "grafica",
+          "box": {
+            "x": 529.15625,
+            "y": 311.890625,
+            "w": 238.578125,
+            "h": 650
+          },
+          "images": [
+            {
+              "src": "http://localhost:3000/_next/static/media/trabajo-03-stand.1mg-ncbd6lj5q.webp",
+              "position": "80% 56%"
+            },
+            {
+              "src": "http://localhost:3000/_next/static/media/vidriera.0e335yi06ai4g.webp",
+              "position": "34% 25%"
+            }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "id": "remeras-personalizadas",
+          "title": "Remeras Personalizadas",
+          "href": "/productos/indumentaria/remeras-personalizadas",
+          "box": {
+            "x": 816.75,
+            "y": 516.90625,
+            "w": 271.625,
+            "h": 112
+          },
+          "photo": "http://localhost:3000/_next/static/media/indumentaria-corporativa.03vcim0q9hwvv.webp",
+          "photoFit": "cover",
+          "photoPosition": "50% 35%",
+          "photoTransform": "none",
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "camperas",
+          "title": "Camperas",
+          "href": "/productos/ficha/camperas",
+          "box": {
+            "x": 1100.375,
+            "y": 516.90625,
+            "w": 271.625,
+            "h": 112
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "title": "Conjuntos Deportivos",
+          "href": "/productos/ficha/conjuntos-deportivos",
+          "box": {
+            "x": 816.75,
+            "y": 640.90625,
+            "w": 271.625,
+            "h": 112
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        }
+      ],
+      "missingLabel": true,
+      "broken": 0,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "category": "merchandising",
+      "mosaic": [
+        {
+          "category": "indumentaria",
+          "box": {
+            "x": 28,
+            "y": 311.890625,
+            "w": 238.578125,
+            "h": 650
+          },
+          "images": [
+            {
+              "src": "http://localhost:3000/_next/static/media/indumentaria-corporativa.03vcim0q9hwvv.webp",
+              "position": "80% 50%"
+            },
+            {
+              "src": "http://localhost:3000/_next/static/media/indumentaria-clubes.1wbvf9xybc-le.webp",
+              "position": "55% 38%"
+            }
+          ]
+        },
+        {
+          "category": "merchandising",
+          "box": {
+            "x": 278.578125,
+            "y": 311.890625,
+            "w": 238.578125,
+            "h": 650
+          },
+          "images": [
+            {
+              "src": "http://localhost:3000/_next/static/media/merchandising.33y-3w4b1cf-5.webp",
+              "position": "54% 28%"
+            },
+            {
+              "src": "http://localhost:3000/_next/static/media/gorras-personalizadas.3n2pczl-ozus7.webp",
+              "position": "50% 52%"
+            }
+          ]
+        },
+        {
+          "category": "grafica",
+          "box": {
+            "x": 529.15625,
+            "y": 311.890625,
+            "w": 238.578125,
+            "h": 650
+          },
+          "images": [
+            {
+              "src": "http://localhost:3000/_next/static/media/trabajo-03-stand.1mg-ncbd6lj5q.webp",
+              "position": "80% 56%"
+            },
+            {
+              "src": "http://localhost:3000/_next/static/media/vidriera.0e335yi06ai4g.webp",
+              "position": "34% 25%"
+            }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "id": "gorras",
+          "title": "Gorras",
+          "href": "/productos/ficha/gorras",
+          "box": {
+            "x": 816.75,
+            "y": 497.40625,
+            "w": 271.625,
+            "h": 112
+          },
+          "photo": "http://localhost:3000/_next/static/media/gorras-personalizadas.3n2pczl-ozus7.webp",
+          "photoFit": "contain",
+          "photoPosition": "50% 50%",
+          "photoTransform": "none",
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "tazas",
+          "title": "Tazas",
+          "href": "/productos/ficha/tazas",
+          "box": {
+            "x": 1100.375,
+            "y": 497.40625,
+            "w": 271.625,
+            "h": 112
+          },
+          "photo": "http://localhost:3000/_next/static/media/tazas-personalizadas.0-r7z-ld52ccp.webp",
+          "photoFit": "cover",
+          "photoPosition": "48% 0%",
+          "photoTransform": "matrix(1.6, 0, 0, 1.6, 0, 0)",
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "title": "Buzos y Hoodies",
+          "href": "/productos/ficha/buzos-y-hoodies",
+          "box": {
+            "x": 816.75,
+            "y": 621.40625,
+            "w": 271.625,
+            "h": 112
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "llaveros",
+          "title": "Llaveros",
+          "href": "/productos/ficha/llaveros",
+          "box": {
+            "x": 1100.375,
+            "y": 621.40625,
+            "w": 271.625,
+            "h": 112
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "neceseres",
+          "title": "Neceseres",
+          "href": "/productos/ficha/neceseres",
+          "box": {
+            "x": 816.75,
+            "y": 745.40625,
+            "w": 271.625,
+            "h": 112
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "banderas",
+          "title": "Banderas",
+          "href": "/productos/ficha/banderas",
+          "box": {
+            "x": 1100.375,
+            "y": 745.40625,
+            "w": 271.625,
+            "h": 112
+          },
+          "photo": "http://localhost:3000/_next/static/media/banderas-publicitarias.0_hvus8e2w5wd.webp",
+          "photoFit": "contain",
+          "photoPosition": "50% 50%",
+          "photoTransform": "none",
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "regalos-empresariales",
+          "title": "Regalos Empresariales",
+          "href": "/productos/ficha/regalos-empresariales",
+          "box": {
+            "x": 816.75,
+            "y": 869.40625,
+            "w": 271.625,
+            "h": 112
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "botineros",
+          "title": "Botineros",
+          "href": "/productos/ficha/botineros",
+          "box": {
+            "x": 1100.375,
+            "y": 869.40625,
+            "w": 271.625,
+            "h": 112
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "mochilas",
+          "title": "Mochilas",
+          "href": "/productos/ficha/mochilas",
+          "box": {
+            "x": 816.75,
+            "y": 993.40625,
+            "w": 271.625,
+            "h": 112
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "toallones",
+          "title": "Toallones",
+          "href": "/productos/ficha/toallones",
+          "box": {
+            "x": 1100.375,
+            "y": 993.40625,
+            "w": 271.625,
+            "h": 112
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "banderas-deportivas",
+          "title": "Banderas",
+          "href": "/productos/ficha/banderas-deportivas",
+          "box": {
+            "x": 816.75,
+            "y": 1117.40625,
+            "w": 271.625,
+            "h": 112
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        }
+      ],
+      "missingLabel": true,
+      "broken": 0,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "category": "grafica",
+      "mosaic": [
+        {
+          "category": "indumentaria",
+          "box": {
+            "x": 28,
+            "y": 311.890625,
+            "w": 238.578125,
+            "h": 650
+          },
+          "images": [
+            {
+              "src": "http://localhost:3000/_next/static/media/indumentaria-corporativa.03vcim0q9hwvv.webp",
+              "position": "80% 50%"
+            },
+            {
+              "src": "http://localhost:3000/_next/static/media/indumentaria-clubes.1wbvf9xybc-le.webp",
+              "position": "55% 38%"
+            }
+          ]
+        },
+        {
+          "category": "merchandising",
+          "box": {
+            "x": 278.578125,
+            "y": 311.890625,
+            "w": 238.578125,
+            "h": 650
+          },
+          "images": [
+            {
+              "src": "http://localhost:3000/_next/static/media/merchandising.33y-3w4b1cf-5.webp",
+              "position": "54% 28%"
+            },
+            {
+              "src": "http://localhost:3000/_next/static/media/gorras-personalizadas.3n2pczl-ozus7.webp",
+              "position": "50% 52%"
+            }
+          ]
+        },
+        {
+          "category": "grafica",
+          "box": {
+            "x": 529.15625,
+            "y": 311.890625,
+            "w": 238.578125,
+            "h": 650
+          },
+          "images": [
+            {
+              "src": "http://localhost:3000/_next/static/media/trabajo-03-stand.1mg-ncbd6lj5q.webp",
+              "position": "80% 56%"
+            },
+            {
+              "src": "http://localhost:3000/_next/static/media/vidriera.0e335yi06ai4g.webp",
+              "position": "34% 25%"
+            }
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "id": "lonas",
+          "title": "Lonas",
+          "href": "/productos/ficha/lonas",
+          "box": {
+            "x": 816.75,
+            "y": 516.90625,
+            "w": 271.625,
+            "h": 112
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "banners",
+          "title": "Banners",
+          "href": "/productos/ficha/banners",
+          "box": {
+            "x": 1100.375,
+            "y": 516.90625,
+            "w": 271.625,
+            "h": 112
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "vinilos",
+          "title": "Vinilos",
+          "href": "/productos/ficha/vinilos",
+          "box": {
+            "x": 816.75,
+            "y": 640.90625,
+            "w": 271.625,
+            "h": 112
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "microperforados",
+          "title": "Microperforados",
+          "href": "/productos/ficha/microperforados",
+          "box": {
+            "x": 1100.375,
+            "y": 640.90625,
+            "w": 271.625,
+            "h": 112
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "backlite",
+          "title": "Backlite",
+          "href": "/productos/ficha/backlite",
+          "box": {
+            "x": 816.75,
+            "y": 764.90625,
+            "w": 271.625,
+            "h": 112
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "marquesinas",
+          "title": "Marquesinas",
+          "href": "/productos/ficha/marquesinas",
+          "box": {
+            "x": 1100.375,
+            "y": 764.90625,
+            "w": 271.625,
+            "h": 112
+          },
+          "photoFit": null,
+          "photoPosition": null,
+          "photoTransform": null,
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "vidrieras",
+          "title": "Vidrieras",
+          "href": "/productos/ficha/vidrieras",
+          "box": {
+            "x": 816.75,
+            "y": 888.90625,
+            "w": 271.625,
+            "h": 112
+          },
+          "photo": "http://localhost:3000/_next/static/media/vidriera.0e335yi06ai4g.webp",
+          "photoFit": "contain",
+          "photoPosition": "50% 50%",
+          "photoTransform": "none",
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "ploteo-vehicular",
+          "title": "Ploteo Vehicular",
+          "href": "/productos/ficha/ploteo-vehicular",
+          "box": {
+            "x": 1100.375,
+            "y": 888.90625,
+            "w": 271.625,
+            "h": 112
+          },
+          "photo": "http://localhost:3000/_next/static/media/ploteo-vehicular.41m630z_r_bs3.webp",
+          "photoFit": "contain",
+          "photoPosition": "50% 50%",
+          "photoTransform": "none",
+          "guide": false,
+          "titleFits": true
+        },
+        {
+          "id": "stands-y-carteleria",
+          "title": "Stands y Cartelería",
+          "href": "/productos/ficha/stands-y-carteleria",
+          "box": {
+            "x": 816.75,
+            "y": 1012.90625,
+            "w": 271.625,
+            "h": 112
+          },
+          "photo": "http://localhost:3000/_next/static/media/trabajo-03-stand.1mg-ncbd6lj5q.webp",
+          "photoFit": "contain",
+          "photoPosition": "50% 50%",
+          "photoTransform": "none",
+          "guide": false,
+          "titleFits": true
+        }
+      ],
+      "missingLabel": true,
+      "broken": 0,
+      "overflow": false
+    }
+  ],
+  "routes": [],
+  "checks": []
+}

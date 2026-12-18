@@ -1,0 +1,701 @@
+{
+  "production": false,
+  "views": [
+    {
+      "width": 320,
+      "title": "TRABAJOS REALIZADOS",
+      "overflow": false,
+      "cards": [
+        {
+          "id": "indumentaria-personalizada",
+          "title": "Indumentaria personalizada",
+          "href": "/trabajos-realizados/indumentaria-personalizada",
+          "box": {
+            "x": 20,
+            "y": 364.6875,
+            "width": 265,
+            "height": 176.65625
+          },
+          "frame": {
+            "x": 20,
+            "y": 364.6875,
+            "width": 265,
+            "height": 176.65625
+          },
+          "label": {
+            "x": 76.60078430175781,
+            "y": 494.15625,
+            "width": 206.42344665527344,
+            "height": 52.1875
+          },
+          "image": "/_next/static/media/indumentaria-corporativa.03vcim0q9hwvv.webp",
+          "loaded": true,
+          "fit": "cover"
+        },
+        {
+          "id": "grafica-comercial",
+          "title": "Gráfica comercial",
+          "href": "/trabajos-realizados/grafica-comercial",
+          "box": {
+            "x": 20,
+            "y": 567.34375,
+            "width": 265,
+            "height": 176.65625
+          },
+          "frame": {
+            "x": 20,
+            "y": 567.34375,
+            "width": 265,
+            "height": 176.65625
+          },
+          "label": {
+            "x": 76.60078430175781,
+            "y": 696.8125,
+            "width": 206.42344665527344,
+            "height": 52.1875
+          },
+          "image": "/_next/static/media/vidriera.0e335yi06ai4g.webp",
+          "loaded": true,
+          "fit": "cover"
+        },
+        {
+          "id": "produccion-de-eventos",
+          "title": "Producción de eventos",
+          "href": "/trabajos-realizados/produccion-de-eventos",
+          "box": {
+            "x": 20,
+            "y": 770,
+            "width": 265,
+            "height": 176.65625
+          },
+          "frame": {
+            "x": 20,
+            "y": 770,
+            "width": 265,
+            "height": 176.65625
+          },
+          "label": {
+            "x": 76.60078430175781,
+            "y": 899.46875,
+            "width": 206.42344665527344,
+            "height": 52.1875
+          },
+          "image": "/_next/static/media/trabajo-03-stand.1mg-ncbd6lj5q.webp",
+          "loaded": true,
+          "fit": "cover"
+        },
+        {
+          "id": "merchandising-personalizado",
+          "title": "Merchandising personalizado",
+          "href": "/trabajos-realizados/merchandising-personalizado",
+          "box": {
+            "x": 20,
+            "y": 972.65625,
+            "width": 265,
+            "height": 176.65625
+          },
+          "frame": {
+            "x": 20,
+            "y": 972.65625,
+            "width": 265,
+            "height": 176.65625
+          },
+          "label": {
+            "x": 76.60078430175781,
+            "y": 1102.125,
+            "width": 206.42344665527344,
+            "height": 52.1875
+          },
+          "image": "/_next/static/media/merchandising.33y-3w4b1cf-5.webp",
+          "loaded": true,
+          "fit": "cover"
+        },
+        {
+          "id": "grafica-para-obras",
+          "title": "Gráfica para obras",
+          "href": "/trabajos-realizados/grafica-para-obras",
+          "box": {
+            "x": 20,
+            "y": 1175.3125,
+            "width": 265,
+            "height": 176.65625
+          },
+          "frame": {
+            "x": 20,
+            "y": 1175.3125,
+            "width": 265,
+            "height": 176.65625
+          },
+          "label": {
+            "x": 76.60078430175781,
+            "y": 1304.78125,
+            "width": 206.42344665527344,
+            "height": 52.1875
+          },
+          "image": "/_next/static/media/ploteo-vehicular.41m630z_r_bs3.webp",
+          "loaded": true,
+          "fit": "cover"
+        }
+      ],
+      "reference": "Imagen de referencia: ploteo vehicular"
+    },
+    {
+      "width": 390,
+      "title": "TRABAJOS REALIZADOS",
+      "overflow": false,
+      "cards": [
+        {
+          "id": "indumentaria-personalizada",
+          "title": "Indumentaria personalizada",
+          "href": "/trabajos-realizados/indumentaria-personalizada",
+          "box": {
+            "x": 20,
+            "y": 342.1875,
+            "width": 335,
+            "height": 223.328125
+          },
+          "frame": {
+            "x": 20,
+            "y": 342.1875,
+            "width": 335,
+            "height": 223.328125
+          },
+          "label": {
+            "x": 146.6007843017578,
+            "y": 518.328125,
+            "width": 206.42344665527344,
+            "height": 52.1875
+          },
+          "image": "/_next/static/media/indumentaria-corporativa.03vcim0q9hwvv.webp",
+          "loaded": true,
+          "fit": "cover"
+        },
+        {
+          "id": "grafica-comercial",
+          "title": "Gráfica comercial",
+          "href": "/trabajos-realizados/grafica-comercial",
+          "box": {
+            "x": 20,
+            "y": 591.515625,
+            "width": 335,
+            "height": 223.328125
+          },
+          "frame": {
+            "x": 20,
+            "y": 591.515625,
+            "width": 335,
+            "height": 223.328125
+          },
+          "label": {
+            "x": 146.6007843017578,
+            "y": 767.65625,
+            "width": 206.42344665527344,
+            "height": 52.1875
+          },
+          "image": "/_next/static/media/vidriera.0e335yi06ai4g.webp",
+          "loaded": true,
+          "fit": "cover"
+        },
+        {
+          "id": "produccion-de-eventos",
+          "title": "Producción de eventos",
+          "href": "/trabajos-realizados/produccion-de-eventos",
+          "box": {
+            "x": 20,
+            "y": 840.84375,
+            "width": 335,
+            "height": 223.328125
+          },
+          "frame": {
+            "x": 20,
+            "y": 840.84375,
+            "width": 335,
+            "height": 223.328125
+          },
+          "label": {
+            "x": 146.6007843017578,
+            "y": 1016.984375,
+            "width": 206.42344665527344,
+            "height": 52.1875
+          },
+          "image": "/_next/static/media/trabajo-03-stand.1mg-ncbd6lj5q.webp",
+          "loaded": true,
+          "fit": "cover"
+        },
+        {
+          "id": "merchandising-personalizado",
+          "title": "Merchandising personalizado",
+          "href": "/trabajos-realizados/merchandising-personalizado",
+          "box": {
+            "x": 20,
+            "y": 1090.171875,
+            "width": 335,
+            "height": 223.328125
+          },
+          "frame": {
+            "x": 20,
+            "y": 1090.171875,
+            "width": 335,
+            "height": 223.328125
+          },
+          "label": {
+            "x": 146.6007843017578,
+            "y": 1266.3125,
+            "width": 206.42344665527344,
+            "height": 52.1875
+          },
+          "image": "/_next/static/media/merchandising.33y-3w4b1cf-5.webp",
+          "loaded": true,
+          "fit": "cover"
+        },
+        {
+          "id": "grafica-para-obras",
+          "title": "Gráfica para obras",
+          "href": "/trabajos-realizados/grafica-para-obras",
+          "box": {
+            "x": 20,
+            "y": 1339.5,
+            "width": 335,
+            "height": 223.328125
+          },
+          "frame": {
+            "x": 20,
+            "y": 1339.5,
+            "width": 335,
+            "height": 223.328125
+          },
+          "label": {
+            "x": 146.6007843017578,
+            "y": 1515.640625,
+            "width": 206.42344665527344,
+            "height": 52.1875
+          },
+          "image": "/_next/static/media/ploteo-vehicular.41m630z_r_bs3.webp",
+          "loaded": true,
+          "fit": "cover"
+        }
+      ],
+      "reference": "Imagen de referencia: ploteo vehicular"
+    },
+    {
+      "width": 768,
+      "title": "TRABAJOS REALIZADOS",
+      "overflow": false,
+      "cards": [
+        {
+          "id": "indumentaria-personalizada",
+          "title": "Indumentaria personalizada",
+          "href": "/trabajos-realizados/indumentaria-personalizada",
+          "box": {
+            "x": 54.390625,
+            "y": 314.8125,
+            "width": 644.21875,
+            "height": 322.109375
+          },
+          "frame": {
+            "x": 43.189659118652344,
+            "y": 309.3627624511719,
+            "width": 666.6207275390625,
+            "height": 333.0088195800781
+          },
+          "label": {
+            "x": 461.4021301269531,
+            "y": 584.140625,
+            "width": 243.99258422851562,
+            "height": 58.78125
+          },
+          "image": "/_next/static/media/indumentaria-corporativa.03vcim0q9hwvv.webp",
+          "loaded": true,
+          "fit": "cover"
+        },
+        {
+          "id": "grafica-comercial",
+          "title": "Gráfica comercial",
+          "href": "/trabajos-realizados/grafica-comercial",
+          "box": {
+            "x": 54.390625,
+            "y": 666.921875,
+            "width": 310.109375,
+            "height": 232.578125
+          },
+          "frame": {
+            "x": 50.350242614746094,
+            "y": 664.1271362304688,
+            "width": 318.19012451171875,
+            "height": 238.1676025390625
+          },
+          "label": {
+            "x": 127.29276275634766,
+            "y": 846.71875,
+            "width": 243.99261474609375,
+            "height": 58.78125
+          },
+          "image": "/_next/static/media/vidriera.0e335yi06ai4g.webp",
+          "loaded": true,
+          "fit": "cover"
+        },
+        {
+          "id": "produccion-de-eventos",
+          "title": "Producción de eventos",
+          "href": "/trabajos-realizados/produccion-de-eventos",
+          "box": {
+            "x": 388.5,
+            "y": 666.921875,
+            "width": 310.109375,
+            "height": 232.578125
+          },
+          "frame": {
+            "x": 384.4596252441406,
+            "y": 664.1271362304688,
+            "width": 318.1901550292969,
+            "height": 238.1676025390625
+          },
+          "label": {
+            "x": 461.4021301269531,
+            "y": 846.71875,
+            "width": 243.99264526367188,
+            "height": 58.78125
+          },
+          "image": "/_next/static/media/trabajo-03-stand.1mg-ncbd6lj5q.webp",
+          "loaded": true,
+          "fit": "cover"
+        },
+        {
+          "id": "merchandising-personalizado",
+          "title": "Merchandising personalizado",
+          "href": "/trabajos-realizados/merchandising-personalizado",
+          "box": {
+            "x": 54.390625,
+            "y": 929.5,
+            "width": 310.109375,
+            "height": 232.578125
+          },
+          "frame": {
+            "x": 50.350242614746094,
+            "y": 926.7052612304688,
+            "width": 318.19012451171875,
+            "height": 238.16754150390625
+          },
+          "label": {
+            "x": 127.29276275634766,
+            "y": 1109.296875,
+            "width": 243.99261474609375,
+            "height": 58.78125
+          },
+          "image": "/_next/static/media/merchandising.33y-3w4b1cf-5.webp",
+          "loaded": true,
+          "fit": "cover"
+        },
+        {
+          "id": "grafica-para-obras",
+          "title": "Gráfica para obras",
+          "href": "/trabajos-realizados/grafica-para-obras",
+          "box": {
+            "x": 388.5,
+            "y": 929.5,
+            "width": 310.109375,
+            "height": 232.578125
+          },
+          "frame": {
+            "x": 384.4596252441406,
+            "y": 926.7052612304688,
+            "width": 318.1901550292969,
+            "height": 238.16754150390625
+          },
+          "label": {
+            "x": 461.4021301269531,
+            "y": 1109.296875,
+            "width": 243.99264526367188,
+            "height": 58.78125
+          },
+          "image": "/_next/static/media/ploteo-vehicular.41m630z_r_bs3.webp",
+          "loaded": true,
+          "fit": "cover"
+        }
+      ],
+      "reference": "Imagen de referencia: ploteo vehicular"
+    },
+    {
+      "width": 1024,
+      "title": "TRABAJOS REALIZADOS",
+      "overflow": false,
+      "cards": [
+        {
+          "id": "indumentaria-personalizada",
+          "title": "Indumentaria personalizada",
+          "href": "/trabajos-realizados/indumentaria-personalizada",
+          "box": {
+            "x": 67.1875,
+            "y": 328.25,
+            "width": 874.625,
+            "height": 437.3125
+          },
+          "frame": {
+            "x": 51.98048400878906,
+            "y": 320.85113525390625,
+            "width": 905.0390625,
+            "height": 452.1102294921875
+          },
+          "label": {
+            "x": 704.6052856445312,
+            "y": 712.78125,
+            "width": 243.9925537109375,
+            "height": 58.78125
+          },
+          "image": "/_next/static/media/indumentaria-corporativa.03vcim0q9hwvv.webp",
+          "loaded": true,
+          "fit": "cover"
+        },
+        {
+          "id": "grafica-comercial",
+          "title": "Gráfica comercial",
+          "href": "/trabajos-realizados/grafica-comercial",
+          "box": {
+            "x": 67.1875,
+            "y": 795.5625,
+            "width": 425.3125,
+            "height": 318.984375
+          },
+          "frame": {
+            "x": 61.646053314208984,
+            "y": 791.7295532226562,
+            "width": 436.3953857421875,
+            "height": 326.65032958984375
+          },
+          "label": {
+            "x": 255.2927703857422,
+            "y": 1061.765625,
+            "width": 243.9925994873047,
+            "height": 58.78125
+          },
+          "image": "/_next/static/media/vidriera.0e335yi06ai4g.webp",
+          "loaded": true,
+          "fit": "cover"
+        },
+        {
+          "id": "produccion-de-eventos",
+          "title": "Producción de eventos",
+          "href": "/trabajos-realizados/produccion-de-eventos",
+          "box": {
+            "x": 516.5,
+            "y": 795.5625,
+            "width": 425.3125,
+            "height": 318.984375
+          },
+          "frame": {
+            "x": 510.95855712890625,
+            "y": 791.7295532226562,
+            "width": 436.3953857421875,
+            "height": 326.65032958984375
+          },
+          "label": {
+            "x": 704.6052856445312,
+            "y": 1061.765625,
+            "width": 243.99261474609375,
+            "height": 58.78125
+          },
+          "image": "/_next/static/media/trabajo-03-stand.1mg-ncbd6lj5q.webp",
+          "loaded": true,
+          "fit": "cover"
+        },
+        {
+          "id": "merchandising-personalizado",
+          "title": "Merchandising personalizado",
+          "href": "/trabajos-realizados/merchandising-personalizado",
+          "box": {
+            "x": 67.1875,
+            "y": 1144.546875,
+            "width": 425.3125,
+            "height": 318.984375
+          },
+          "frame": {
+            "x": 61.646053314208984,
+            "y": 1140.7138671875,
+            "width": 436.3953857421875,
+            "height": 326.650390625
+          },
+          "label": {
+            "x": 255.2927703857422,
+            "y": 1410.75,
+            "width": 243.9925994873047,
+            "height": 58.78125
+          },
+          "image": "/_next/static/media/merchandising.33y-3w4b1cf-5.webp",
+          "loaded": true,
+          "fit": "cover"
+        },
+        {
+          "id": "grafica-para-obras",
+          "title": "Gráfica para obras",
+          "href": "/trabajos-realizados/grafica-para-obras",
+          "box": {
+            "x": 516.5,
+            "y": 1144.546875,
+            "width": 425.3125,
+            "height": 318.984375
+          },
+          "frame": {
+            "x": 510.95855712890625,
+            "y": 1140.7138671875,
+            "width": 436.3953857421875,
+            "height": 326.650390625
+          },
+          "label": {
+            "x": 704.6052856445312,
+            "y": 1410.75,
+            "width": 243.99261474609375,
+            "height": 58.78125
+          },
+          "image": "/_next/static/media/ploteo-vehicular.41m630z_r_bs3.webp",
+          "loaded": true,
+          "fit": "cover"
+        }
+      ],
+      "reference": "Imagen de referencia: ploteo vehicular"
+    },
+    {
+      "width": 1440,
+      "title": "TRABAJOS\nREALIZADOS",
+      "overflow": false,
+      "cards": [
+        {
+          "id": "indumentaria-personalizada",
+          "title": "Indumentaria personalizada",
+          "href": "/trabajos-realizados/indumentaria-personalizada",
+          "box": {
+            "x": 446.375,
+            "y": 185,
+            "width": 470.953125,
+            "height": 368.59375
+          },
+          "frame": {
+            "x": 411.1866149902344,
+            "y": 174.28424072265625,
+            "width": 541.329833984375,
+            "height": 390.0252685546875
+          },
+          "label": {
+            "x": 407.25054931640625,
+            "y": 199.734375,
+            "width": 256.9520263671875,
+            "height": 61.71875
+          },
+          "image": "/_next/static/media/indumentaria-corporativa.03vcim0q9hwvv.webp",
+          "loaded": true,
+          "fit": "cover"
+        },
+        {
+          "id": "grafica-comercial",
+          "title": "Gráfica comercial",
+          "href": "/trabajos-realizados/grafica-comercial",
+          "box": {
+            "x": 931.328125,
+            "y": 203,
+            "width": 401.671875,
+            "height": 274.078125
+          },
+          "frame": {
+            "x": 919.542236328125,
+            "y": 191.6688995361328,
+            "width": 425.24365234375,
+            "height": 296.7403564453125
+          },
+          "label": {
+            "x": 1107.17236328125,
+            "y": 363.296875,
+            "width": 256.9521484375,
+            "height": 61.71875
+          },
+          "image": "/_next/static/media/vidriera.0e335yi06ai4g.webp",
+          "loaded": true,
+          "fit": "cover"
+        },
+        {
+          "id": "produccion-de-eventos",
+          "title": "Producción de eventos",
+          "href": "/trabajos-realizados/produccion-de-eventos",
+          "box": {
+            "x": 100,
+            "y": 414.546875,
+            "width": 401.65625,
+            "height": 368.609375
+          },
+          "frame": {
+            "x": 84.05415344238281,
+            "y": 402.93328857421875,
+            "width": 433.54791259765625,
+            "height": 391.8365478515625
+          },
+          "label": {
+            "x": 80.87554931640625,
+            "y": 725.4375,
+            "width": 256.9520263671875,
+            "height": 61.71875
+          },
+          "image": "/_next/static/media/trabajo-03-stand.1mg-ncbd6lj5q.webp",
+          "loaded": true,
+          "fit": "cover"
+        },
+        {
+          "id": "merchandising-personalizado",
+          "title": "Merchandising personalizado",
+          "href": "/trabajos-realizados/merchandising-personalizado",
+          "box": {
+            "x": 515.65625,
+            "y": 491.078125,
+            "width": 401.671875,
+            "height": 292.078125
+          },
+          "frame": {
+            "x": 500.36334228515625,
+            "y": 483.44171142578125,
+            "width": 432.2576904296875,
+            "height": 307.3509521484375
+          },
+          "label": {
+            "x": 683.5005493164062,
+            "y": 729.4375,
+            "width": 256.9520263671875,
+            "height": 61.71875
+          },
+          "image": "/_next/static/media/merchandising.33y-3w4b1cf-5.webp",
+          "loaded": true,
+          "fit": "cover"
+        },
+        {
+          "id": "grafica-para-obras",
+          "title": "Gráfica para obras",
+          "href": "/trabajos-realizados/grafica-para-obras",
+          "box": {
+            "x": 931.328125,
+            "y": 491.078125,
+            "width": 401.671875,
+            "height": 292.078125
+          },
+          "frame": {
+            "x": 918.7501220703125,
+            "y": 479.6931457519531,
+            "width": 426.827880859375,
+            "height": 314.8481140136719
+          },
+          "label": {
+            "x": 1105.17236328125,
+            "y": 723.4375,
+            "width": 256.9521484375,
+            "height": 61.71875
+          },
+          "image": "/_next/static/media/ploteo-vehicular.41m630z_r_bs3.webp",
+          "loaded": true,
+          "fit": "cover"
+        }
+      ],
+      "reference": "Imagen de referencia: ploteo vehicular"
+    }
+  ],
+  "hover": [],
+  "galleries": [],
+  "touch": [],
+  "console": [],
+  "exceptions": [],
+  "passed": true
+}

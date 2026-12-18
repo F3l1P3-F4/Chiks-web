@@ -1,0 +1,184 @@
+[
+  {
+    "category": "indumentaria",
+    "groups": [
+      {
+        "id": "egresados",
+        "title": "Egresados",
+        "href": "/productos/ficha/egresados",
+        "count": 1,
+        "products": [
+          {
+            "id": "remeras-personalizadas",
+            "name": "Remeras Personalizadas"
+          }
+        ]
+      },
+      {
+        "id": "deportiva",
+        "title": "Deportiva",
+        "href": "/productos/ficha/deportiva",
+        "count": 1,
+        "products": [
+          {
+            "id": "conjuntos-deportivos",
+            "name": "Conjuntos Deportivos"
+          }
+        ]
+      },
+      {
+        "id": "empresarial",
+        "title": "Empresarial",
+        "href": "/productos/ficha/empresarial",
+        "count": 1,
+        "products": [
+          {
+            "id": "remeras-personalizadas",
+            "name": "Remeras Personalizadas"
+          }
+        ]
+      },
+      {
+        "id": "bandas",
+        "title": "Bandas",
+        "href": "/productos/ficha/bandas",
+        "count": 0,
+        "products": []
+      },
+      {
+        "id": "personalizada",
+        "title": "Personalizada",
+        "href": "/productos/ficha/personalizada",
+        "count": 2,
+        "products": [
+          {
+            "id": "remeras-personalizadas",
+            "name": "Remeras Personalizadas"
+          },
+          {
+            "id": "camperas",
+            "name": "Camperas"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "category": "merchandising",
+    "groups": [
+      {
+        "id": "general",
+        "title": "General",
+        "products": [
+          {
+            "id": "gorras",
+            "name": "Gorras"
+          },
+          {
+            "id": "tazas",
+            "name": "Tazas"
+          },
+          {
+            "id": "buzos-y-hoodies",
+            "name": "Buzos y Hoodies"
+          },
+          {
+            "id": "llaveros",
+            "name": "Llaveros"
+          },
+          {
+            "id": "neceseres",
+            "name": "Neceseres"
+          },
+          {
+            "id": "banderas",
+            "name": "Banderas"
+          },
+          {
+            "id": "regalos-empresariales",
+            "name": "Regalos Empresariales"
+          }
+        ],
+        "count": 7
+      },
+      {
+        "id": "deportiva",
+        "title": "Deportiva",
+        "products": [
+          {
+            "id": "botineros",
+            "name": "Botineros"
+          },
+          {
+            "id": "mochilas",
+            "name": "Mochilas"
+          },
+          {
+            "id": "toallones",
+            "name": "Toallones"
+          },
+          {
+            "id": "banderas-deportivas",
+            "name": "Banderas"
+          }
+        ],
+        "count": 4
+      }
+    ]
+  },
+  {
+    "category": "grafica",
+    "groups": [
+      {
+        "id": "impresion-ecosolvente",
+        "title": "Impresión ecosolvente",
+        "products": [
+          {
+            "id": "lonas",
+            "name": "Lonas"
+          },
+          {
+            "id": "banners",
+            "name": "Banners"
+          },
+          {
+            "id": "vinilos",
+            "name": "Vinilos"
+          },
+          {
+            "id": "microperforados",
+            "name": "Microperforados"
+          },
+          {
+            "id": "backlite",
+            "name": "Backlite"
+          }
+        ],
+        "count": 5
+      },
+      {
+        "id": "carteleria-servicios",
+        "title": "Cartelería y servicios",
+        "products": [
+          {
+            "id": "marquesinas",
+            "name": "Marquesinas"
+          },
+          {
+            "id": "vidrieras",
+            "name": "Vidrieras"
+          },
+          {
+            "id": "ploteo-vehicular",
+            "name": "Ploteo Vehicular"
+          },
+          {
+            "id": "stands-y-carteleria",
+            "name": "Stands y Cartelería"
+          }
+        ],
+        "count": 4
+      }
+    ]
+  }
+]

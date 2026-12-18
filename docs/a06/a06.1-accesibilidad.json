@@ -1,0 +1,206 @@
+{
+  "contrasts": [
+    {
+      "text": "Clubes y Equipos",
+      "foreground": "rgb(7, 19, 75)",
+      "background": "rgb(255, 255, 255)",
+      "ratio": 17.445003144449252
+    },
+    {
+      "text": "Comercio",
+      "foreground": "rgb(7, 19, 75)",
+      "background": "rgb(255, 255, 255)",
+      "ratio": 17.445003144449252
+    },
+    {
+      "text": "Eventos",
+      "foreground": "rgb(7, 19, 75)",
+      "background": "rgb(255, 255, 255)",
+      "ratio": 17.445003144449252
+    },
+    {
+      "text": "Empresas",
+      "foreground": "rgb(7, 19, 75)",
+      "background": "rgb(255, 255, 255)",
+      "ratio": 17.445003144449252
+    },
+    {
+      "text": "Obras",
+      "foreground": "rgb(7, 19, 75)",
+      "background": "rgb(255, 255, 255)",
+      "ratio": 17.445003144449252
+    },
+    {
+      "text": "Indumentaria deportiva, conjuntos personalizados, botineros y banderas.",
+      "foreground": "rgb(53, 69, 96)",
+      "background": "rgb(255, 255, 255)",
+      "ratio": 9.67059563204189
+    },
+    {
+      "text": "Vinilos, marquesinas, ploteos de vidrieras y cartelería.",
+      "foreground": "rgb(53, 69, 96)",
+      "background": "rgb(255, 255, 255)",
+      "ratio": 9.67059563204189
+    },
+    {
+      "text": "Banners, stands, merchandising y productos personalizados.",
+      "foreground": "rgb(53, 69, 96)",
+      "background": "rgb(255, 255, 255)",
+      "ratio": 9.67059563204189
+    },
+    {
+      "text": "Indumentaria, regalos empresariales y accesorios promocionales.",
+      "foreground": "rgb(53, 69, 96)",
+      "background": "rgb(255, 255, 255)",
+      "ratio": 9.67059563204189
+    },
+    {
+      "text": "Lonas, cartelería y materiales gráficos para obras e instalaciones.",
+      "foreground": "rgb(53, 69, 96)",
+      "background": "rgb(255, 255, 255)",
+      "ratio": 9.67059563204189
+    },
+    {
+      "text": "Ver productos",
+      "foreground": "rgb(169, 0, 98)",
+      "background": "rgb(255, 255, 255)",
+      "ratio": 7.334011342986327
+    },
+    {
+      "text": "Ver productos",
+      "foreground": "rgb(169, 0, 98)",
+      "background": "rgb(255, 255, 255)",
+      "ratio": 7.334011342986327
+    },
+    {
+      "text": "Ver productos",
+      "foreground": "rgb(169, 0, 98)",
+      "background": "rgb(255, 255, 255)",
+      "ratio": 7.334011342986327
+    },
+    {
+      "text": "Ver productos",
+      "foreground": "rgb(169, 0, 98)",
+      "background": "rgb(255, 255, 255)",
+      "ratio": 7.334011342986327
+    },
+    {
+      "text": "Ver productos",
+      "foreground": "rgb(169, 0, 98)",
+      "background": "rgb(255, 255, 255)",
+      "ratio": 7.334011342986327
+    },
+    {
+      "text": "Conjuntos Deportivos",
+      "foreground": "rgb(7, 19, 75)",
+      "background": "rgb(255, 255, 255)",
+      "ratio": 17.445003144449252
+    },
+    {
+      "text": "Remeras Personalizadas",
+      "foreground": "rgb(7, 19, 75)",
+      "background": "rgb(255, 255, 255)",
+      "ratio": 17.445003144449252
+    },
+    {
+      "text": "Botineros",
+      "foreground": "rgb(7, 19, 75)",
+      "background": "rgb(255, 255, 255)",
+      "ratio": 17.445003144449252
+    },
+    {
+      "text": "Banderas",
+      "foreground": "rgb(7, 19, 75)",
+      "background": "rgb(255, 255, 255)",
+      "ratio": 17.445003144449252
+    },
+    {
+      "text": "Indumentaria",
+      "foreground": "rgb(82, 97, 122)",
+      "background": "rgb(255, 255, 255)",
+      "ratio": 6.269267787397513
+    },
+    {
+      "text": "Indumentaria",
+      "foreground": "rgb(82, 97, 122)",
+      "background": "rgb(255, 255, 255)",
+      "ratio": 6.269267787397513
+    },
+    {
+      "text": "Merchandising",
+      "foreground": "rgb(82, 97, 122)",
+      "background": "rgb(255, 255, 255)",
+      "ratio": 6.269267787397513
+    },
+    {
+      "text": "Para clubes",
+      "foreground": "rgb(82, 97, 122)",
+      "background": "rgb(255, 255, 255)",
+      "ratio": 6.269267787397513
+    },
+    {
+      "text": "4 productos relacionados. Abrí una ficha para preparar tu consulta.",
+      "foreground": "rgb(53, 69, 96)",
+      "background": "rgb(255, 255, 255)",
+      "ratio": 9.67059563204189
+    }
+  ],
+  "targets": [
+    {
+      "name": "Ver productos para Clubes y Equipos",
+      "width": 343,
+      "height": 138.921875
+    },
+    {
+      "name": "Ver productos para Comercio",
+      "width": 343,
+      "height": 138.921875
+    },
+    {
+      "name": "Ver productos para Eventos",
+      "width": 343,
+      "height": 138.921875
+    },
+    {
+      "name": "Ver productos para Empresas",
+      "width": 343,
+      "height": 138.921875
+    },
+    {
+      "name": "Ver productos para Obras",
+      "width": 343,
+      "height": 138.921875
+    },
+    {
+      "name": "Cambiar perfil",
+      "width": 101.3125,
+      "height": 44
+    },
+    {
+      "name": "Ver ficha de Conjuntos Deportivos",
+      "width": 311,
+      "height": 104
+    },
+    {
+      "name": "Ver ficha de Remeras Personalizadas",
+      "width": 311,
+      "height": 104
+    },
+    {
+      "name": "Ver ficha de Botineros",
+      "width": 311,
+      "height": 104
+    },
+    {
+      "name": "Ver ficha de Banderas · Para clubes",
+      "width": 311,
+      "height": 104
+    },
+    {
+      "name": "Ver catálogo completo→",
+      "width": 311,
+      "height": 44
+    }
+  ],
+  "reducedMotion": true
+}

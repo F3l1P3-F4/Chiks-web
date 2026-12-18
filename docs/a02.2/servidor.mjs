@@ -23,7 +23,7 @@ function readData(filename){
  return context.exports;
 }
 const {catalogEntries,catalogEntryHref,catalogProductSlugs}=readData(path.join(root,'src/data/catalogEntries.ts'));
-const {catalogFamilies}=readData(path.join(root,'src/data/catalogNavigation.ts'));
+const {catalogFamilies,catalogFamilyDescriptions}=readData(path.join(root,'src/data/catalogNavigation.ts'));
 const {indumentariaGroups,indumentariaGroupHref}=readData(path.join(root,'src/data/indumentariaGroups.ts'));
 const {visualAssets}=readData(path.join(root,'src/data/visualAssets.ts'));
 const covers={
@@ -33,7 +33,7 @@ const covers={
 };
 const categories=catalogFamilies.map(category=>{
  const page=readFileSync(path.join(root,'src/app/productos',category.slug,'page.tsx'),'utf8');
- const description=page.match(/<CatalogIntro\b[^>]*>([\s\S]*?)<\/CatalogIntro>/)?.[1].replace(/\s+/g,' ').trim()??'';
+ const description=catalogFamilyDescriptions?.[category.slug]??page.match(/<CatalogIntro\b[^>]*>([\s\S]*?)<\/CatalogIntro>/)?.[1].replace(/\s+/g,' ').trim()??'';
  const order=[...page.matchAll(/catalogEntries\[['"]([^'"]+)['"]\]/g)].map(m=>m[1]);
  const ids=catalogProductSlugs.filter(id=>catalogEntries[id].categorySlug===category.slug);
  const ordered=[...new Set([...order.filter(id=>ids.includes(id)),...ids])];

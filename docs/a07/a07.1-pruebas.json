@@ -1,0 +1,903 @@
+{
+  "views": [
+    {
+      "width": 320,
+      "contentWidth": 305,
+      "h1": {
+        "text": "TRABAJOS REALIZADOS",
+        "box": {
+          "x": 16,
+          "y": 185,
+          "width": 273,
+          "height": 81.375,
+          "bottom": 266.375
+        },
+        "font": "Inter, \"Inter Fallback\"",
+        "fontSize": "30px",
+        "color": "rgb(255, 255, 255)",
+        "lineHeight": "31.2px"
+      },
+      "grid": {
+        "box": {
+          "x": 16,
+          "y": 414.375,
+          "width": 273,
+          "height": 519,
+          "bottom": 933.375
+        },
+        "columns": "273px",
+        "gap": "16px"
+      },
+      "images": [
+        {
+          "alt": "Remeras con estampados personalizados",
+          "src": "/_next/static/media/indumentaria-corporativa.03vcim0q9hwvv.webp",
+          "loaded": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 790,
+          "box": {
+            "x": 18,
+            "y": 416.375,
+            "width": 269,
+            "height": 87,
+            "bottom": 503.375
+          },
+          "frame": {
+            "x": 16,
+            "y": 414.375,
+            "width": 273,
+            "height": 91,
+            "bottom": 505.375
+          },
+          "fit": "cover",
+          "position": "50% 60%",
+          "visibleWidthFraction": 1,
+          "visibleHeightFraction": 0.7369064985177168
+        },
+        {
+          "alt": "Gráfica aplicada a una vidriera comercial",
+          "src": "/_next/static/media/vidriera.0e335yi06ai4g.webp",
+          "loaded": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 1050,
+          "box": {
+            "x": 18,
+            "y": 523.375,
+            "width": 269,
+            "height": 87,
+            "bottom": 610.375
+          },
+          "frame": {
+            "x": 16,
+            "y": 521.375,
+            "width": 273,
+            "height": 91,
+            "bottom": 612.375
+          },
+          "fit": "cover",
+          "position": "50% 30%",
+          "visibleWidthFraction": 1,
+          "visibleHeightFraction": 0.4312267657992565
+        },
+        {
+          "alt": "Stand con paneles gráficos para un evento",
+          "src": "/_next/static/media/trabajo-03-stand.1mg-ncbd6lj5q.webp",
+          "loaded": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1350,
+          "box": {
+            "x": 18,
+            "y": 630.375,
+            "width": 269,
+            "height": 87,
+            "bottom": 717.375
+          },
+          "frame": {
+            "x": 16,
+            "y": 628.375,
+            "width": 273,
+            "height": 91,
+            "bottom": 719.375
+          },
+          "fit": "cover",
+          "position": "50% 60%",
+          "visibleWidthFraction": 1,
+          "visibleHeightFraction": 0.4312267657992565
+        },
+        {
+          "alt": "Vehículo con ploteo gráfico",
+          "src": "/_next/static/media/ploteo-vehicular.41m630z_r_bs3.webp",
+          "loaded": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 900,
+          "box": {
+            "x": 18,
+            "y": 737.375,
+            "width": 269,
+            "height": 87,
+            "bottom": 824.375
+          },
+          "frame": {
+            "x": 16,
+            "y": 735.375,
+            "width": 273,
+            "height": 91,
+            "bottom": 826.375
+          },
+          "fit": "cover",
+          "position": "50% 50%",
+          "visibleWidthFraction": 1,
+          "visibleHeightFraction": 0.5749690210656753
+        },
+        {
+          "alt": "Taza y cintas de merchandising deportivo",
+          "src": "/_next/static/media/merchandising.33y-3w4b1cf-5.webp",
+          "loaded": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 1050,
+          "box": {
+            "x": 18,
+            "y": 844.375,
+            "width": 269,
+            "height": 87,
+            "bottom": 931.375
+          },
+          "frame": {
+            "x": 16,
+            "y": 842.375,
+            "width": 273,
+            "height": 91,
+            "bottom": 933.375
+          },
+          "fit": "cover",
+          "position": "50% 25%",
+          "visibleWidthFraction": 1,
+          "visibleHeightFraction": 0.4312267657992565
+        }
+      ],
+      "visibleCaptions": 0,
+      "imageLinks": 0,
+      "cta": {
+        "text": "Consultar en Contacto→",
+        "href": "/contacto",
+        "box": {
+          "x": 16,
+          "y": 973.375,
+          "width": 273,
+          "height": 66,
+          "bottom": 1039.375
+        }
+      },
+      "overflow": false,
+      "mainText": "Inicio\n/\nTrabajos realizados\nTRABAJOS REALIZADOS\n\nUna selección de trabajos de indumentaria, gráfica y merchandising.\n\nCONSULTAR EN CONTACTO\n→"
+    },
+    {
+      "width": 390,
+      "contentWidth": 375,
+      "h1": {
+        "text": "TRABAJOS REALIZADOS",
+        "box": {
+          "x": 16,
+          "y": 185,
+          "width": 343,
+          "height": 81.375,
+          "bottom": 266.375
+        },
+        "font": "Inter, \"Inter Fallback\"",
+        "fontSize": "30px",
+        "color": "rgb(255, 255, 255)",
+        "lineHeight": "31.2px"
+      },
+      "grid": {
+        "box": {
+          "x": 16,
+          "y": 414.375,
+          "width": 343,
+          "height": 635.640625,
+          "bottom": 1050.015625
+        },
+        "columns": "343px",
+        "gap": "16px"
+      },
+      "images": [
+        {
+          "alt": "Remeras con estampados personalizados",
+          "src": "/_next/static/media/indumentaria-corporativa.03vcim0q9hwvv.webp",
+          "loaded": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 790,
+          "box": {
+            "x": 18,
+            "y": 416.375,
+            "width": 339,
+            "height": 110.328125,
+            "bottom": 526.703125
+          },
+          "frame": {
+            "x": 16,
+            "y": 414.375,
+            "width": 343,
+            "height": 114.328125,
+            "bottom": 528.703125
+          },
+          "fit": "cover",
+          "position": "50% 60%",
+          "visibleWidthFraction": 1,
+          "visibleHeightFraction": 0.7415355102498039
+        },
+        {
+          "alt": "Gráfica aplicada a una vidriera comercial",
+          "src": "/_next/static/media/vidriera.0e335yi06ai4g.webp",
+          "loaded": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 1050,
+          "box": {
+            "x": 18,
+            "y": 546.703125,
+            "width": 339,
+            "height": 110.328125,
+            "bottom": 657.03125
+          },
+          "frame": {
+            "x": 16,
+            "y": 544.703125,
+            "width": 343,
+            "height": 114.328125,
+            "bottom": 659.03125
+          },
+          "fit": "cover",
+          "position": "50% 30%",
+          "visibleWidthFraction": 1,
+          "visibleHeightFraction": 0.43393559488692235
+        },
+        {
+          "alt": "Stand con paneles gráficos para un evento",
+          "src": "/_next/static/media/trabajo-03-stand.1mg-ncbd6lj5q.webp",
+          "loaded": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1350,
+          "box": {
+            "x": 18,
+            "y": 677.03125,
+            "width": 339,
+            "height": 110.328125,
+            "bottom": 787.359375
+          },
+          "frame": {
+            "x": 16,
+            "y": 675.03125,
+            "width": 343,
+            "height": 114.328125,
+            "bottom": 789.359375
+          },
+          "fit": "cover",
+          "position": "50% 60%",
+          "visibleWidthFraction": 1,
+          "visibleHeightFraction": 0.4339355948869223
+        },
+        {
+          "alt": "Vehículo con ploteo gráfico",
+          "src": "/_next/static/media/ploteo-vehicular.41m630z_r_bs3.webp",
+          "loaded": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 900,
+          "box": {
+            "x": 18,
+            "y": 807.359375,
+            "width": 339,
+            "height": 110.328125,
+            "bottom": 917.6875
+          },
+          "frame": {
+            "x": 16,
+            "y": 805.359375,
+            "width": 343,
+            "height": 114.328125,
+            "bottom": 919.6875
+          },
+          "fit": "cover",
+          "position": "50% 50%",
+          "visibleWidthFraction": 1,
+          "visibleHeightFraction": 0.5785807931825631
+        },
+        {
+          "alt": "Taza y cintas de merchandising deportivo",
+          "src": "/_next/static/media/merchandising.33y-3w4b1cf-5.webp",
+          "loaded": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 1050,
+          "box": {
+            "x": 18,
+            "y": 937.6875,
+            "width": 339,
+            "height": 110.328125,
+            "bottom": 1048.015625
+          },
+          "frame": {
+            "x": 16,
+            "y": 935.6875,
+            "width": 343,
+            "height": 114.328125,
+            "bottom": 1050.015625
+          },
+          "fit": "cover",
+          "position": "50% 25%",
+          "visibleWidthFraction": 1,
+          "visibleHeightFraction": 0.43393559488692235
+        }
+      ],
+      "visibleCaptions": 0,
+      "imageLinks": 0,
+      "cta": {
+        "text": "Consultar en Contacto→",
+        "href": "/contacto",
+        "box": {
+          "x": 16,
+          "y": 1090.015625,
+          "width": 294.515625,
+          "height": 50,
+          "bottom": 1140.015625
+        }
+      },
+      "overflow": false,
+      "mainText": "Inicio\n/\nTrabajos realizados\nTRABAJOS REALIZADOS\n\nUna selección de trabajos de indumentaria, gráfica y merchandising.\n\nCONSULTAR EN CONTACTO\n→"
+    },
+    {
+      "width": 768,
+      "contentWidth": 753,
+      "h1": {
+        "text": "TRABAJOS REALIZADOS",
+        "box": {
+          "x": 16,
+          "y": 193,
+          "width": 721,
+          "height": 59.734375,
+          "bottom": 252.734375
+        },
+        "font": "Inter, \"Inter Fallback\"",
+        "fontSize": "39.168px",
+        "color": "rgb(255, 255, 255)",
+        "lineHeight": "40.7347px"
+      },
+      "grid": {
+        "box": {
+          "x": 16,
+          "y": 344.734375,
+          "width": 721,
+          "height": 169.09375,
+          "bottom": 513.828125
+        },
+        "columns": "229.656px 229.672px 229.672px",
+        "gap": "16px"
+      },
+      "images": [
+        {
+          "alt": "Remeras con estampados personalizados",
+          "src": "/_next/static/media/indumentaria-corporativa.03vcim0q9hwvv.webp",
+          "loaded": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 790,
+          "box": {
+            "x": 18,
+            "y": 346.734375,
+            "width": 225.65625,
+            "height": 72.546875,
+            "bottom": 419.28125
+          },
+          "frame": {
+            "x": 16,
+            "y": 344.734375,
+            "width": 229.65625,
+            "height": 76.546875,
+            "bottom": 421.28125
+          },
+          "fit": "cover",
+          "position": "50% 60%",
+          "visibleWidthFraction": 1,
+          "visibleHeightFraction": 0.7325153954973102
+        },
+        {
+          "alt": "Gráfica aplicada a una vidriera comercial",
+          "src": "/_next/static/media/vidriera.0e335yi06ai4g.webp",
+          "loaded": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 1050,
+          "box": {
+            "x": 263.65625,
+            "y": 346.734375,
+            "width": 225.671875,
+            "height": 72.546875,
+            "bottom": 419.28125
+          },
+          "frame": {
+            "x": 261.65625,
+            "y": 344.734375,
+            "width": 229.671875,
+            "height": 76.546875,
+            "bottom": 421.28125
+          },
+          "fit": "cover",
+          "position": "50% 30%",
+          "visibleWidthFraction": 1,
+          "visibleHeightFraction": 0.4286274781324286
+        },
+        {
+          "alt": "Stand con paneles gráficos para un evento",
+          "src": "/_next/static/media/trabajo-03-stand.1mg-ncbd6lj5q.webp",
+          "loaded": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1350,
+          "box": {
+            "x": 509.328125,
+            "y": 346.734375,
+            "width": 225.671875,
+            "height": 72.546875,
+            "bottom": 419.28125
+          },
+          "frame": {
+            "x": 507.328125,
+            "y": 344.734375,
+            "width": 229.671875,
+            "height": 76.546875,
+            "bottom": 421.28125
+          },
+          "fit": "cover",
+          "position": "50% 60%",
+          "visibleWidthFraction": 1,
+          "visibleHeightFraction": 0.42862747813242863
+        },
+        {
+          "alt": "Vehículo con ploteo gráfico",
+          "src": "/_next/static/media/ploteo-vehicular.41m630z_r_bs3.webp",
+          "loaded": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 900,
+          "box": {
+            "x": 18,
+            "y": 439.28125,
+            "width": 225.65625,
+            "height": 72.546875,
+            "bottom": 511.828125
+          },
+          "frame": {
+            "x": 16,
+            "y": 437.28125,
+            "width": 229.65625,
+            "height": 76.546875,
+            "bottom": 513.828125
+          },
+          "fit": "cover",
+          "position": "50% 50%",
+          "visibleWidthFraction": 1.0000000000000002,
+          "visibleHeightFraction": 0.5715428764867901
+        },
+        {
+          "alt": "Taza y cintas de merchandising deportivo",
+          "src": "/_next/static/media/merchandising.33y-3w4b1cf-5.webp",
+          "loaded": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 1050,
+          "box": {
+            "x": 263.65625,
+            "y": 439.28125,
+            "width": 225.671875,
+            "height": 72.546875,
+            "bottom": 511.828125
+          },
+          "frame": {
+            "x": 261.65625,
+            "y": 437.28125,
+            "width": 229.671875,
+            "height": 76.546875,
+            "bottom": 513.828125
+          },
+          "fit": "cover",
+          "position": "50% 25%",
+          "visibleWidthFraction": 1,
+          "visibleHeightFraction": 0.4286274781324286
+        }
+      ],
+      "visibleCaptions": 0,
+      "imageLinks": 0,
+      "cta": {
+        "text": "Consultar en Contacto→",
+        "href": "/contacto",
+        "box": {
+          "x": 16,
+          "y": 553.828125,
+          "width": 294.515625,
+          "height": 50,
+          "bottom": 603.828125
+        }
+      },
+      "overflow": false,
+      "mainText": "Inicio\n/\nTrabajos realizados\nTRABAJOS REALIZADOS\n\nUna selección de trabajos de indumentaria, gráfica y merchandising.\n\nCONSULTAR EN CONTACTO\n→"
+    },
+    {
+      "width": 1024,
+      "contentWidth": 1009,
+      "h1": {
+        "text": "TRABAJOS REALIZADOS",
+        "box": {
+          "x": 32,
+          "y": 193,
+          "width": 945,
+          "height": 73.296875,
+          "bottom": 266.296875
+        },
+        "font": "Inter, \"Inter Fallback\"",
+        "fontSize": "52.224px",
+        "color": "rgb(255, 255, 255)",
+        "lineHeight": "54.313px"
+      },
+      "grid": {
+        "box": {
+          "x": 32,
+          "y": 358.296875,
+          "width": 945,
+          "height": 218.875,
+          "bottom": 577.171875
+        },
+        "columns": "304.328px 304.328px 304.344px",
+        "gap": "16px"
+      },
+      "images": [
+        {
+          "alt": "Remeras con estampados personalizados",
+          "src": "/_next/static/media/indumentaria-corporativa.03vcim0q9hwvv.webp",
+          "loaded": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 790,
+          "box": {
+            "x": 34,
+            "y": 360.296875,
+            "width": 300.328125,
+            "height": 97.4375,
+            "bottom": 457.734375
+          },
+          "frame": {
+            "x": 32,
+            "y": 358.296875,
+            "width": 304.328125,
+            "height": 101.4375,
+            "bottom": 459.734375
+          },
+          "fit": "cover",
+          "position": "50% 60%",
+          "visibleWidthFraction": 1,
+          "visibleHeightFraction": 0.739223120281812
+        },
+        {
+          "alt": "Gráfica aplicada a una vidriera comercial",
+          "src": "/_next/static/media/vidriera.0e335yi06ai4g.webp",
+          "loaded": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 1050,
+          "box": {
+            "x": 354.328125,
+            "y": 360.296875,
+            "width": 300.328125,
+            "height": 97.4375,
+            "bottom": 457.734375
+          },
+          "frame": {
+            "x": 352.328125,
+            "y": 358.296875,
+            "width": 304.328125,
+            "height": 101.4375,
+            "bottom": 459.734375
+          },
+          "fit": "cover",
+          "position": "50% 30%",
+          "visibleWidthFraction": 1,
+          "visibleHeightFraction": 0.4325824185352826
+        },
+        {
+          "alt": "Stand con paneles gráficos para un evento",
+          "src": "/_next/static/media/trabajo-03-stand.1mg-ncbd6lj5q.webp",
+          "loaded": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1350,
+          "box": {
+            "x": 674.65625,
+            "y": 360.296875,
+            "width": 300.34375,
+            "height": 97.4375,
+            "bottom": 457.734375
+          },
+          "frame": {
+            "x": 672.65625,
+            "y": 358.296875,
+            "width": 304.34375,
+            "height": 101.4375,
+            "bottom": 459.734375
+          },
+          "fit": "cover",
+          "position": "50% 60%",
+          "visibleWidthFraction": 1,
+          "visibleHeightFraction": 0.4325599139874449
+        },
+        {
+          "alt": "Vehículo con ploteo gráfico",
+          "src": "/_next/static/media/ploteo-vehicular.41m630z_r_bs3.webp",
+          "loaded": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 900,
+          "box": {
+            "x": 34,
+            "y": 477.734375,
+            "width": 300.328125,
+            "height": 97.4375,
+            "bottom": 575.171875
+          },
+          "frame": {
+            "x": 32,
+            "y": 475.734375,
+            "width": 304.328125,
+            "height": 101.4375,
+            "bottom": 577.171875
+          },
+          "fit": "cover",
+          "position": "50% 50%",
+          "visibleWidthFraction": 1,
+          "visibleHeightFraction": 0.5767765580470435
+        },
+        {
+          "alt": "Taza y cintas de merchandising deportivo",
+          "src": "/_next/static/media/merchandising.33y-3w4b1cf-5.webp",
+          "loaded": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 1050,
+          "box": {
+            "x": 354.328125,
+            "y": 477.734375,
+            "width": 300.328125,
+            "height": 97.4375,
+            "bottom": 575.171875
+          },
+          "frame": {
+            "x": 352.328125,
+            "y": 475.734375,
+            "width": 304.328125,
+            "height": 101.4375,
+            "bottom": 577.171875
+          },
+          "fit": "cover",
+          "position": "50% 25%",
+          "visibleWidthFraction": 1,
+          "visibleHeightFraction": 0.4325824185352826
+        }
+      ],
+      "visibleCaptions": 0,
+      "imageLinks": 0,
+      "cta": {
+        "text": "Consultar en Contacto→",
+        "href": "/contacto",
+        "box": {
+          "x": 32,
+          "y": 617.171875,
+          "width": 294.515625,
+          "height": 50,
+          "bottom": 667.171875
+        }
+      },
+      "overflow": false,
+      "mainText": "Inicio\n/\nTrabajos realizados\nTRABAJOS REALIZADOS\n\nUna selección de trabajos de indumentaria, gráfica y merchandising.\n\nCONSULTAR EN CONTACTO\n→"
+    },
+    {
+      "width": 1440,
+      "contentWidth": 1440,
+      "h1": {
+        "text": "TRABAJOS REALIZADOS",
+        "box": {
+          "x": 112,
+          "y": 193,
+          "width": 1216,
+          "height": 89.71875,
+          "bottom": 282.71875
+        },
+        "font": "Inter, \"Inter Fallback\"",
+        "fontSize": "68px",
+        "color": "rgb(255, 255, 255)",
+        "lineHeight": "70.72px"
+      },
+      "grid": {
+        "box": {
+          "x": 112,
+          "y": 374.71875,
+          "width": 1216,
+          "height": 76.796875,
+          "bottom": 451.515625
+        },
+        "columns": "230.391px 230.406px 230.391px 230.406px 230.391px",
+        "gap": "16px"
+      },
+      "images": [
+        {
+          "alt": "Remeras con estampados personalizados",
+          "src": "/_next/static/media/indumentaria-corporativa.03vcim0q9hwvv.webp",
+          "loaded": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 790,
+          "box": {
+            "x": 114,
+            "y": 376.71875,
+            "width": 226.390625,
+            "height": 72.796875,
+            "bottom": 449.515625
+          },
+          "frame": {
+            "x": 112,
+            "y": 374.71875,
+            "width": 230.390625,
+            "height": 76.796875,
+            "bottom": 451.515625
+          },
+          "fit": "cover",
+          "position": "50% 60%",
+          "visibleWidthFraction": 0.9999999999999999,
+          "visibleHeightFraction": 0.7326553273500367
+        },
+        {
+          "alt": "Gráfica aplicada a una vidriera comercial",
+          "src": "/_next/static/media/vidriera.0e335yi06ai4g.webp",
+          "loaded": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 1050,
+          "box": {
+            "x": 360.390625,
+            "y": 376.71875,
+            "width": 226.40625,
+            "height": 72.796875,
+            "bottom": 449.515625
+          },
+          "frame": {
+            "x": 358.390625,
+            "y": 374.71875,
+            "width": 230.40625,
+            "height": 76.796875,
+            "bottom": 451.515625
+          },
+          "fit": "cover",
+          "position": "50% 30%",
+          "visibleWidthFraction": 1,
+          "visibleHeightFraction": 0.4287094547964113
+        },
+        {
+          "alt": "Stand con paneles gráficos para un evento",
+          "src": "/_next/static/media/trabajo-03-stand.1mg-ncbd6lj5q.webp",
+          "loaded": true,
+          "naturalWidth": 1800,
+          "naturalHeight": 1350,
+          "box": {
+            "x": 606.796875,
+            "y": 376.71875,
+            "width": 226.390625,
+            "height": 72.796875,
+            "bottom": 449.515625
+          },
+          "frame": {
+            "x": 604.796875,
+            "y": 374.71875,
+            "width": 230.390625,
+            "height": 76.796875,
+            "bottom": 451.515625
+          },
+          "fit": "cover",
+          "position": "50% 60%",
+          "visibleWidthFraction": 0.9999999999999999,
+          "visibleHeightFraction": 0.4287390434122437
+        },
+        {
+          "alt": "Vehículo con ploteo gráfico",
+          "src": "/_next/static/media/ploteo-vehicular.41m630z_r_bs3.webp",
+          "loaded": true,
+          "naturalWidth": 1600,
+          "naturalHeight": 900,
+          "box": {
+            "x": 853.1875,
+            "y": 376.71875,
+            "width": 226.40625,
+            "height": 72.796875,
+            "bottom": 449.515625
+          },
+          "frame": {
+            "x": 851.1875,
+            "y": 374.71875,
+            "width": 230.40625,
+            "height": 76.796875,
+            "bottom": 451.515625
+          },
+          "fit": "cover",
+          "position": "50% 50%",
+          "visibleWidthFraction": 1,
+          "visibleHeightFraction": 0.571612606395215
+        },
+        {
+          "alt": "Taza y cintas de merchandising deportivo",
+          "src": "/_next/static/media/merchandising.33y-3w4b1cf-5.webp",
+          "loaded": true,
+          "naturalWidth": 1400,
+          "naturalHeight": 1050,
+          "box": {
+            "x": 1099.59375,
+            "y": 376.71875,
+            "width": 226.390625,
+            "height": 72.796875,
+            "bottom": 449.515625
+          },
+          "frame": {
+            "x": 1097.59375,
+            "y": 374.71875,
+            "width": 230.390625,
+            "height": 76.796875,
+            "bottom": 451.515625
+          },
+          "fit": "cover",
+          "position": "50% 25%",
+          "visibleWidthFraction": 1,
+          "visibleHeightFraction": 0.4287390434122437
+        }
+      ],
+      "visibleCaptions": 0,
+      "imageLinks": 0,
+      "cta": {
+        "text": "Consultar en Contacto→",
+        "href": "/contacto",
+        "box": {
+          "x": 112,
+          "y": 491.515625,
+          "width": 294.515625,
+          "height": 50,
+          "bottom": 541.515625
+        }
+      },
+      "overflow": false,
+      "mainText": "Inicio\n/\nTrabajos realizados\nTRABAJOS REALIZADOS\n\nUna selección de trabajos de indumentaria, gráfica y merchandising.\n\nCONSULTAR EN CONTACTO\n→"
+    }
+  ],
+  "console": [],
+  "exceptions": [],
+  "links": [
+    {
+      "width": 390,
+      "header": "correcto",
+      "mobileClosed": true
+    },
+    {
+      "width": 1440,
+      "header": "correcto",
+      "mobileClosed": null
+    }
+  ],
+  "keyboard": {
+    "mainFocusOrder": [
+      "Inicio",
+      "Consultar en Contacto→"
+    ],
+    "focusVisible": true
+  },
+  "contact": {
+    "url": "/contacto",
+    "text": "Inicio\n/\nContacto\nCONTACTO\n\nConsultas generales y presupuestos de productos: conocé cómo preparar cada consulta y el estado de los canales de contacto.\n\nCONSULTAS GENERALES\n\nPara hacer una pregunta o consultar por un proyecto que no encuentres en el catálogo, no necesitás seleccionar productos. Prepará tu pregunta y las referencias que quieras compartir. Los datos de contacto se publicarán una vez confirmados; actualmente no hay un canal directo habilitado desde esta página.\n\nTeléfono y WhatsApp\nPendiente de confirmación.\nCorreo electrónico\nPendiente de confirmación.\nUbicación y horarios\nPendiente de confirmación.\nRedes sociales\nPendiente de confirmación.\nPRESUPUESTOS DE PRODUCTOS\n\nPodés preparar una solicitud con varios productos del catálogo:\n\nAbrí cada ficha, indicá la cantidad y agregá observaciones si las necesitás. Pulsá «Agregar a mi consulta» para seguir eligiendo productos.\nEntrá a Mi consulta para revisar o modificar tu selección y completar Tus datos.\nPulsá «Revisar solicitud» y copiá el resumen completo. Prepararlo o copiarlo no envía la consulta.\nCuando se configure el número comercial, podrás abrir WhatsApp, revisar el mensaje y presionar Enviar desde esa aplicación. Abrir el chat no confirma el envío ni la recepción.\nElegir productos\nVer mi consulta\nLeer preguntas frecuentes",
+    "channels": [
+      {
+        "text": "Inicio",
+        "href": "/"
+      },
+      {
+        "text": "Elegir productos",
+        "href": "/productos"
+      },
+      {
+        "text": "Ver mi consulta",
+        "href": "/mi-consulta"
+      },
+      {
+        "text": "Leer preguntas frecuentes",
+        "href": "/faq"
+      }
+    ]
+  },
+  "completed": true
+}

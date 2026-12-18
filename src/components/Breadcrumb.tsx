@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { absoluteUrl } from '@/lib/siteUrl';
+import { resolveCatalogCategoryHref } from '@/lib/catalogLinks';
 
 interface BreadcrumbItem {
   label: string;
@@ -19,7 +20,7 @@ export default function Breadcrumb({ items, wrap = false, currentPath }: Breadcr
     '@type': 'BreadcrumbList',
     itemListElement: [{ label: 'Inicio', href: '/' }, ...items].map((item, index) => ({
       '@type': 'ListItem', position: index + 1, name: item.label,
-      item: absoluteUrl(item.href ?? currentPath),
+      item: absoluteUrl(item.href ? resolveCatalogCategoryHref(item.href) : currentPath),
     })),
   };
   return (
@@ -33,7 +34,7 @@ export default function Breadcrumb({ items, wrap = false, currentPath }: Breadcr
         <React.Fragment key={index}>
           <span aria-hidden="true">/</span>
           {item.href ? (
-            <Link href={item.href} className="inline-flex min-h-8 items-center hover:text-foreground transition-colors">
+            <Link href={resolveCatalogCategoryHref(item.href)} className="inline-flex min-h-8 items-center hover:text-foreground transition-colors">
               {item.label}
             </Link>
           ) : (

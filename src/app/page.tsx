@@ -1,4 +1,5 @@
 import { pageMetadata } from '@/lib/seo';
+import { catalogCategoryHref } from '@/lib/catalogLinks';
 import React from 'react';
 import Button from '@/components/Button';
 import SolutionCard from '@/components/SolutionCard';
@@ -7,6 +8,7 @@ import solutionStyles from '@/components/SolutionCard.module.css';
 import HeroWorkCarousel from '@/components/HeroWorkCarousel';
 import galleryStyles from '@/components/WorkGallery.module.css';
 import processStyles from './Process.module.css';
+import constructionReference from '../../public/images/soluciones/obra-en-construccion-referencia.webp';
 
 export const metadata = pageMetadata('/');
 
@@ -60,14 +62,14 @@ export default function Home() {
             title="Empresas"
             variant="empresas"
             items={['Indumentaria corporativa', 'Regalos empresariales', 'Gráfica para oficinas']}
-            itemHrefs={['/productos/ficha/empresarial', '/productos/ficha/regalos-empresariales', '/productos/grafica']}
+            itemHrefs={['/productos/ficha/empresarial', '/productos/ficha/regalos-empresariales', catalogCategoryHref('grafica')]}
             href="/soluciones/empresas"
           />
           <SolutionCard 
             title="Comercios"
             variant="comercios"
             items={['Ploteo de vidrieras', 'Marquesinas y cartelería', 'Decoración interior']}
-            itemHrefs={['/productos/ficha/vidrieras', '/productos/grafica#carteleria-servicios', '/productos/grafica']}
+            itemHrefs={['/productos/ficha/vidrieras', '/productos/grafica#carteleria-servicios', catalogCategoryHref('grafica')]}
             href="/soluciones/comercios"
           />
           <SolutionCard 
@@ -80,6 +82,7 @@ export default function Home() {
           <SolutionCard 
             title="Obras"
             variant="obras"
+            photo={{ src: constructionReference, alt: 'Edificio en construcción con una grúa. Fotografía de referencia.', position: '55% 50%', caption: 'Foto de referencia' }}
             items={['Frentes de obra en lona', 'Cartelería de seguridad', 'Señalética']}
             itemHrefs={['/productos/ficha/lonas', '/productos/grafica#carteleria-servicios', '/productos/grafica#carteleria-servicios']}
             href="/soluciones/obras"

@@ -1,3 +1,4 @@
+import { catalogFamilyDescriptions } from '@/data/catalogNavigation';
 import { pageMetadata } from '@/lib/seo';
 import React from 'react';
 import Breadcrumb from '@/components/Breadcrumb';
@@ -19,7 +20,7 @@ export default function GraficaPage() {
       ]} />
       
       <CatalogIntro title="Gráfica" context="GRÁFICA Y GRAN FORMATO" metadata="PRODUCCIÓN DIRECTA EN TALLER">
-          Impresión gráfica de gran formato, cartelería y señalética comercial con tecnología de plotter ecosolvente. Soluciones a medida para locales, vía pública, vehículos y eventos.
+        {catalogFamilyDescriptions.grafica}
       </CatalogIntro>
 
       <p className="text-sm text-gray-600 mb-8">Para preparar un presupuesto, abrí una ficha y agregá el producto a Mi consulta con la cantidad y las observaciones que necesites.</p>

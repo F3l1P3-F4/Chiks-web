@@ -1,0 +1,30 @@
+{
+  "checked": 177,
+  "changed": [
+    "src/app/trabajos-realizados/page.tsx",
+    "src/components/WorkGallery.tsx"
+  ],
+  "unexpected": [],
+  "photos": [
+    {
+      "file": "public/images/productos/indumentaria-corporativa.webp",
+      "unchanged": true
+    },
+    {
+      "file": "public/images/optimizadas/vidriera.webp",
+      "unchanged": true
+    },
+    {
+      "file": "public/images/trabajos/trabajo-03-stand.webp",
+      "unchanged": true
+    },
+    {
+      "file": "public/images/productos/ploteo-vehicular.webp",
+      "unchanged": true
+    },
+    {
+      "file": "public/images/optimizadas/merchandising.webp",
+      "unchanged": true
+    }
+  ]
+}

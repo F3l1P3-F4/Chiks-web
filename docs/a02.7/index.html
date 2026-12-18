@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow"><title>A02.7 · Comparación de imágenes</title>
+  <link rel="stylesheet" href="comparacion.css">
+  <script src="comparacion-datos.js" defer></script><script src="comparacion.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#comparacion">Ir a las comparaciones</a>
+  <main>
+    <header>
+      <a class="back" href="http://localhost:3000/productos">Abrir catálogo actual ↗</a>
+      <h1>Cuatro imágenes para revisar</h1>
+      <p>Las Chikas Design · Propuestas A02.7</p>
+    </header>
+    <aside class="notice">Las propuestas son imágenes ilustrativas generadas con IA. No son trabajos realizados por Las Chikas ni confirman modelos o disponibilidad. El catálogo actual permanece sin cambios.</aside>
+    <div class="toolbar">
+      <label for="size">Tamaño de miniatura</label>
+      <select id="size"><option value="auto">Según el ancho de pantalla</option><option value="88">Escritorio · 88 × 88 px</option><option value="80">Celular · 80 × 80 px</option><option value="68">Celular estrecho · 68 × 80 px</option></select>
+      <output id="frame-size" for="size" aria-live="polite"></output>
+    </div>
+    <div id="comparacion" tabindex="-1"></div>
+    <footer>Solo cuatro propuestas para aprobación. Los otros 19 productos cuentan con prompts y planificación, sin imágenes generadas.</footer>
+  </main>
+</body>
+</html>

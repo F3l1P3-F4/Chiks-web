@@ -1,0 +1,28 @@
+{
+  "before": {
+    "innerWidth": 320,
+    "clientWidth": 305,
+    "height": 2816,
+    "footerBottom": 2815.625,
+    "cards": [
+      154.5625,
+      154.5625,
+      154.5625,
+      154.5625,
+      154.5625
+    ]
+  },
+  "after": {
+    "innerWidth": 320,
+    "clientWidth": 320,
+    "height": 2689,
+    "footerBottom": 2688.8125,
+    "cards": [
+      135.71875,
+      135.71875,
+      135.71875,
+      135.71875,
+      135.71875
+    ]
+  }
+}

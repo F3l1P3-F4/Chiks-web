@@ -1,0 +1,12 @@
+{
+  "checked": 164,
+  "changed": [
+    "src/app/nosotros/page.tsx",
+    "src/app/page.tsx",
+    "src/components/Breadcrumb.tsx",
+    "src/components/CatalogMosaic.tsx",
+    "src/components/Header.tsx",
+    "src/data/solutionProfiles.ts"
+  ],
+  "unexpected": []
+}

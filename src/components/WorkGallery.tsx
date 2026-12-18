@@ -1,8 +1,11 @@
 import Image from 'next/image';
 import { trabajos } from '@/data/trabajos';
 import styles from './WorkGallery.module.css';
+import type { ReactNode } from 'react';
+import WorkMosaic from './WorkMosaic';
 
-export default function WorkGallery({ showTitle = true }: { showTitle?: boolean }) {
+export default function WorkGallery({ showTitle = true, variant = 'strip', intro }: { showTitle?: boolean; variant?: 'strip' | 'mosaic'; intro?: ReactNode }) {
+  if (variant === 'mosaic') return <WorkMosaic intro={intro} />;
   return (
     <>
       {showTitle && <h2 id="trabajos-title" className={styles.title}>Trabajos realizados</h2>}

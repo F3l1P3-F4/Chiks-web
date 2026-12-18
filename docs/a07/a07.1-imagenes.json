@@ -1,0 +1,74 @@
+[
+  {
+    "file": "public/images/productos/indumentaria-corporativa.webp",
+    "used": true,
+    "width": 1800,
+    "height": 790,
+    "bytes": 125308,
+    "sha256": "b0ae003ec44816596426941a61019d4fa13ef629ba6cec0881d2cd506f044a6e"
+  },
+  {
+    "file": "public/images/optimizadas/vidriera.webp",
+    "used": true,
+    "width": 1400,
+    "height": 1050,
+    "bytes": 198630,
+    "sha256": "cfb1e20086f0db50ef209e964b84f614a01997c2399d836479fb6dfab293255d"
+  },
+  {
+    "file": "public/images/trabajos/trabajo-03-stand.webp",
+    "used": true,
+    "width": 1800,
+    "height": 1350,
+    "bytes": 99608,
+    "sha256": "1549526e587b475124e192cc40d2afdfc667def54b3210f0fa0e8b4d9103d899"
+  },
+  {
+    "file": "public/images/productos/ploteo-vehicular.webp",
+    "used": true,
+    "width": 1600,
+    "height": 900,
+    "bytes": 155270,
+    "sha256": "a0c9667ba48cd5928e7566cf6329b2fb663d62ecd126547c4f2a9bdb20355e48"
+  },
+  {
+    "file": "public/images/optimizadas/merchandising.webp",
+    "used": true,
+    "width": 1400,
+    "height": 1050,
+    "bytes": 219020,
+    "sha256": "84735a79b454364fda951a5e89f3899ba37bf92fbf64f0d1a9010539f40a5d29"
+  },
+  {
+    "file": "public/images/trabajos/trabajo-01-textil.webp",
+    "used": false,
+    "width": 1800,
+    "height": 790,
+    "bytes": 125308,
+    "sha256": "b0ae003ec44816596426941a61019d4fa13ef629ba6cec0881d2cd506f044a6e"
+  },
+  {
+    "file": "public/images/trabajos/trabajo-02-vidriera.webp",
+    "used": false,
+    "width": 1800,
+    "height": 1350,
+    "bytes": 293582,
+    "sha256": "9e757c1f9d1f9ca6366623ba07d596ed29dc1fa7d24663f50f0dec5cd31507f1"
+  },
+  {
+    "file": "public/images/trabajos/trabajo-04-vehiculo.webp",
+    "used": false,
+    "width": 1600,
+    "height": 900,
+    "bytes": 155270,
+    "sha256": "a0c9667ba48cd5928e7566cf6329b2fb663d62ecd126547c4f2a9bdb20355e48"
+  },
+  {
+    "file": "public/images/trabajos/trabajo-05-merchandising.webp",
+    "used": false,
+    "width": 1800,
+    "height": 1350,
+    "bytes": 328314,
+    "sha256": "f0803ff0c55623c7d796ca37079ece41891c00b5450d48891230594c6b6f64a1"
+  }
+]

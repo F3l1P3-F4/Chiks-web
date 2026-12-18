@@ -1,6 +1,7 @@
 import { visualAssets } from './visualAssets';
 import { catalogEntryHref } from './catalogEntries';
 import { indumentariaGroupHref } from './indumentariaGroups';
+import { catalogCategoryHref } from '@/lib/catalogLinks';
 
 export const PROFILE_PHOTOS = {
   clubes: { src: visualAssets.clubes, alt: 'Equipo con indumentaria deportiva personalizada', position: '50% 45%' },
@@ -41,30 +42,30 @@ export const solutionProfiles = {
     title: "Clubes y Equipos",
     items: ['Indumentaria deportiva', 'Banderas y estandartes', 'Bolsos botineros', 'Merchandising para hinchas'],
     photo: PROFILE_PHOTOS.clubes,
-    catalogHref: "/productos/indumentaria",
+    catalogHref: catalogCategoryHref('indumentaria'),
   },
   "empresas": {
     title: "Empresas",
     items: ['Indumentaria corporativa', 'Regalos empresariales', 'Gráfica para oficinas', 'Kits de bienvenida'],
     photo: PROFILE_PHOTOS.empresas,
-    catalogHref: "/productos/indumentaria",
+    catalogHref: catalogCategoryHref('indumentaria'),
   },
   "comercios": {
     title: "Comercios",
     items: ['Ploteo de vidrieras', 'Marquesinas y cartelería', 'Decoración interior', 'Uniformes para staff'],
     photo: PROFILE_PHOTOS.comercios,
-    catalogHref: "/productos/grafica",
+    catalogHref: catalogCategoryHref('grafica'),
   },
   "eventos": {
     title: "Eventos",
     items: ['Banners y fly banners', 'Armado de stands', 'Acreditaciones y pulseras', 'Souvenirs'],
     photo: PROFILE_PHOTOS.eventos,
-    catalogHref: "/productos/grafica",
+    catalogHref: catalogCategoryHref('grafica'),
   },
   "obras": {
     title: "Obras",
     items: ['Frentes de obra en lona', 'Cartelería de seguridad', 'Mallas microperforadas'],
     photo: PROFILE_PHOTOS.obras,
-    catalogHref: "/productos/grafica",
+    catalogHref: catalogCategoryHref('grafica'),
   },
 };

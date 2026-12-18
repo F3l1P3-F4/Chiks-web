@@ -1,0 +1,65 @@
+[
+  {
+    "SITE_URL": "(valor predeterminado)",
+    "cases": [
+      {
+        "path": "/",
+        "url": "https://f3l1p3-f4.github.io/Chiks-web/"
+      },
+      {
+        "path": "/productos",
+        "url": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+      },
+      {
+        "path": "/productos?categoria=grafica",
+        "url": "https://f3l1p3-f4.github.io/Chiks-web/productos?categoria=grafica"
+      },
+      {
+        "path": "/productos/indumentaria/remeras-personalizadas",
+        "url": "https://f3l1p3-f4.github.io/Chiks-web/productos/indumentaria/remeras-personalizadas"
+      }
+    ]
+  },
+  {
+    "SITE_URL": "https://example.invalid/",
+    "cases": [
+      {
+        "path": "/",
+        "url": "https://example.invalid/"
+      },
+      {
+        "path": "/productos",
+        "url": "https://example.invalid/productos"
+      },
+      {
+        "path": "/productos?categoria=grafica",
+        "url": "https://example.invalid/productos?categoria=grafica"
+      },
+      {
+        "path": "/productos/indumentaria/remeras-personalizadas",
+        "url": "https://example.invalid/productos/indumentaria/remeras-personalizadas"
+      }
+    ]
+  },
+  {
+    "SITE_URL": "https://example.invalid/Chiks-web/",
+    "cases": [
+      {
+        "path": "/",
+        "url": "https://example.invalid/Chiks-web/"
+      },
+      {
+        "path": "/productos",
+        "url": "https://example.invalid/Chiks-web/productos"
+      },
+      {
+        "path": "/productos?categoria=grafica",
+        "url": "https://example.invalid/Chiks-web/productos?categoria=grafica"
+      },
+      {
+        "path": "/productos/indumentaria/remeras-personalizadas",
+        "url": "https://example.invalid/Chiks-web/productos/indumentaria/remeras-personalizadas"
+      }
+    ]
+  }
+]

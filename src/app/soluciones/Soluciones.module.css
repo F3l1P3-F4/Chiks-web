@@ -1,0 +1,13 @@
+.page {
+  padding: 28px 20px 48px;
+  background-image: radial-gradient(ellipse 65% 42% at 100% 0, rgb(76 195 255 / 16%), transparent 78%);
+}
+
+.content { width: 100%; max-width: 1360px; margin-inline: auto; }
+.intro { padding-block: 12px 28px; }
+.label { margin-bottom: 12px; color: #b8f0ff; font-size: 12px; font-weight: 750; letter-spacing: .12em; }
+.page .heading { max-width: 24ch; margin-bottom: 18px; font-size: clamp(2.125rem, 4.2vw, 3.75rem); line-height: 1.08; letter-spacing: -.03em; text-transform: none; overflow-wrap: normal; text-wrap: balance; }
+.intro > p:last-child { max-width: 65ch; color: #dce9fb; font-size: clamp(16px, 1.4vw, 19px); line-height: 1.5; }
+
+@media (min-width: 768px) { .page { padding: 32px 32px 56px; } }
+@media (max-width: 639px) { .page { padding: 20px 16px 32px; } .intro { padding-block: 8px 24px; } }

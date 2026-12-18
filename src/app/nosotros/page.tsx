@@ -1,4 +1,5 @@
 import { pageMetadata } from '@/lib/seo';
+import { catalogCategoryHref } from '@/lib/catalogLinks';
 ﻿import React from 'react';
 import Breadcrumb from '@/components/Breadcrumb';
 import Link from 'next/link';
@@ -21,9 +22,9 @@ export default function Page() {
         <h2 id="servicios-title" className="text-2xl md:text-3xl mb-8">Qué hacemos</h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {[
-            { title: 'Indumentaria', text: 'Prendas personalizadas para clubes, equipos, empresas y proyectos independientes.', href: '/productos/indumentaria' },
-            { title: 'Gráfica', text: 'Impresión, cartelería y ploteos para comercios, vehículos, eventos y obras.', href: '/productos/grafica' },
-            { title: 'Merchandising', text: 'Artículos y accesorios personalizados, como gorras, tazas y banderas.', href: '/productos/merchandising' },
+            { title: 'Indumentaria', text: 'Prendas personalizadas para clubes, equipos, empresas y proyectos independientes.', href: catalogCategoryHref('indumentaria') },
+            { title: 'Gráfica', text: 'Impresión, cartelería y ploteos para comercios, vehículos, eventos y obras.', href: catalogCategoryHref('grafica') },
+            { title: 'Merchandising', text: 'Artículos y accesorios personalizados, como gorras, tazas y banderas.', href: catalogCategoryHref('merchandising') },
           ].map((service) => (
             <article key={service.href} className="internal-surface min-w-0 border border-divider p-6 flex flex-col">
               <h3 className="text-xl mb-4 break-words">{service.title}</h3>

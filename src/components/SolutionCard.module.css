@@ -5,6 +5,128 @@
   gap: 24px;
 }
 
+/* A06.1: variante exclusiva del selector de /soluciones. */
+.selectorCard {
+  display: flex;
+  min-width: 0;
+  height: 100%;
+  flex-direction: column;
+  overflow: hidden;
+  border: 2px solid transparent;
+  border-radius: 16px;
+  background: #fff;
+  color: #07134b;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 160ms ease-out;
+}
+
+.selectorCard:hover,
+.selectorCard[aria-pressed='true'] {
+  border-color: #ed0084;
+}
+
+.selectorMedia {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 8 / 5;
+  overflow: hidden;
+  background: #eaf0f7;
+}
+
+.selectorMedia img { object-fit: cover; }
+
+.selectionCheck {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: grid;
+  width: 28px;
+  height: 28px;
+  place-items: center;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  color: #fff;
+  background: #ba0068;
+}
+
+.selectionCheck svg { width: 18px; height: 18px; }
+
+.selectorCopy {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px 18px 18px;
+}
+
+.selectorTitle {
+  min-height: 2.4em;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+.selectorDescription {
+  margin-bottom: 8px;
+  color: #354560;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.selectorAction {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: auto;
+  color: #a90062;
+  font-size: 14px;
+  font-weight: 750;
+  line-height: 1.4;
+}
+
+.compactArrow { display: none; }
+
+@media (max-width: 639px) {
+  .selectorCard {
+    display: grid;
+    grid-template-columns: 80px minmax(0, 1fr) 18px;
+    gap: 12px;
+    padding: 10px;
+    align-items: center;
+  }
+  .selectorMedia {
+    align-self: stretch;
+    min-height: 104px;
+    height: 100%;
+    aspect-ratio: auto;
+    border-radius: 8px;
+  }
+  .selectionCheck { top: 5px; right: 5px; width: 23px; height: 23px; }
+  .selectionCheck svg { width: 15px; height: 15px; }
+  .selectorCopy { gap: 6px; padding: 4px 0; }
+  .selectorTitle { min-height: 0; font-size: 18px; text-wrap: pretty; }
+  .selectorDescription { margin-bottom: 0; font-size: 13px; line-height: 1.45; }
+  .selectorAction { font-size: 12px; }
+  .selectorAction svg { display: none; }
+  .compactArrow { display: block; width: 18px; height: 18px; color: #a90062; }
+}
+
+@media (max-width: 359px) {
+  .selectorCard { grid-template-columns: 66px minmax(0, 1fr) 16px; gap: 9px; padding: 9px; }
+  .selectorTitle { font-size: 17px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .selectorCard { transition: none; }
+}
+
 .clubes { --outline: #00daf5; }
 .empresas { --outline: #ff008c; }
 .comercios { --outline: #ffe600; }

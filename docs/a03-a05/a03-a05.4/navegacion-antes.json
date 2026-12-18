@@ -1,0 +1,5 @@
+{
+  "url": "http://localhost:3000/productos?categoria=merchandising",
+  "category": "indumentaria",
+  "failure": "Error: Timeout: location.pathname==='/productos'&&new URLSearchParams(location.search).get('categoria')==='merchandising'&&document.querySelector('[data-active-category]')?.dataset.activeCategory==='merchandising'"
+}

@@ -6,11 +6,12 @@ import { usePathname } from 'next/navigation';
 import { visualAssets } from '@/data/visualAssets';
 import styles from './Header.module.css';
 import ConsultationIndicator from './ConsultationIndicator';
+import { catalogCategoryHref } from '@/lib/catalogLinks';
 
 const PRODUCT_LINKS = [
-  { href: '/productos/indumentaria', label: 'Indumentaria' },
-  { href: '/productos/merchandising', label: 'Merchandising' },
-  { href: '/productos/grafica', label: 'Gráfica' },
+  { href: catalogCategoryHref('indumentaria'), label: 'Indumentaria' },
+  { href: catalogCategoryHref('merchandising'), label: 'Merchandising' },
+  { href: catalogCategoryHref('grafica'), label: 'Gráfica' },
 ];
 
 export default function Header() {

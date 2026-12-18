@@ -1,0 +1,8 @@
+{
+  "checked": 164,
+  "changed": [
+    "src/components/CatalogMosaic.module.css",
+    "src/components/CatalogMosaic.tsx",
+    "src/data/catalogMosaic.ts"
+  ]
+}

@@ -1,0 +1,496 @@
+{
+  "before": true,
+  "views": [
+    {
+      "width": 390,
+      "category": "indumentaria",
+      "overflow": false,
+      "missingText": false,
+      "products": [
+        {
+          "id": "remeras-personalizadas",
+          "title": "Remeras Personalizadas",
+          "href": "/productos/indumentaria/remeras-personalizadas",
+          "src": "http://localhost:3000/_next/static/media/indumentaria-corporativa.03vcim0q9hwvv.webp",
+          "loaded": true,
+          "alt": "Remeras con estampados corporativos",
+          "fit": "cover",
+          "transform": "none",
+          "ratio": 2.278481012658228
+        },
+        {
+          "id": "camperas",
+          "title": "Camperas",
+          "href": "/productos/ficha/camperas",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "title": "Conjuntos Deportivos",
+          "href": "/productos/ficha/conjuntos-deportivos",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "category": "merchandising",
+      "overflow": false,
+      "missingText": false,
+      "products": [
+        {
+          "id": "gorras",
+          "title": "Gorras",
+          "href": "/productos/ficha/gorras",
+          "src": "http://localhost:3000/_next/static/media/gorras-personalizadas.3n2pczl-ozus7.webp",
+          "loaded": true,
+          "alt": "Gorras personalizadas con estampados",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1
+        },
+        {
+          "id": "tazas",
+          "title": "Tazas",
+          "href": "/productos/ficha/tazas",
+          "src": "http://localhost:3000/_next/static/media/tazas-personalizadas.0-r7z-ld52ccp.webp",
+          "loaded": true,
+          "alt": "Tazas personalizadas con escudo de club",
+          "fit": "cover",
+          "transform": "matrix(1.6, 0, 0, 1.6, 0, 0)",
+          "ratio": 2.278481012658228
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "title": "Buzos y Hoodies",
+          "href": "/productos/ficha/buzos-y-hoodies",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        },
+        {
+          "id": "llaveros",
+          "title": "Llaveros",
+          "href": "/productos/ficha/llaveros",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        },
+        {
+          "id": "neceseres",
+          "title": "Neceseres",
+          "href": "/productos/ficha/neceseres",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        },
+        {
+          "id": "banderas",
+          "title": "Banderas",
+          "href": "/productos/ficha/banderas",
+          "src": "http://localhost:3000/_next/static/media/banderas-publicitarias.0_hvus8e2w5wd.webp",
+          "loaded": true,
+          "alt": "Bandera publicitaria con soporte",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 0.7997572815533981
+        },
+        {
+          "id": "regalos-empresariales",
+          "title": "Regalos Empresariales",
+          "href": "/productos/ficha/regalos-empresariales",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        },
+        {
+          "id": "botineros",
+          "title": "Botineros",
+          "href": "/productos/ficha/botineros",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        },
+        {
+          "id": "mochilas",
+          "title": "Mochilas",
+          "href": "/productos/ficha/mochilas",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        },
+        {
+          "id": "toallones",
+          "title": "Toallones",
+          "href": "/productos/ficha/toallones",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        },
+        {
+          "id": "banderas-deportivas",
+          "title": "Banderas",
+          "href": "/productos/ficha/banderas-deportivas",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "category": "grafica",
+      "overflow": false,
+      "missingText": false,
+      "products": [
+        {
+          "id": "lonas",
+          "title": "Lonas",
+          "href": "/productos/ficha/lonas",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        },
+        {
+          "id": "banners",
+          "title": "Banners",
+          "href": "/productos/ficha/banners",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        },
+        {
+          "id": "vinilos",
+          "title": "Vinilos",
+          "href": "/productos/ficha/vinilos",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        },
+        {
+          "id": "microperforados",
+          "title": "Microperforados",
+          "href": "/productos/ficha/microperforados",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        },
+        {
+          "id": "backlite",
+          "title": "Backlite",
+          "href": "/productos/ficha/backlite",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        },
+        {
+          "id": "marquesinas",
+          "title": "Marquesinas",
+          "href": "/productos/ficha/marquesinas",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        },
+        {
+          "id": "vidrieras",
+          "title": "Vidrieras",
+          "href": "/productos/ficha/vidrieras",
+          "src": "http://localhost:3000/_next/static/media/vidriera.0e335yi06ai4g.webp",
+          "loaded": true,
+          "alt": "Gráfica aplicada a una vidriera comercial",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1.3333333333333333
+        },
+        {
+          "id": "ploteo-vehicular",
+          "title": "Ploteo Vehicular",
+          "href": "/productos/ficha/ploteo-vehicular",
+          "src": "http://localhost:3000/_next/static/media/ploteo-vehicular.41m630z_r_bs3.webp",
+          "loaded": true,
+          "alt": "Vehículo con ploteo gráfico",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1.7777777777777777
+        },
+        {
+          "id": "stands-y-carteleria",
+          "title": "Stands y Cartelería",
+          "href": "/productos/ficha/stands-y-carteleria",
+          "src": "http://localhost:3000/_next/static/media/trabajo-03-stand.1mg-ncbd6lj5q.webp",
+          "loaded": true,
+          "alt": "Stand con paneles gráficos para un evento",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1.3333333333333333
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "category": "indumentaria",
+      "overflow": false,
+      "missingText": false,
+      "products": [
+        {
+          "id": "remeras-personalizadas",
+          "title": "Remeras Personalizadas",
+          "href": "/productos/indumentaria/remeras-personalizadas",
+          "src": "http://localhost:3000/_next/static/media/indumentaria-corporativa.03vcim0q9hwvv.webp",
+          "loaded": true,
+          "alt": "Remeras con estampados corporativos",
+          "fit": "cover",
+          "transform": "none",
+          "ratio": 2.278481012658228
+        },
+        {
+          "id": "camperas",
+          "title": "Camperas",
+          "href": "/productos/ficha/camperas",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        },
+        {
+          "id": "conjuntos-deportivos",
+          "title": "Conjuntos Deportivos",
+          "href": "/productos/ficha/conjuntos-deportivos",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "category": "merchandising",
+      "overflow": false,
+      "missingText": false,
+      "products": [
+        {
+          "id": "gorras",
+          "title": "Gorras",
+          "href": "/productos/ficha/gorras",
+          "src": "http://localhost:3000/_next/static/media/gorras-personalizadas.3n2pczl-ozus7.webp",
+          "loaded": true,
+          "alt": "Gorras personalizadas con estampados",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1
+        },
+        {
+          "id": "tazas",
+          "title": "Tazas",
+          "href": "/productos/ficha/tazas",
+          "src": "http://localhost:3000/_next/static/media/tazas-personalizadas.0-r7z-ld52ccp.webp",
+          "loaded": true,
+          "alt": "Tazas personalizadas con escudo de club",
+          "fit": "cover",
+          "transform": "matrix(1.6, 0, 0, 1.6, 0, 0)",
+          "ratio": 2.278481012658228
+        },
+        {
+          "id": "buzos-y-hoodies",
+          "title": "Buzos y Hoodies",
+          "href": "/productos/ficha/buzos-y-hoodies",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        },
+        {
+          "id": "llaveros",
+          "title": "Llaveros",
+          "href": "/productos/ficha/llaveros",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        },
+        {
+          "id": "neceseres",
+          "title": "Neceseres",
+          "href": "/productos/ficha/neceseres",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        },
+        {
+          "id": "banderas",
+          "title": "Banderas",
+          "href": "/productos/ficha/banderas",
+          "src": "http://localhost:3000/_next/static/media/banderas-publicitarias.0_hvus8e2w5wd.webp",
+          "loaded": true,
+          "alt": "Bandera publicitaria con soporte",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 0.7997572815533981
+        },
+        {
+          "id": "regalos-empresariales",
+          "title": "Regalos Empresariales",
+          "href": "/productos/ficha/regalos-empresariales",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        },
+        {
+          "id": "botineros",
+          "title": "Botineros",
+          "href": "/productos/ficha/botineros",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        },
+        {
+          "id": "mochilas",
+          "title": "Mochilas",
+          "href": "/productos/ficha/mochilas",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        },
+        {
+          "id": "toallones",
+          "title": "Toallones",
+          "href": "/productos/ficha/toallones",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        },
+        {
+          "id": "banderas-deportivas",
+          "title": "Banderas",
+          "href": "/productos/ficha/banderas-deportivas",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "category": "grafica",
+      "overflow": false,
+      "missingText": false,
+      "products": [
+        {
+          "id": "lonas",
+          "title": "Lonas",
+          "href": "/productos/ficha/lonas",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        },
+        {
+          "id": "banners",
+          "title": "Banners",
+          "href": "/productos/ficha/banners",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        },
+        {
+          "id": "vinilos",
+          "title": "Vinilos",
+          "href": "/productos/ficha/vinilos",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        },
+        {
+          "id": "microperforados",
+          "title": "Microperforados",
+          "href": "/productos/ficha/microperforados",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        },
+        {
+          "id": "backlite",
+          "title": "Backlite",
+          "href": "/productos/ficha/backlite",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        },
+        {
+          "id": "marquesinas",
+          "title": "Marquesinas",
+          "href": "/productos/ficha/marquesinas",
+          "loaded": false,
+          "fit": null,
+          "transform": null,
+          "ratio": null
+        },
+        {
+          "id": "vidrieras",
+          "title": "Vidrieras",
+          "href": "/productos/ficha/vidrieras",
+          "src": "http://localhost:3000/_next/static/media/vidriera.0e335yi06ai4g.webp",
+          "loaded": true,
+          "alt": "Gráfica aplicada a una vidriera comercial",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1.3333333333333333
+        },
+        {
+          "id": "ploteo-vehicular",
+          "title": "Ploteo Vehicular",
+          "href": "/productos/ficha/ploteo-vehicular",
+          "src": "http://localhost:3000/_next/static/media/ploteo-vehicular.41m630z_r_bs3.webp",
+          "loaded": true,
+          "alt": "Vehículo con ploteo gráfico",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1.7777777777777777
+        },
+        {
+          "id": "stands-y-carteleria",
+          "title": "Stands y Cartelería",
+          "href": "/productos/ficha/stands-y-carteleria",
+          "src": "http://localhost:3000/_next/static/media/trabajo-03-stand.1mg-ncbd6lj5q.webp",
+          "loaded": true,
+          "alt": "Stand con paneles gráficos para un evento",
+          "fit": "contain",
+          "transform": "none",
+          "ratio": 1.3333333333333333
+        }
+      ]
+    }
+  ],
+  "links": []
+}

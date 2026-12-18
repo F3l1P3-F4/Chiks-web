@@ -1,0 +1,3404 @@
+{
+  "queries": [
+    {
+      "width": 390,
+      "search": "?categoria=indumentaria",
+      "active": "indumentaria",
+      "ids": [
+        "remeras-personalizadas",
+        "camperas",
+        "conjuntos-deportivos"
+      ],
+      "photos": [
+        {
+          "src": "http://localhost:3000/_next/static/media/remeras-personalizadas.1dz2a1wwweqxv.webp",
+          "alt": "Imagen ilustrativa de Remeras Personalizadas, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/camperas.1ejlcejfndu4n.webp",
+          "alt": "Imagen ilustrativa de Camperas, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/conjuntos-deportivos.2k_zeqifhmw98.webp",
+          "alt": "Imagen ilustrativa de Conjuntos Deportivos, generada con IA y sin marca",
+          "loaded": true
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "search": "?categoria=grafica",
+      "active": "grafica",
+      "ids": [
+        "lonas",
+        "banners",
+        "vinilos",
+        "microperforados",
+        "backlite",
+        "marquesinas",
+        "vidrieras",
+        "ploteo-vehicular",
+        "stands-y-carteleria"
+      ],
+      "photos": [
+        {
+          "src": "http://localhost:3000/_next/static/media/lonas.0z0ae4mwm_7_h.webp",
+          "alt": "Imagen ilustrativa de Lonas, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/banners.3dun8-8i1518e.webp",
+          "alt": "Imagen ilustrativa de Banners, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/vinilos.2o5tep85qh0hf.webp",
+          "alt": "Imagen ilustrativa de Vinilos, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/microperforados.20gi69yng-oxp.webp",
+          "alt": "Imagen ilustrativa de Microperforados, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/backlite.26bvgnafbawsv.webp",
+          "alt": "Imagen ilustrativa de Backlite, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/marquesinas.3wuk8_n64kpsz.webp",
+          "alt": "Imagen ilustrativa de Marquesinas, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/vidrieras.1_3z1ftc3jz1l.webp",
+          "alt": "Imagen ilustrativa de Vidrieras, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/ploteo-vehicular.1a-3ygjaepvm0.webp",
+          "alt": "Imagen ilustrativa de Ploteo Vehicular, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/stands-y-carteleria.3y6lgmfi3z9gd.webp",
+          "alt": "Imagen ilustrativa de Stands y Cartelería, generada con IA y sin marca",
+          "loaded": true
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "search": "?categoria=merchandising",
+      "active": "merchandising",
+      "ids": [
+        "gorras",
+        "tazas",
+        "buzos-y-hoodies",
+        "llaveros",
+        "neceseres",
+        "banderas",
+        "regalos-empresariales",
+        "botineros",
+        "mochilas",
+        "toallones",
+        "banderas-deportivas"
+      ],
+      "photos": [
+        {
+          "src": "http://localhost:3000/_next/static/media/gorras.1y9ghcs-nwe1y.webp",
+          "alt": "Imagen ilustrativa de Gorras, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/tazas.0m1fj1qsbe_bm.webp",
+          "alt": "Imagen ilustrativa de Tazas, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/buzos-y-hoodies.1z_o5-be52cee.webp",
+          "alt": "Imagen ilustrativa de Buzos y Hoodies, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/llaveros.0p8duf2yjrqy0.webp",
+          "alt": "Imagen ilustrativa de Llaveros, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/neceseres.22d8cphw9zv8i.webp",
+          "alt": "Imagen ilustrativa de Neceseres, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/banderas.44un95-j--ul-.webp",
+          "alt": "Imagen ilustrativa de Banderas publicitarias, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/regalos-empresariales.10ujwats_pl5b.webp",
+          "alt": "Imagen ilustrativa de Regalos Empresariales, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/botineros.1b2gi8uo8ulpt.webp",
+          "alt": "Imagen ilustrativa de Botineros, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/mochilas.1ds1zjc0-eha3.webp",
+          "alt": "Imagen ilustrativa de Mochilas, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/toallones.3r5q1a8vveppv.webp",
+          "alt": "Imagen ilustrativa de Toallones, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/banderas-deportivas.3dk5eou1u-m79.webp",
+          "alt": "Imagen ilustrativa de Banderas deportivas, generada con IA y sin marca",
+          "loaded": true
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "search": "?categoria=indumentaria",
+      "active": "indumentaria",
+      "ids": [
+        "remeras-personalizadas",
+        "camperas",
+        "conjuntos-deportivos"
+      ],
+      "photos": [
+        {
+          "src": "http://localhost:3000/_next/static/media/remeras-personalizadas.1dz2a1wwweqxv.webp",
+          "alt": "Imagen ilustrativa de Remeras Personalizadas, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/camperas.1ejlcejfndu4n.webp",
+          "alt": "Imagen ilustrativa de Camperas, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/conjuntos-deportivos.2k_zeqifhmw98.webp",
+          "alt": "Imagen ilustrativa de Conjuntos Deportivos, generada con IA y sin marca",
+          "loaded": true
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "search": "?categoria=grafica",
+      "active": "grafica",
+      "ids": [
+        "lonas",
+        "banners",
+        "vinilos",
+        "microperforados",
+        "backlite",
+        "marquesinas",
+        "vidrieras",
+        "ploteo-vehicular",
+        "stands-y-carteleria"
+      ],
+      "photos": [
+        {
+          "src": "http://localhost:3000/_next/static/media/lonas.0z0ae4mwm_7_h.webp",
+          "alt": "Imagen ilustrativa de Lonas, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/banners.3dun8-8i1518e.webp",
+          "alt": "Imagen ilustrativa de Banners, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/vinilos.2o5tep85qh0hf.webp",
+          "alt": "Imagen ilustrativa de Vinilos, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/microperforados.20gi69yng-oxp.webp",
+          "alt": "Imagen ilustrativa de Microperforados, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/backlite.26bvgnafbawsv.webp",
+          "alt": "Imagen ilustrativa de Backlite, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/marquesinas.3wuk8_n64kpsz.webp",
+          "alt": "Imagen ilustrativa de Marquesinas, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/vidrieras.1_3z1ftc3jz1l.webp",
+          "alt": "Imagen ilustrativa de Vidrieras, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/ploteo-vehicular.1a-3ygjaepvm0.webp",
+          "alt": "Imagen ilustrativa de Ploteo Vehicular, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/stands-y-carteleria.3y6lgmfi3z9gd.webp",
+          "alt": "Imagen ilustrativa de Stands y Cartelería, generada con IA y sin marca",
+          "loaded": true
+        }
+      ],
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "search": "?categoria=merchandising",
+      "active": "merchandising",
+      "ids": [
+        "gorras",
+        "tazas",
+        "buzos-y-hoodies",
+        "llaveros",
+        "neceseres",
+        "banderas",
+        "regalos-empresariales",
+        "botineros",
+        "mochilas",
+        "toallones",
+        "banderas-deportivas"
+      ],
+      "photos": [
+        {
+          "src": "http://localhost:3000/_next/static/media/gorras.1y9ghcs-nwe1y.webp",
+          "alt": "Imagen ilustrativa de Gorras, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/tazas.0m1fj1qsbe_bm.webp",
+          "alt": "Imagen ilustrativa de Tazas, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/buzos-y-hoodies.1z_o5-be52cee.webp",
+          "alt": "Imagen ilustrativa de Buzos y Hoodies, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/llaveros.0p8duf2yjrqy0.webp",
+          "alt": "Imagen ilustrativa de Llaveros, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/neceseres.22d8cphw9zv8i.webp",
+          "alt": "Imagen ilustrativa de Neceseres, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/banderas.44un95-j--ul-.webp",
+          "alt": "Imagen ilustrativa de Banderas publicitarias, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/regalos-empresariales.10ujwats_pl5b.webp",
+          "alt": "Imagen ilustrativa de Regalos Empresariales, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/botineros.1b2gi8uo8ulpt.webp",
+          "alt": "Imagen ilustrativa de Botineros, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/mochilas.1ds1zjc0-eha3.webp",
+          "alt": "Imagen ilustrativa de Mochilas, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/toallones.3r5q1a8vveppv.webp",
+          "alt": "Imagen ilustrativa de Toallones, generada con IA y sin marca",
+          "loaded": true
+        },
+        {
+          "src": "http://localhost:3000/_next/static/media/banderas-deportivas.3dk5eou1u-m79.webp",
+          "alt": "Imagen ilustrativa de Banderas deportivas, generada con IA y sin marca",
+          "loaded": true
+        }
+      ],
+      "overflow": false
+    }
+  ],
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Explorá el catálogo"
+        },
+        {
+          "href": "/productos/ficha/deportiva",
+          "text": "Indumentaria deportiva"
+        },
+        {
+          "href": "/productos/ficha/banderas-deportivas",
+          "text": "Banderas y estandartes"
+        },
+        {
+          "href": "/productos/merchandising#articulos-clubes",
+          "text": "Merchandising para hinchas"
+        },
+        {
+          "href": "/productos/ficha/empresarial",
+          "text": "Indumentaria corporativa"
+        },
+        {
+          "href": "/productos/ficha/regalos-empresariales",
+          "text": "Regalos empresariales"
+        },
+        {
+          "href": "/productos/grafica",
+          "text": "Gráfica para oficinas"
+        },
+        {
+          "href": "/productos/ficha/vidrieras",
+          "text": "Ploteo de vidrieras"
+        },
+        {
+          "href": "/productos/grafica#carteleria-servicios",
+          "text": "Marquesinas y cartelería"
+        },
+        {
+          "href": "/productos/grafica",
+          "text": "Decoración interior"
+        },
+        {
+          "href": "/productos/grafica#impresion-ecosolvente",
+          "text": "Banners y fly banners"
+        },
+        {
+          "href": "/productos/ficha/stands-y-carteleria",
+          "text": "Armado de stands"
+        },
+        {
+          "href": "/productos/merchandising#articulos-generales",
+          "text": "Souvenirs"
+        },
+        {
+          "href": "/productos/ficha/lonas",
+          "text": "Frentes de obra en lona"
+        },
+        {
+          "href": "/productos/grafica#carteleria-servicios",
+          "text": "Cartelería de seguridad"
+        },
+        {
+          "href": "/productos/grafica#carteleria-servicios",
+          "text": "Señalética"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "hero-title",
+        "hero-fotografias",
+        "hero-fotografias-ayuda",
+        "soluciones-title",
+        "proceso-title",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/",
+      "breadcrumbJson": []
+    },
+    {
+      "route": "/nosotros",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos/indumentaria",
+          "text": "Ver Indumentaria"
+        },
+        {
+          "href": "/productos/grafica",
+          "text": "Ver Gráfica"
+        },
+        {
+          "href": "/productos/merchandising",
+          "text": "Ver Merchandising"
+        },
+        {
+          "href": "/productos",
+          "text": "Ver catálogo→"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "servicios-title",
+        "perfiles-title",
+        "proceso-nosotros-title",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/nosotros",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Nosotros",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/nosotros"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos/indumentaria/remeras-personalizadas",
+          "text": "Remeras Personalizadas"
+        },
+        {
+          "href": "/productos/ficha/camperas",
+          "text": "Camperas"
+        },
+        {
+          "href": "/productos/ficha/conjuntos-deportivos",
+          "text": "Conjuntos Deportivos"
+        },
+        {
+          "href": "/productos/ficha/egresados",
+          "text": "Egresados"
+        },
+        {
+          "href": "/productos/ficha/deportiva",
+          "text": "Deportiva"
+        },
+        {
+          "href": "/productos/ficha/empresarial",
+          "text": "Empresarial"
+        },
+        {
+          "href": "/productos/ficha/bandas",
+          "text": "BandasConsulta general"
+        },
+        {
+          "href": "/productos/ficha/personalizada",
+          "text": "Personalizada"
+        },
+        {
+          "href": "/productos/indumentaria",
+          "text": "Ver categoría completa"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "todos-los-productos",
+        "indumentaria",
+        "merchandising",
+        "grafica",
+        "opciones",
+        "category-title",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/mi-consulta",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Seguir explorando productos→"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "consulta-panel",
+        "consulta-panel-toggle",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/mi-consulta",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Mi consulta",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/mi-consulta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/indumentaria",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/indumentaria/remeras-personalizadas",
+          "text": "Remeras Personalizadas"
+        },
+        {
+          "href": "/productos/ficha/camperas",
+          "text": "Camperas"
+        },
+        {
+          "href": "/productos/ficha/conjuntos-deportivos",
+          "text": "Conjuntos Deportivos"
+        },
+        {
+          "href": "/productos/ficha/egresados",
+          "text": "Ver línea →"
+        },
+        {
+          "href": "/productos/ficha/deportiva",
+          "text": "Ver línea →"
+        },
+        {
+          "href": "/productos/ficha/empresarial",
+          "text": "Ver línea →"
+        },
+        {
+          "href": "/productos/ficha/bandas",
+          "text": "Ver línea →"
+        },
+        {
+          "href": "/productos/ficha/personalizada",
+          "text": "Ver línea →"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/indumentaria",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Indumentaria",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/indumentaria"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/merchandising",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/ficha/gorras",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/tazas",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/buzos-y-hoodies",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/llaveros",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/neceseres",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/banderas",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/regalos-empresariales",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/botineros",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/mochilas",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/toallones",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/banderas-deportivas",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "articulos-generales",
+        "articulos-clubes",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/merchandising",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Merchandising",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/merchandising"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/grafica",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/ficha/lonas",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/banners",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/vinilos",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/microperforados",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/backlite",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/marquesinas",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/vidrieras",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/ploteo-vehicular",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/stands-y-carteleria",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "impresion-ecosolvente",
+        "proceso-productivo",
+        "carteleria-servicios",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/grafica",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Gráfica",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/grafica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/ficha/egresados",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/indumentaria",
+          "text": "Indumentaria"
+        },
+        {
+          "href": "/productos/indumentaria/remeras-personalizadas",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "productos-linea",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/egresados",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Indumentaria",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/indumentaria"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Egresados",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/egresados"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/ficha/deportiva",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/indumentaria",
+          "text": "Indumentaria"
+        },
+        {
+          "href": "/productos/ficha/conjuntos-deportivos",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "productos-linea",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/deportiva",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Indumentaria",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/indumentaria"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Deportiva",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/deportiva"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/ficha/empresarial",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/indumentaria",
+          "text": "Indumentaria"
+        },
+        {
+          "href": "/productos/indumentaria/remeras-personalizadas",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "productos-linea",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/empresarial",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Indumentaria",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/indumentaria"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Empresarial",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/empresarial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/ficha/bandas",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/indumentaria",
+          "text": "Indumentaria"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/bandas",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Indumentaria",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/indumentaria"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Bandas",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/bandas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/ficha/personalizada",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/indumentaria",
+          "text": "Indumentaria"
+        },
+        {
+          "href": "/productos/indumentaria/remeras-personalizadas",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/camperas",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "productos-linea",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/personalizada",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Indumentaria",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/indumentaria"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Personalizada",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/personalizada"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/indumentaria/remeras-personalizadas",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/indumentaria",
+          "text": "Indumentaria"
+        },
+        {
+          "href": "/productos/ficha/personalizada",
+          "text": "Personalizada"
+        },
+        {
+          "href": "/productos/ficha/camperas",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/conjuntos-deportivos",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/botineros",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "product-main-image",
+        "dudas-remeras",
+        "relacionados-remeras",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/indumentaria/remeras-personalizadas",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Indumentaria",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/indumentaria"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Personalizada",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/personalizada"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Remeras Personalizadas",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/indumentaria/remeras-personalizadas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/ficha/gorras",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/merchandising",
+          "text": "Merchandising"
+        },
+        {
+          "href": "/productos/merchandising#articulos-generales",
+          "text": "Artículos generales"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "product-main-image",
+        "seleccion-gorras",
+        "seleccion-form-gorras",
+        "cantidad-gorras",
+        "observaciones-gorras",
+        "ayuda-gorras",
+        "seleccion-form-gorras-status",
+        "consulta-producto",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/gorras",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Merchandising",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/merchandising"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Artículos generales",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/merchandising#articulos-generales"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Gorras",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/gorras"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/ficha/tazas",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/merchandising",
+          "text": "Merchandising"
+        },
+        {
+          "href": "/productos/merchandising#articulos-generales",
+          "text": "Artículos generales"
+        },
+        {
+          "href": "/productos/ficha/regalos-empresariales",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "product-main-image",
+        "seleccion-tazas",
+        "seleccion-form-tazas",
+        "cantidad-tazas",
+        "observaciones-tazas",
+        "ayuda-tazas",
+        "seleccion-form-tazas-status",
+        "consulta-producto",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/tazas",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Merchandising",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/merchandising"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Artículos generales",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/merchandising#articulos-generales"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Tazas",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/tazas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/ficha/buzos-y-hoodies",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/merchandising",
+          "text": "Merchandising"
+        },
+        {
+          "href": "/productos/merchandising#articulos-generales",
+          "text": "Artículos generales"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "product-main-image",
+        "seleccion-buzos-y-hoodies",
+        "seleccion-form-buzos-y-hoodies",
+        "cantidad-buzos-y-hoodies",
+        "observaciones-buzos-y-hoodies",
+        "ayuda-buzos-y-hoodies",
+        "seleccion-form-buzos-y-hoodies-status",
+        "consulta-producto",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/buzos-y-hoodies",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Merchandising",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/merchandising"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Artículos generales",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/merchandising#articulos-generales"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Buzos y Hoodies",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/buzos-y-hoodies"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/ficha/llaveros",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/merchandising",
+          "text": "Merchandising"
+        },
+        {
+          "href": "/productos/merchandising#articulos-generales",
+          "text": "Artículos generales"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "product-main-image",
+        "seleccion-llaveros",
+        "seleccion-form-llaveros",
+        "cantidad-llaveros",
+        "observaciones-llaveros",
+        "ayuda-llaveros",
+        "seleccion-form-llaveros-status",
+        "consulta-producto",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/llaveros",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Merchandising",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/merchandising"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Artículos generales",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/merchandising#articulos-generales"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Llaveros",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/llaveros"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/ficha/neceseres",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/merchandising",
+          "text": "Merchandising"
+        },
+        {
+          "href": "/productos/merchandising#articulos-generales",
+          "text": "Artículos generales"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "product-main-image",
+        "seleccion-neceseres",
+        "seleccion-form-neceseres",
+        "cantidad-neceseres",
+        "observaciones-neceseres",
+        "ayuda-neceseres",
+        "seleccion-form-neceseres-status",
+        "consulta-producto",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/neceseres",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Merchandising",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/merchandising"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Artículos generales",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/merchandising#articulos-generales"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Neceseres",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/neceseres"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/ficha/botineros",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/merchandising",
+          "text": "Merchandising"
+        },
+        {
+          "href": "/productos/merchandising#articulos-clubes",
+          "text": "Artículos para clubes"
+        },
+        {
+          "href": "/productos/ficha/conjuntos-deportivos",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/mochilas",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/toallones",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "product-main-image",
+        "seleccion-botineros",
+        "seleccion-form-botineros",
+        "cantidad-botineros",
+        "observaciones-botineros",
+        "ayuda-botineros",
+        "seleccion-form-botineros-status",
+        "consulta-producto",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/botineros",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Merchandising",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/merchandising"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Artículos para clubes",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/merchandising#articulos-clubes"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Botineros",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/botineros"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/ficha/mochilas",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/merchandising",
+          "text": "Merchandising"
+        },
+        {
+          "href": "/productos/merchandising#articulos-clubes",
+          "text": "Artículos para clubes"
+        },
+        {
+          "href": "/productos/ficha/botineros",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/toallones",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "product-main-image",
+        "seleccion-mochilas",
+        "seleccion-form-mochilas",
+        "cantidad-mochilas",
+        "observaciones-mochilas",
+        "ayuda-mochilas",
+        "seleccion-form-mochilas-status",
+        "consulta-producto",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/mochilas",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Merchandising",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/merchandising"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Artículos para clubes",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/merchandising#articulos-clubes"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Mochilas",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/mochilas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/ficha/toallones",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/merchandising",
+          "text": "Merchandising"
+        },
+        {
+          "href": "/productos/merchandising#articulos-clubes",
+          "text": "Artículos para clubes"
+        },
+        {
+          "href": "/productos/ficha/botineros",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/mochilas",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "product-main-image",
+        "seleccion-toallones",
+        "seleccion-form-toallones",
+        "cantidad-toallones",
+        "observaciones-toallones",
+        "ayuda-toallones",
+        "seleccion-form-toallones-status",
+        "consulta-producto",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/toallones",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Merchandising",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/merchandising"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Artículos para clubes",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/merchandising#articulos-clubes"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Toallones",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/toallones"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/ficha/banderas-deportivas",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/merchandising",
+          "text": "Merchandising"
+        },
+        {
+          "href": "/productos/merchandising#articulos-clubes",
+          "text": "Artículos para clubes"
+        },
+        {
+          "href": "/productos/ficha/conjuntos-deportivos",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/botineros",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "product-main-image",
+        "seleccion-banderas-deportivas",
+        "seleccion-form-banderas-deportivas",
+        "cantidad-banderas-deportivas",
+        "observaciones-banderas-deportivas",
+        "ayuda-banderas-deportivas",
+        "seleccion-form-banderas-deportivas-status",
+        "consulta-producto",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/banderas-deportivas",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Merchandising",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/merchandising"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Artículos para clubes",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/merchandising#articulos-clubes"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Banderas",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/banderas-deportivas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/ficha/lonas",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/grafica",
+          "text": "Gráfica"
+        },
+        {
+          "href": "/productos/grafica#impresion-ecosolvente",
+          "text": "Impresión ecosolvente"
+        },
+        {
+          "href": "/productos/ficha/banners",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "product-main-image",
+        "relacionados-remeras",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/lonas",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Gráfica",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/grafica"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Impresión ecosolvente",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/grafica#impresion-ecosolvente"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Lonas",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/lonas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/ficha/banners",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/grafica",
+          "text": "Gráfica"
+        },
+        {
+          "href": "/productos/grafica#impresion-ecosolvente",
+          "text": "Impresión ecosolvente"
+        },
+        {
+          "href": "/productos/ficha/lonas",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/stands-y-carteleria",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "product-main-image",
+        "seleccion-banners",
+        "seleccion-form-banners",
+        "cantidad-banners",
+        "observaciones-banners",
+        "ayuda-banners",
+        "seleccion-form-banners-status",
+        "consulta-producto",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/banners",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Gráfica",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/grafica"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Impresión ecosolvente",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/grafica#impresion-ecosolvente"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Banners",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/banners"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/ficha/vinilos",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/grafica",
+          "text": "Gráfica"
+        },
+        {
+          "href": "/productos/grafica#impresion-ecosolvente",
+          "text": "Impresión ecosolvente"
+        },
+        {
+          "href": "/productos/ficha/vidrieras",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "product-main-image",
+        "seleccion-vinilos",
+        "seleccion-form-vinilos",
+        "cantidad-vinilos",
+        "observaciones-vinilos",
+        "ayuda-vinilos",
+        "seleccion-form-vinilos-status",
+        "consulta-producto",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/vinilos",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Gráfica",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/grafica"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Impresión ecosolvente",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/grafica#impresion-ecosolvente"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Vinilos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/vinilos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/ficha/microperforados",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/grafica",
+          "text": "Gráfica"
+        },
+        {
+          "href": "/productos/grafica#impresion-ecosolvente",
+          "text": "Impresión ecosolvente"
+        },
+        {
+          "href": "/productos/ficha/vidrieras",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "product-main-image",
+        "seleccion-microperforados",
+        "seleccion-form-microperforados",
+        "cantidad-microperforados",
+        "observaciones-microperforados",
+        "ayuda-microperforados",
+        "seleccion-form-microperforados-status",
+        "consulta-producto",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/microperforados",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Gráfica",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/grafica"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Impresión ecosolvente",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/grafica#impresion-ecosolvente"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Microperforados",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/microperforados"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/ficha/backlite",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/grafica",
+          "text": "Gráfica"
+        },
+        {
+          "href": "/productos/grafica#impresion-ecosolvente",
+          "text": "Impresión ecosolvente"
+        },
+        {
+          "href": "/productos/ficha/marquesinas",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "product-main-image",
+        "seleccion-backlite",
+        "seleccion-form-backlite",
+        "cantidad-backlite",
+        "observaciones-backlite",
+        "ayuda-backlite",
+        "seleccion-form-backlite-status",
+        "consulta-producto",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/backlite",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Gráfica",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/grafica"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Impresión ecosolvente",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/grafica#impresion-ecosolvente"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Backlite",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/backlite"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/ficha/marquesinas",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/grafica",
+          "text": "Gráfica"
+        },
+        {
+          "href": "/productos/grafica#carteleria-servicios",
+          "text": "Cartelería y servicios"
+        },
+        {
+          "href": "/productos/ficha/backlite",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/vidrieras",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "product-main-image",
+        "seleccion-marquesinas",
+        "seleccion-form-marquesinas",
+        "cantidad-marquesinas",
+        "observaciones-marquesinas",
+        "ayuda-marquesinas",
+        "seleccion-form-marquesinas-status",
+        "consulta-producto",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/marquesinas",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Gráfica",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/grafica"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Cartelería y servicios",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/grafica#carteleria-servicios"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Marquesinas",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/marquesinas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/ficha/vidrieras",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/grafica",
+          "text": "Gráfica"
+        },
+        {
+          "href": "/productos/grafica#carteleria-servicios",
+          "text": "Cartelería y servicios"
+        },
+        {
+          "href": "/productos/ficha/vinilos",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/microperforados",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "product-main-image",
+        "seleccion-vidrieras",
+        "seleccion-form-vidrieras",
+        "cantidad-vidrieras",
+        "observaciones-vidrieras",
+        "ayuda-vidrieras",
+        "seleccion-form-vidrieras-status",
+        "consulta-producto",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/vidrieras",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Gráfica",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/grafica"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Cartelería y servicios",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/grafica#carteleria-servicios"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Vidrieras",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/vidrieras"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/ficha/ploteo-vehicular",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/grafica",
+          "text": "Gráfica"
+        },
+        {
+          "href": "/productos/grafica#carteleria-servicios",
+          "text": "Cartelería y servicios"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "product-main-image",
+        "seleccion-ploteo-vehicular",
+        "seleccion-form-ploteo-vehicular",
+        "cantidad-ploteo-vehicular",
+        "observaciones-ploteo-vehicular",
+        "ayuda-ploteo-vehicular",
+        "seleccion-form-ploteo-vehicular-status",
+        "consulta-producto",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/ploteo-vehicular",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Gráfica",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/grafica"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Cartelería y servicios",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/grafica#carteleria-servicios"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Ploteo Vehicular",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/ploteo-vehicular"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/ficha/stands-y-carteleria",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/grafica",
+          "text": "Gráfica"
+        },
+        {
+          "href": "/productos/grafica#carteleria-servicios",
+          "text": "Cartelería y servicios"
+        },
+        {
+          "href": "/productos/ficha/banners",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "product-main-image",
+        "seleccion-stands-y-carteleria",
+        "seleccion-form-stands-y-carteleria",
+        "cantidad-stands-y-carteleria",
+        "observaciones-stands-y-carteleria",
+        "ayuda-stands-y-carteleria",
+        "seleccion-form-stands-y-carteleria-status",
+        "consulta-producto",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/stands-y-carteleria",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Gráfica",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/grafica"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Cartelería y servicios",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/grafica#carteleria-servicios"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Stands y Cartelería",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/stands-y-carteleria"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/ficha/camperas",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/indumentaria",
+          "text": "Indumentaria"
+        },
+        {
+          "href": "/productos/ficha/personalizada",
+          "text": "Personalizada"
+        },
+        {
+          "href": "/productos/indumentaria/remeras-personalizadas",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "product-main-image",
+        "seleccion-camperas",
+        "seleccion-form-camperas",
+        "cantidad-camperas",
+        "observaciones-camperas",
+        "ayuda-camperas",
+        "seleccion-form-camperas-status",
+        "consulta-producto",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/camperas",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Indumentaria",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/indumentaria"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Personalizada",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/personalizada"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Camperas",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/camperas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/ficha/conjuntos-deportivos",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/indumentaria",
+          "text": "Indumentaria"
+        },
+        {
+          "href": "/productos/ficha/deportiva",
+          "text": "Deportiva"
+        },
+        {
+          "href": "/productos/ficha/botineros",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/mochilas",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos/ficha/banderas-deportivas",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "product-main-image",
+        "seleccion-conjuntos-deportivos",
+        "seleccion-form-conjuntos-deportivos",
+        "cantidad-conjuntos-deportivos",
+        "observaciones-conjuntos-deportivos",
+        "ayuda-conjuntos-deportivos",
+        "seleccion-form-conjuntos-deportivos-status",
+        "consulta-producto",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/conjuntos-deportivos",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Indumentaria",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/indumentaria"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Deportiva",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/deportiva"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Conjuntos Deportivos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/conjuntos-deportivos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/ficha/banderas",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/merchandising",
+          "text": "Merchandising"
+        },
+        {
+          "href": "/productos/merchandising#articulos-generales",
+          "text": "Artículos generales"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "product-main-image",
+        "seleccion-banderas",
+        "seleccion-form-banderas",
+        "cantidad-banderas",
+        "observaciones-banderas",
+        "ayuda-banderas",
+        "seleccion-form-banderas-status",
+        "consulta-producto",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/banderas",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Merchandising",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/merchandising"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Artículos generales",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/merchandising#articulos-generales"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Banderas",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/banderas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/productos/ficha/regalos-empresariales",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos",
+          "text": "Productos"
+        },
+        {
+          "href": "/productos/merchandising",
+          "text": "Merchandising"
+        },
+        {
+          "href": "/productos/merchandising#articulos-generales",
+          "text": "Artículos generales"
+        },
+        {
+          "href": "/productos/ficha/tazas",
+          "text": "Ver ficha →"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "product-main-image",
+        "seleccion-regalos-empresariales",
+        "seleccion-form-regalos-empresariales",
+        "cantidad-regalos-empresariales",
+        "observaciones-regalos-empresariales",
+        "ayuda-regalos-empresariales",
+        "seleccion-form-regalos-empresariales-status",
+        "consulta-producto",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/regalos-empresariales",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Productos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Merchandising",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/merchandising"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Artículos generales",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/merchandising#articulos-generales"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Regalos Empresariales",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/productos/ficha/regalos-empresariales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/soluciones/clubes-y-equipos",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos/ficha/deportiva",
+          "text": "Indumentaria deportiva"
+        },
+        {
+          "href": "/productos/ficha/banderas-deportivas",
+          "text": "Banderas y estandartes"
+        },
+        {
+          "href": "/productos/ficha/botineros",
+          "text": "Bolsos botineros"
+        },
+        {
+          "href": "/productos/merchandising#articulos-clubes",
+          "text": "Merchandising para hinchas"
+        },
+        {
+          "href": "/productos/indumentaria",
+          "text": "Ver catálogo→"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "servicios-perfil",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/soluciones/clubes-y-equipos",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Soluciones",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/soluciones"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Clubes y Equipos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/soluciones/clubes-y-equipos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/soluciones/empresas",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos/ficha/empresarial",
+          "text": "Indumentaria corporativa"
+        },
+        {
+          "href": "/productos/ficha/regalos-empresariales",
+          "text": "Regalos empresariales"
+        },
+        {
+          "href": "/productos/indumentaria",
+          "text": "Ver catálogo→"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "servicios-perfil",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/soluciones/empresas",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Soluciones",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/soluciones"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Empresas",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/soluciones/empresas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/soluciones/comercios",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos/ficha/vidrieras",
+          "text": "Ploteo de vidrieras"
+        },
+        {
+          "href": "/productos/ficha/marquesinas",
+          "text": "Marquesinas y cartelería"
+        },
+        {
+          "href": "/productos/ficha/empresarial",
+          "text": "Uniformes para staff"
+        },
+        {
+          "href": "/productos/grafica",
+          "text": "Ver catálogo→"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "servicios-perfil",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/soluciones/comercios",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Soluciones",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/soluciones"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Comercios",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/soluciones/comercios"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/soluciones/eventos",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos/ficha/stands-y-carteleria",
+          "text": "Armado de stands"
+        },
+        {
+          "href": "/productos/grafica",
+          "text": "Ver catálogo→"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "servicios-perfil",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/soluciones/eventos",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Soluciones",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/soluciones"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Eventos",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/soluciones/eventos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "/soluciones/obras",
+      "status": 200,
+      "links": [
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        },
+        {
+          "href": "/productos/ficha/lonas",
+          "text": "Frentes de obra en lona"
+        },
+        {
+          "href": "/productos/grafica",
+          "text": "Ver catálogo→"
+        },
+        {
+          "href": "/productos",
+          "text": "Catálogo"
+        }
+      ],
+      "anchors": [
+        "servicios-perfil",
+        "_R_"
+      ],
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/soluciones/obras",
+      "breadcrumbJson": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Soluciones",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/soluciones"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Obras",
+              "item": "https://f3l1p3-f4.github.io/Chiks-web/soluciones/obras"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "width": 390,
+      "opened": true,
+      "links": [
+        {
+          "text": "Egresados",
+          "href": "/productos/ficha/egresados"
+        },
+        {
+          "text": "Deportiva",
+          "href": "/productos/ficha/deportiva"
+        },
+        {
+          "text": "Empresarial",
+          "href": "/productos/ficha/empresarial"
+        },
+        {
+          "text": "BandasConsulta general",
+          "href": "/productos/ficha/bandas"
+        },
+        {
+          "text": "Personalizada",
+          "href": "/productos/ficha/personalizada"
+        }
+      ],
+      "focus": "solid"
+    },
+    {
+      "width": 1440,
+      "opened": true,
+      "links": [
+        {
+          "text": "Egresados",
+          "href": "/productos/ficha/egresados"
+        },
+        {
+          "text": "Deportiva",
+          "href": "/productos/ficha/deportiva"
+        },
+        {
+          "text": "Empresarial",
+          "href": "/productos/ficha/empresarial"
+        },
+        {
+          "text": "BandasConsulta general",
+          "href": "/productos/ficha/bandas"
+        },
+        {
+          "text": "Personalizada",
+          "href": "/productos/ficha/personalizada"
+        }
+      ],
+      "focus": "solid"
+    }
+  ],
+  "navigation": [
+    "Atrás recupera categoría",
+    "Query tiene prioridad sobre hash; anclas de agrupaciones no existen en el mosaico",
+    "Menú móvil navega y se cierra"
+  ],
+  "mobileLinks": [
+    {
+      "text": "Indumentaria",
+      "href": "/productos/indumentaria"
+    },
+    {
+      "text": "Merchandising",
+      "href": "/productos/merchandising"
+    },
+    {
+      "text": "Gráfica",
+      "href": "/productos/grafica"
+    }
+  ],
+  "exceptions": []
+}

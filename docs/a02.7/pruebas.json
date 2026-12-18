@@ -1,0 +1,271 @@
+{
+  "preview": [
+    {
+      "width": 320,
+      "overflow": false,
+      "broken": 0,
+      "pairs": [
+        {
+          "slug": "gorras",
+          "current": {
+            "w": 68,
+            "h": 80
+          },
+          "proposed": {
+            "w": 68,
+            "h": 80
+          },
+          "sampleSize": [
+            1254,
+            1254
+          ],
+          "titleFits": true
+        },
+        {
+          "slug": "tazas",
+          "current": {
+            "w": 68,
+            "h": 80
+          },
+          "proposed": {
+            "w": 68,
+            "h": 80
+          },
+          "sampleSize": [
+            1254,
+            1254
+          ],
+          "titleFits": true
+        },
+        {
+          "slug": "buzos-y-hoodies",
+          "current": {
+            "w": 68,
+            "h": 80
+          },
+          "proposed": {
+            "w": 68,
+            "h": 80
+          },
+          "sampleSize": [
+            1254,
+            1254
+          ],
+          "titleFits": true
+        },
+        {
+          "slug": "lonas",
+          "current": {
+            "w": 68,
+            "h": 80
+          },
+          "proposed": {
+            "w": 68,
+            "h": 80
+          },
+          "sampleSize": [
+            1254,
+            1254
+          ],
+          "titleFits": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "broken": 0,
+      "pairs": [
+        {
+          "slug": "gorras",
+          "current": {
+            "w": 80,
+            "h": 80
+          },
+          "proposed": {
+            "w": 80,
+            "h": 80
+          },
+          "sampleSize": [
+            1254,
+            1254
+          ],
+          "titleFits": true
+        },
+        {
+          "slug": "tazas",
+          "current": {
+            "w": 80,
+            "h": 80
+          },
+          "proposed": {
+            "w": 80,
+            "h": 80
+          },
+          "sampleSize": [
+            1254,
+            1254
+          ],
+          "titleFits": true
+        },
+        {
+          "slug": "buzos-y-hoodies",
+          "current": {
+            "w": 80,
+            "h": 80
+          },
+          "proposed": {
+            "w": 80,
+            "h": 80
+          },
+          "sampleSize": [
+            1254,
+            1254
+          ],
+          "titleFits": true
+        },
+        {
+          "slug": "lonas",
+          "current": {
+            "w": 80,
+            "h": 80
+          },
+          "proposed": {
+            "w": 80,
+            "h": 80
+          },
+          "sampleSize": [
+            1254,
+            1254
+          ],
+          "titleFits": true
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "overflow": false,
+      "broken": 0,
+      "pairs": [
+        {
+          "slug": "gorras",
+          "current": {
+            "w": 88,
+            "h": 88
+          },
+          "proposed": {
+            "w": 88,
+            "h": 88
+          },
+          "sampleSize": [
+            1254,
+            1254
+          ],
+          "titleFits": true
+        },
+        {
+          "slug": "tazas",
+          "current": {
+            "w": 88,
+            "h": 88
+          },
+          "proposed": {
+            "w": 88,
+            "h": 88
+          },
+          "sampleSize": [
+            1254,
+            1254
+          ],
+          "titleFits": true
+        },
+        {
+          "slug": "buzos-y-hoodies",
+          "current": {
+            "w": 88,
+            "h": 88
+          },
+          "proposed": {
+            "w": 88,
+            "h": 88
+          },
+          "sampleSize": [
+            1254,
+            1254
+          ],
+          "titleFits": true
+        },
+        {
+          "slug": "lonas",
+          "current": {
+            "w": 88,
+            "h": 88
+          },
+          "proposed": {
+            "w": 88,
+            "h": 88
+          },
+          "sampleSize": [
+            1254,
+            1254
+          ],
+          "titleFits": true
+        }
+      ]
+    }
+  ],
+  "catalog": [
+    {
+      "category": "indumentaria",
+      "ids": [
+        "remeras-personalizadas",
+        "camperas",
+        "conjuntos-deportivos"
+      ],
+      "photos": 1,
+      "guides": 2
+    },
+    {
+      "category": "merchandising",
+      "ids": [
+        "gorras",
+        "tazas",
+        "buzos-y-hoodies",
+        "llaveros",
+        "neceseres",
+        "banderas",
+        "regalos-empresariales",
+        "botineros",
+        "mochilas",
+        "toallones",
+        "banderas-deportivas"
+      ],
+      "photos": 3,
+      "guides": 8
+    },
+    {
+      "category": "grafica",
+      "ids": [
+        "lonas",
+        "banners",
+        "vinilos",
+        "microperforados",
+        "backlite",
+        "marquesinas",
+        "vidrieras",
+        "ploteo-vehicular",
+        "stands-y-carteleria"
+      ],
+      "photos": 3,
+      "guides": 6
+    }
+  ],
+  "checks": [
+    "Cuatro propuestas cargadas",
+    "Comparación en marcos 88×88, 80×80 y 68×80",
+    "Sin desbordes a 320, 390 y 1440 px",
+    "Selector y detalles operables por teclado con foco visible",
+    "Catálogo conserva 23 tarjetas, 7 fotografías y 16 guías",
+    "Ninguna excepción JavaScript"
+  ]
+}

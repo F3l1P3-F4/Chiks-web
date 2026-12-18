@@ -1,0 +1,9 @@
+{
+  "checked": 172,
+  "changed": [
+    "src/app/soluciones/page.tsx",
+    "src/components/SolutionCard.module.css",
+    "src/components/SolutionCard.tsx"
+  ],
+  "unexpected": []
+}

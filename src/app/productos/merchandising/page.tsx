@@ -1,3 +1,4 @@
+import { catalogFamilyDescriptions } from '@/data/catalogNavigation';
 import { pageMetadata } from '@/lib/seo';
 import React from 'react';
 import Breadcrumb from '@/components/Breadcrumb';
@@ -19,7 +20,7 @@ export default function MerchandisingPage() {
       ]} />
       
       <CatalogIntro title="Merchandising" context="MERCHANDISING INTEGRAL" metadata="ARTÍCULOS Y ACCESORIOS PERSONALIZADOS">
-          Desarrollo y producción de artículos promocionales y accesorios personalizados para empresas, eventos, marcas y entidades deportivas.
+        {catalogFamilyDescriptions.merchandising}
       </CatalogIntro>
 
       <p className="text-sm text-gray-600 mb-8">Para preparar un presupuesto, abrí una ficha y agregá el producto a Mi consulta con la cantidad y las observaciones que necesites.</p>

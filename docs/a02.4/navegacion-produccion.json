@@ -1,0 +1,13 @@
+{
+  "production": true,
+  "views": [],
+  "checks": [
+    "Header móvil abre el nuevo catálogo y cierra el menú",
+    "Atrás recupera la categoría anterior",
+    "Ancla #grafica conservada",
+    "Enter abre Lonas",
+    "Continuidad con Footer sin franja vacía"
+  ],
+  "routes": [],
+  "consoleErrors": []
+}

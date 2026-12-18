@@ -1,0 +1,369 @@
+{
+  "production": false,
+  "before": true,
+  "views": [
+    {
+      "width": 1440,
+      "home": {
+        "width": 1440,
+        "h1": "Tintas que\nhablan",
+        "overflow": false,
+        "cards": [
+          {
+            "box": {
+              "x": 129.15625,
+              "y": 623.65625,
+              "width": 340,
+              "height": 354
+            },
+            "title": "CLUBES Y EQUIPOS",
+            "color": "rgb(0, 218, 245)",
+            "radius": "60px 60px 52px 52px",
+            "titleSize": "20.88px",
+            "links": [
+              {
+                "text": "Indumentaria deportiva",
+                "href": "/productos/ficha/deportiva"
+              },
+              {
+                "text": "Banderas y estandartes",
+                "href": "/productos/ficha/banderas-deportivas"
+              },
+              {
+                "text": "Merchandising para hinchas",
+                "href": "/productos/merchandising#articulos-clubes"
+              },
+              {
+                "text": "VER SOLUCIÓN\n→",
+                "href": "/soluciones/clubes-y-equipos"
+              }
+            ]
+          },
+          {
+            "box": {
+              "x": 542.484375,
+              "y": 623.65625,
+              "width": 340,
+              "height": 354
+            },
+            "title": "EMPRESAS",
+            "color": "rgb(255, 0, 140)",
+            "radius": "60px 60px 52px 52px",
+            "titleSize": "20.88px",
+            "links": [
+              {
+                "text": "Indumentaria corporativa",
+                "href": "/productos/ficha/empresarial"
+              },
+              {
+                "text": "Regalos empresariales",
+                "href": "/productos/ficha/regalos-empresariales"
+              },
+              {
+                "text": "Gráfica para oficinas",
+                "href": "/productos?categoria=grafica"
+              },
+              {
+                "text": "VER SOLUCIÓN\n→",
+                "href": "/soluciones/empresas"
+              }
+            ]
+          },
+          {
+            "box": {
+              "x": 955.828125,
+              "y": 623.65625,
+              "width": 340,
+              "height": 354
+            },
+            "title": "COMERCIOS",
+            "color": "rgb(255, 230, 0)",
+            "radius": "60px 60px 52px 52px",
+            "titleSize": "20.88px",
+            "links": [
+              {
+                "text": "Ploteo de vidrieras",
+                "href": "/productos/ficha/vidrieras"
+              },
+              {
+                "text": "Marquesinas y cartelería",
+                "href": "/productos/grafica#carteleria-servicios"
+              },
+              {
+                "text": "Decoración interior",
+                "href": "/productos?categoria=grafica"
+              },
+              {
+                "text": "VER SOLUCIÓN\n→",
+                "href": "/soluciones/comercios"
+              }
+            ]
+          },
+          {
+            "box": {
+              "x": 129.15625,
+              "y": 1001.65625,
+              "width": 340,
+              "height": 354
+            },
+            "title": "EVENTOS",
+            "color": "rgb(255, 139, 213)",
+            "radius": "60px 60px 52px 52px",
+            "titleSize": "20.88px",
+            "links": [
+              {
+                "text": "Banners y fly banners",
+                "href": "/productos/grafica#impresion-ecosolvente"
+              },
+              {
+                "text": "Armado de stands",
+                "href": "/productos/ficha/stands-y-carteleria"
+              },
+              {
+                "text": "Souvenirs",
+                "href": "/productos/merchandising#articulos-generales"
+              },
+              {
+                "text": "VER SOLUCIÓN\n→",
+                "href": "/soluciones/eventos"
+              }
+            ]
+          },
+          {
+            "box": {
+              "x": 542.484375,
+              "y": 1001.65625,
+              "width": 340,
+              "height": 354
+            },
+            "title": "OBRAS",
+            "color": "rgb(188, 99, 255)",
+            "radius": "60px 60px 52px 52px",
+            "titleSize": "20.88px",
+            "links": [
+              {
+                "text": "Frentes de obra en lona",
+                "href": "/productos/ficha/lonas"
+              },
+              {
+                "text": "Cartelería de seguridad",
+                "href": "/productos/grafica#carteleria-servicios"
+              },
+              {
+                "text": "Señalética",
+                "href": "/productos/grafica#carteleria-servicios"
+              },
+              {
+                "text": "VER SOLUCIÓN\n→",
+                "href": "/soluciones/obras"
+              }
+            ]
+          }
+        ],
+        "products": [],
+        "groups": []
+      },
+      "catalog": {
+        "width": 1440,
+        "h1": "Catálogo",
+        "overflow": false,
+        "cards": [],
+        "products": [
+          "remeras-personalizadas",
+          "camperas",
+          "conjuntos-deportivos"
+        ],
+        "groups": [
+          "Egresados",
+          "Deportiva",
+          "Empresarial",
+          "Bandas",
+          "Personalizada"
+        ]
+      }
+    },
+    {
+      "width": 390,
+      "home": {
+        "width": 390,
+        "h1": "Tintas que\nhablan",
+        "overflow": false,
+        "cards": [
+          {
+            "box": {
+              "x": 17.5,
+              "y": 734.8125,
+              "width": 340,
+              "height": 354
+            },
+            "title": "CLUBES Y EQUIPOS",
+            "color": "rgb(0, 218, 245)",
+            "radius": "60px 60px 52px 52px",
+            "titleSize": "20px",
+            "links": [
+              {
+                "text": "Indumentaria deportiva",
+                "href": "/productos/ficha/deportiva"
+              },
+              {
+                "text": "Banderas y estandartes",
+                "href": "/productos/ficha/banderas-deportivas"
+              },
+              {
+                "text": "Merchandising para hinchas",
+                "href": "/productos/merchandising#articulos-clubes"
+              },
+              {
+                "text": "VER SOLUCIÓN\n→",
+                "href": "/soluciones/clubes-y-equipos"
+              }
+            ]
+          },
+          {
+            "box": {
+              "x": 17.5,
+              "y": 1112.8125,
+              "width": 340,
+              "height": 354
+            },
+            "title": "EMPRESAS",
+            "color": "rgb(255, 0, 140)",
+            "radius": "60px 60px 52px 52px",
+            "titleSize": "20px",
+            "links": [
+              {
+                "text": "Indumentaria corporativa",
+                "href": "/productos/ficha/empresarial"
+              },
+              {
+                "text": "Regalos empresariales",
+                "href": "/productos/ficha/regalos-empresariales"
+              },
+              {
+                "text": "Gráfica para oficinas",
+                "href": "/productos?categoria=grafica"
+              },
+              {
+                "text": "VER SOLUCIÓN\n→",
+                "href": "/soluciones/empresas"
+              }
+            ]
+          },
+          {
+            "box": {
+              "x": 17.5,
+              "y": 1490.8125,
+              "width": 340,
+              "height": 354
+            },
+            "title": "COMERCIOS",
+            "color": "rgb(255, 230, 0)",
+            "radius": "60px 60px 52px 52px",
+            "titleSize": "20px",
+            "links": [
+              {
+                "text": "Ploteo de vidrieras",
+                "href": "/productos/ficha/vidrieras"
+              },
+              {
+                "text": "Marquesinas y cartelería",
+                "href": "/productos/grafica#carteleria-servicios"
+              },
+              {
+                "text": "Decoración interior",
+                "href": "/productos?categoria=grafica"
+              },
+              {
+                "text": "VER SOLUCIÓN\n→",
+                "href": "/soluciones/comercios"
+              }
+            ]
+          },
+          {
+            "box": {
+              "x": 17.5,
+              "y": 1868.8125,
+              "width": 340,
+              "height": 354
+            },
+            "title": "EVENTOS",
+            "color": "rgb(255, 139, 213)",
+            "radius": "60px 60px 52px 52px",
+            "titleSize": "20px",
+            "links": [
+              {
+                "text": "Banners y fly banners",
+                "href": "/productos/grafica#impresion-ecosolvente"
+              },
+              {
+                "text": "Armado de stands",
+                "href": "/productos/ficha/stands-y-carteleria"
+              },
+              {
+                "text": "Souvenirs",
+                "href": "/productos/merchandising#articulos-generales"
+              },
+              {
+                "text": "VER SOLUCIÓN\n→",
+                "href": "/soluciones/eventos"
+              }
+            ]
+          },
+          {
+            "box": {
+              "x": 17.5,
+              "y": 2246.8125,
+              "width": 340,
+              "height": 354
+            },
+            "title": "OBRAS",
+            "color": "rgb(188, 99, 255)",
+            "radius": "60px 60px 52px 52px",
+            "titleSize": "20px",
+            "links": [
+              {
+                "text": "Frentes de obra en lona",
+                "href": "/productos/ficha/lonas"
+              },
+              {
+                "text": "Cartelería de seguridad",
+                "href": "/productos/grafica#carteleria-servicios"
+              },
+              {
+                "text": "Señalética",
+                "href": "/productos/grafica#carteleria-servicios"
+              },
+              {
+                "text": "VER SOLUCIÓN\n→",
+                "href": "/soluciones/obras"
+              }
+            ]
+          }
+        ],
+        "products": [],
+        "groups": []
+      },
+      "catalog": {
+        "width": 390,
+        "h1": "Catálogo",
+        "overflow": false,
+        "cards": [],
+        "products": [
+          "remeras-personalizadas",
+          "camperas",
+          "conjuntos-deportivos"
+        ],
+        "groups": [
+          "Egresados",
+          "Deportiva",
+          "Empresarial",
+          "Bandas",
+          "Personalizada"
+        ]
+      }
+    }
+  ],
+  "profiles": [],
+  "routes": [],
+  "console": []
+}

@@ -1,0 +1,76 @@
+{
+  "general": [
+    {
+      "slug": "camperas",
+      "valid": true,
+      "quantity": "20",
+      "notes": "Observaciones de evaluación visual. Solicito asesoramiento.",
+      "actions": [
+        {
+          "text": "Agregar a mi consulta→",
+          "disabled": false,
+          "form": "seleccion-form-camperas"
+        },
+        {
+          "text": "Solicitar presupuesto→",
+          "disabled": false,
+          "form": "seleccion-form-camperas"
+        }
+      ]
+    },
+    {
+      "slug": "conjuntos-deportivos",
+      "valid": true,
+      "quantity": "20",
+      "notes": "Observaciones de evaluación visual. Solicito asesoramiento.",
+      "actions": [
+        {
+          "text": "Agregar a mi consulta→",
+          "disabled": false,
+          "form": "seleccion-form-conjuntos-deportivos"
+        },
+        {
+          "text": "Solicitar presupuesto→",
+          "disabled": false,
+          "form": "seleccion-form-conjuntos-deportivos"
+        }
+      ]
+    },
+    {
+      "slug": "buzos-y-hoodies",
+      "valid": true,
+      "quantity": "20",
+      "notes": "Observaciones de evaluación visual. Solicito asesoramiento.",
+      "actions": [
+        {
+          "text": "Agregar a mi consulta→",
+          "disabled": false,
+          "form": "seleccion-form-buzos-y-hoodies"
+        },
+        {
+          "text": "Solicitar presupuesto→",
+          "disabled": false,
+          "form": "seleccion-form-buzos-y-hoodies"
+        }
+      ]
+    }
+  ],
+  "remeras": [
+    "Galería cambia a la fotografía real seleccionada",
+    "Selección por flechas en grupo de modelos",
+    "Tres pasos y revisión con cantidad 20 y preferencias reflejadas, sin guardar"
+  ],
+  "review": {
+    "text": "Inicio\n/\nProductos\n/\nIndumentaria\n/\nPersonalizada\n/\nRemeras Personalizadas\nREMERAS PERSONALIZADAS\n\nRemeras personalizadas para uniformes, egresados, eventos y merchandising.\n\nRevisá tu configuración\nProducto\nRemeras Personalizadas\nCantidad total\n20\nModelo solicitado\nCorte amplio\nMaterial solicitado\nAlgodón\nColor\nAzul Francia\nTécnica de personalización\nDTF\nUbicación del diseño\nFrente\nObservaciones\nObservaciones de evaluación visual.\nAGREGAR A MI CONSULTA\nSOLICITAR PRESUPUESTO\nVolver a editar\nBorrador sin guardar.\nCancelar edición\n\nSelección lista para revisar. Todavía no se guardó.\n\nTu selección\n\nSe actualiza mientras completás las opciones.\n\nProducto\nRemeras Personalizadas\nCantidad total\n20\nModelo solicitado\nCorte amplio\nMaterial solicitado\nAlgodón\nColor\nAzul Francia\nTécnica de personalización\nDTF\nUbicación del diseño\nFrente\nObservaciones\nObservaciones de evaluación visual.\n\nPrecio: Consultar. La selección expresa lo que necesitás; disponibilidad y condiciones se confirman con el equipo.\n\nDudas sobre remeras personalizadas\n\nLas respuestas específicas todavía necesitan confirmación. Podés incluir tu pregunta en las observaciones.\n\n¿Se puede sublimar sobre una remera negra?\n¿Cuánto demora el pedido?\nTambién te puede interesar\nSin imagen disponible\nINDUMENTARIA\nCamperas\n\nCamperas de abrigo y rompevientos con logo bordado.\n\nVER FICHA\n→\nSin imagen disponible\nINDUMENTARIA\nConjuntos Deportivos\n\nEquipos completos de fútbol, básquet o vóley.\n\nVER FICHA\n→\nSin imagen disponible\nMERCHANDISING\nBotineros\n\nComplemento perfecto para tu equipo deportivo.\n\nVER FICHA\n→",
+    "buttons": [
+      "",
+      "",
+      "Agregar a mi consulta",
+      "Solicitar presupuesto",
+      "Volver a editar",
+      "Cancelar edición"
+    ],
+    "persisted": null
+  },
+  "exceptions": []
+}

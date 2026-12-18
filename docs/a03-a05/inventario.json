@@ -1,0 +1,1137 @@
+{
+  "products": [
+    {
+      "title": "Remeras Personalizadas",
+      "slug": "remeras-personalizadas",
+      "category": "indumentaria",
+      "commercialCategory": "Indumentaria",
+      "href": "/productos/indumentaria/remeras-personalizadas",
+      "inMosaic": true,
+      "inIntermediate": true,
+      "intermediate": "/productos/indumentaria",
+      "groupRefs": [
+        {
+          "id": "egresados",
+          "title": "Egresados",
+          "route": "/productos/ficha/egresados"
+        },
+        {
+          "id": "empresarial",
+          "title": "Empresarial",
+          "route": "/productos/ficha/empresarial"
+        },
+        {
+          "id": "personalizada",
+          "title": "Personalizada",
+          "route": "/productos/ficha/personalizada"
+        }
+      ],
+      "incoming": [
+        "CatalogMosaic: /productos?categoria=indumentaria",
+        "Línea Egresados: /productos/ficha/egresados",
+        "Línea Empresarial: /productos/ficha/empresarial",
+        "Línea Personalizada: /productos/ficha/personalizada",
+        "Relacionado en /productos/ficha/camperas",
+        "Intermedia /productos/indumentaria"
+      ],
+      "guide": {
+        "src": {
+          "src": "/images/catalogo/guias/remeras-personalizadas.webp"
+        },
+        "alt": "Imagen ilustrativa de Remeras Personalizadas, generada con IA y sin marca",
+        "illustrative": true
+      },
+      "renderedIncoming": [
+        {
+          "source": "/productos",
+          "label": "Remeras Personalizadas"
+        },
+        {
+          "source": "/productos/indumentaria",
+          "label": "Remeras Personalizadas"
+        },
+        {
+          "source": "/productos/ficha/egresados",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/ficha/empresarial",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/ficha/personalizada",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/ficha/camperas",
+          "label": "Ver ficha →"
+        }
+      ],
+      "afterRetirement": "Accesible directamente desde /productos?categoria=indumentaria"
+    },
+    {
+      "title": "Gorras",
+      "slug": "gorras",
+      "category": "merchandising",
+      "commercialCategory": "Merchandising",
+      "href": "/productos/ficha/gorras",
+      "inMosaic": true,
+      "inIntermediate": true,
+      "intermediate": "/productos/merchandising",
+      "groupRefs": [],
+      "incoming": [
+        "CatalogMosaic: /productos?categoria=merchandising",
+        "Intermedia /productos/merchandising"
+      ],
+      "guide": {
+        "src": {
+          "src": "/images/catalogo/guias/gorras.webp"
+        },
+        "alt": "Imagen ilustrativa de Gorras, generada con IA y sin marca",
+        "illustrative": true
+      },
+      "renderedIncoming": [
+        {
+          "source": "/productos/merchandising",
+          "label": "Ver ficha →"
+        }
+      ],
+      "afterRetirement": "Accesible directamente desde /productos?categoria=merchandising"
+    },
+    {
+      "title": "Tazas",
+      "slug": "tazas",
+      "category": "merchandising",
+      "commercialCategory": "Merchandising",
+      "href": "/productos/ficha/tazas",
+      "inMosaic": true,
+      "inIntermediate": true,
+      "intermediate": "/productos/merchandising",
+      "groupRefs": [],
+      "incoming": [
+        "CatalogMosaic: /productos?categoria=merchandising",
+        "Relacionado en /productos/ficha/regalos-empresariales",
+        "Intermedia /productos/merchandising"
+      ],
+      "guide": {
+        "src": {
+          "src": "/images/catalogo/guias/tazas.webp"
+        },
+        "alt": "Imagen ilustrativa de Tazas, generada con IA y sin marca",
+        "illustrative": true
+      },
+      "renderedIncoming": [
+        {
+          "source": "/productos/merchandising",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/ficha/regalos-empresariales",
+          "label": "Ver ficha →"
+        }
+      ],
+      "afterRetirement": "Accesible directamente desde /productos?categoria=merchandising"
+    },
+    {
+      "title": "Buzos y Hoodies",
+      "slug": "buzos-y-hoodies",
+      "category": "merchandising",
+      "commercialCategory": "Merchandising",
+      "href": "/productos/ficha/buzos-y-hoodies",
+      "inMosaic": true,
+      "inIntermediate": true,
+      "intermediate": "/productos/merchandising",
+      "groupRefs": [],
+      "incoming": [
+        "CatalogMosaic: /productos?categoria=merchandising",
+        "Intermedia /productos/merchandising"
+      ],
+      "guide": {
+        "src": {
+          "src": "/images/catalogo/guias/buzos-y-hoodies.webp"
+        },
+        "alt": "Imagen ilustrativa de Buzos y Hoodies, generada con IA y sin marca",
+        "illustrative": true
+      },
+      "renderedIncoming": [
+        {
+          "source": "/productos/merchandising",
+          "label": "Ver ficha →"
+        }
+      ],
+      "afterRetirement": "Accesible directamente desde /productos?categoria=merchandising"
+    },
+    {
+      "title": "Llaveros",
+      "slug": "llaveros",
+      "category": "merchandising",
+      "commercialCategory": "Merchandising",
+      "href": "/productos/ficha/llaveros",
+      "inMosaic": true,
+      "inIntermediate": true,
+      "intermediate": "/productos/merchandising",
+      "groupRefs": [],
+      "incoming": [
+        "CatalogMosaic: /productos?categoria=merchandising",
+        "Intermedia /productos/merchandising"
+      ],
+      "guide": {
+        "src": {
+          "src": "/images/catalogo/guias/llaveros.webp"
+        },
+        "alt": "Imagen ilustrativa de Llaveros, generada con IA y sin marca",
+        "illustrative": true
+      },
+      "renderedIncoming": [
+        {
+          "source": "/productos/merchandising",
+          "label": "Ver ficha →"
+        }
+      ],
+      "afterRetirement": "Accesible directamente desde /productos?categoria=merchandising"
+    },
+    {
+      "title": "Neceseres",
+      "slug": "neceseres",
+      "category": "merchandising",
+      "commercialCategory": "Merchandising",
+      "href": "/productos/ficha/neceseres",
+      "inMosaic": true,
+      "inIntermediate": true,
+      "intermediate": "/productos/merchandising",
+      "groupRefs": [],
+      "incoming": [
+        "CatalogMosaic: /productos?categoria=merchandising",
+        "Intermedia /productos/merchandising"
+      ],
+      "guide": {
+        "src": {
+          "src": "/images/catalogo/guias/neceseres.webp"
+        },
+        "alt": "Imagen ilustrativa de Neceseres, generada con IA y sin marca",
+        "illustrative": true
+      },
+      "renderedIncoming": [
+        {
+          "source": "/productos/merchandising",
+          "label": "Ver ficha →"
+        }
+      ],
+      "afterRetirement": "Accesible directamente desde /productos?categoria=merchandising"
+    },
+    {
+      "title": "Botineros",
+      "slug": "botineros",
+      "category": "merchandising",
+      "commercialCategory": "Merchandising",
+      "href": "/productos/ficha/botineros",
+      "inMosaic": true,
+      "inIntermediate": true,
+      "intermediate": "/productos/merchandising",
+      "groupRefs": [],
+      "incoming": [
+        "CatalogMosaic: /productos?categoria=merchandising",
+        "Relacionado en /productos/indumentaria/remeras-personalizadas",
+        "Relacionado en /productos/ficha/mochilas",
+        "Relacionado en /productos/ficha/toallones",
+        "Relacionado en /productos/ficha/banderas-deportivas",
+        "Relacionado en /productos/ficha/conjuntos-deportivos",
+        "/soluciones/clubes-y-equipos: Bolsos botineros",
+        "Intermedia /productos/merchandising"
+      ],
+      "guide": {
+        "src": {
+          "src": "/images/catalogo/guias/botineros.webp"
+        },
+        "alt": "Imagen ilustrativa de Botineros, generada con IA y sin marca",
+        "illustrative": true
+      },
+      "renderedIncoming": [
+        {
+          "source": "/productos/merchandising",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/indumentaria/remeras-personalizadas",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/ficha/mochilas",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/ficha/toallones",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/ficha/banderas-deportivas",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/ficha/conjuntos-deportivos",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/soluciones/clubes-y-equipos",
+          "label": "Bolsos botineros"
+        }
+      ],
+      "afterRetirement": "Accesible directamente desde /productos?categoria=merchandising"
+    },
+    {
+      "title": "Mochilas",
+      "slug": "mochilas",
+      "category": "merchandising",
+      "commercialCategory": "Merchandising",
+      "href": "/productos/ficha/mochilas",
+      "inMosaic": true,
+      "inIntermediate": true,
+      "intermediate": "/productos/merchandising",
+      "groupRefs": [],
+      "incoming": [
+        "CatalogMosaic: /productos?categoria=merchandising",
+        "Relacionado en /productos/ficha/botineros",
+        "Relacionado en /productos/ficha/toallones",
+        "Relacionado en /productos/ficha/conjuntos-deportivos",
+        "Intermedia /productos/merchandising"
+      ],
+      "guide": {
+        "src": {
+          "src": "/images/catalogo/guias/mochilas.webp"
+        },
+        "alt": "Imagen ilustrativa de Mochilas, generada con IA y sin marca",
+        "illustrative": true
+      },
+      "renderedIncoming": [
+        {
+          "source": "/productos/merchandising",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/ficha/botineros",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/ficha/toallones",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/ficha/conjuntos-deportivos",
+          "label": "Ver ficha →"
+        }
+      ],
+      "afterRetirement": "Accesible directamente desde /productos?categoria=merchandising"
+    },
+    {
+      "title": "Toallones",
+      "slug": "toallones",
+      "category": "merchandising",
+      "commercialCategory": "Merchandising",
+      "href": "/productos/ficha/toallones",
+      "inMosaic": true,
+      "inIntermediate": true,
+      "intermediate": "/productos/merchandising",
+      "groupRefs": [],
+      "incoming": [
+        "CatalogMosaic: /productos?categoria=merchandising",
+        "Relacionado en /productos/ficha/botineros",
+        "Relacionado en /productos/ficha/mochilas",
+        "Intermedia /productos/merchandising"
+      ],
+      "guide": {
+        "src": {
+          "src": "/images/catalogo/guias/toallones.webp"
+        },
+        "alt": "Imagen ilustrativa de Toallones, generada con IA y sin marca",
+        "illustrative": true
+      },
+      "renderedIncoming": [
+        {
+          "source": "/productos/merchandising",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/ficha/botineros",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/ficha/mochilas",
+          "label": "Ver ficha →"
+        }
+      ],
+      "afterRetirement": "Accesible directamente desde /productos?categoria=merchandising"
+    },
+    {
+      "title": "Banderas",
+      "slug": "banderas-deportivas",
+      "category": "merchandising",
+      "commercialCategory": "Merchandising",
+      "href": "/productos/ficha/banderas-deportivas",
+      "inMosaic": true,
+      "inIntermediate": true,
+      "intermediate": "/productos/merchandising",
+      "groupRefs": [],
+      "incoming": [
+        "CatalogMosaic: /productos?categoria=merchandising",
+        "Relacionado en /productos/ficha/conjuntos-deportivos",
+        "/soluciones/clubes-y-equipos: Banderas y estandartes",
+        "Intermedia /productos/merchandising"
+      ],
+      "guide": {
+        "src": {
+          "src": "/images/catalogo/guias/banderas-deportivas.webp"
+        },
+        "alt": "Imagen ilustrativa de Banderas deportivas, generada con IA y sin marca",
+        "illustrative": true
+      },
+      "renderedIncoming": [
+        {
+          "source": "/",
+          "label": "Banderas y estandartes"
+        },
+        {
+          "source": "/productos/merchandising",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/ficha/conjuntos-deportivos",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/soluciones/clubes-y-equipos",
+          "label": "Banderas y estandartes"
+        }
+      ],
+      "afterRetirement": "Accesible directamente desde /productos?categoria=merchandising"
+    },
+    {
+      "title": "Lonas",
+      "slug": "lonas",
+      "category": "grafica",
+      "commercialCategory": "Impresión ecosolvente",
+      "href": "/productos/ficha/lonas",
+      "inMosaic": true,
+      "inIntermediate": true,
+      "intermediate": "/productos/grafica",
+      "groupRefs": [],
+      "incoming": [
+        "CatalogMosaic: /productos?categoria=grafica",
+        "Relacionado en /productos/ficha/banners",
+        "/soluciones/obras: Frentes de obra en lona",
+        "Intermedia /productos/grafica"
+      ],
+      "guide": {
+        "src": {
+          "src": "/images/catalogo/guias/lonas.webp"
+        },
+        "alt": "Imagen ilustrativa de Lonas, generada con IA y sin marca",
+        "illustrative": true
+      },
+      "renderedIncoming": [
+        {
+          "source": "/",
+          "label": "Frentes de obra en lona"
+        },
+        {
+          "source": "/productos/grafica",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/ficha/banners",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/soluciones/obras",
+          "label": "Frentes de obra en lona"
+        }
+      ],
+      "afterRetirement": "Accesible directamente desde /productos?categoria=grafica"
+    },
+    {
+      "title": "Banners",
+      "slug": "banners",
+      "category": "grafica",
+      "commercialCategory": "Impresión ecosolvente",
+      "href": "/productos/ficha/banners",
+      "inMosaic": true,
+      "inIntermediate": true,
+      "intermediate": "/productos/grafica",
+      "groupRefs": [],
+      "incoming": [
+        "CatalogMosaic: /productos?categoria=grafica",
+        "Relacionado en /productos/ficha/lonas",
+        "Relacionado en /productos/ficha/stands-y-carteleria",
+        "Intermedia /productos/grafica"
+      ],
+      "guide": {
+        "src": {
+          "src": "/images/catalogo/guias/banners.webp"
+        },
+        "alt": "Imagen ilustrativa de Banners, generada con IA y sin marca",
+        "illustrative": true
+      },
+      "renderedIncoming": [
+        {
+          "source": "/productos/grafica",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/ficha/lonas",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/ficha/stands-y-carteleria",
+          "label": "Ver ficha →"
+        }
+      ],
+      "afterRetirement": "Accesible directamente desde /productos?categoria=grafica"
+    },
+    {
+      "title": "Vinilos",
+      "slug": "vinilos",
+      "category": "grafica",
+      "commercialCategory": "Impresión ecosolvente",
+      "href": "/productos/ficha/vinilos",
+      "inMosaic": true,
+      "inIntermediate": true,
+      "intermediate": "/productos/grafica",
+      "groupRefs": [],
+      "incoming": [
+        "CatalogMosaic: /productos?categoria=grafica",
+        "Relacionado en /productos/ficha/vidrieras",
+        "Intermedia /productos/grafica"
+      ],
+      "guide": {
+        "src": {
+          "src": "/images/catalogo/guias/vinilos.webp"
+        },
+        "alt": "Imagen ilustrativa de Vinilos, generada con IA y sin marca",
+        "illustrative": true
+      },
+      "renderedIncoming": [
+        {
+          "source": "/productos/grafica",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/ficha/vidrieras",
+          "label": "Ver ficha →"
+        }
+      ],
+      "afterRetirement": "Accesible directamente desde /productos?categoria=grafica"
+    },
+    {
+      "title": "Microperforados",
+      "slug": "microperforados",
+      "category": "grafica",
+      "commercialCategory": "Impresión ecosolvente",
+      "href": "/productos/ficha/microperforados",
+      "inMosaic": true,
+      "inIntermediate": true,
+      "intermediate": "/productos/grafica",
+      "groupRefs": [],
+      "incoming": [
+        "CatalogMosaic: /productos?categoria=grafica",
+        "Relacionado en /productos/ficha/vidrieras",
+        "Intermedia /productos/grafica"
+      ],
+      "guide": {
+        "src": {
+          "src": "/images/catalogo/guias/microperforados.webp"
+        },
+        "alt": "Imagen ilustrativa de Microperforados, generada con IA y sin marca",
+        "illustrative": true
+      },
+      "renderedIncoming": [
+        {
+          "source": "/productos/grafica",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/ficha/vidrieras",
+          "label": "Ver ficha →"
+        }
+      ],
+      "afterRetirement": "Accesible directamente desde /productos?categoria=grafica"
+    },
+    {
+      "title": "Backlite",
+      "slug": "backlite",
+      "category": "grafica",
+      "commercialCategory": "Impresión ecosolvente",
+      "href": "/productos/ficha/backlite",
+      "inMosaic": true,
+      "inIntermediate": true,
+      "intermediate": "/productos/grafica",
+      "groupRefs": [],
+      "incoming": [
+        "CatalogMosaic: /productos?categoria=grafica",
+        "Relacionado en /productos/ficha/marquesinas",
+        "Intermedia /productos/grafica"
+      ],
+      "guide": {
+        "src": {
+          "src": "/images/catalogo/guias/backlite.webp"
+        },
+        "alt": "Imagen ilustrativa de Backlite, generada con IA y sin marca",
+        "illustrative": true
+      },
+      "renderedIncoming": [
+        {
+          "source": "/productos/grafica",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/ficha/marquesinas",
+          "label": "Ver ficha →"
+        }
+      ],
+      "afterRetirement": "Accesible directamente desde /productos?categoria=grafica"
+    },
+    {
+      "title": "Marquesinas",
+      "slug": "marquesinas",
+      "category": "grafica",
+      "commercialCategory": "Cartelería y servicios",
+      "href": "/productos/ficha/marquesinas",
+      "inMosaic": true,
+      "inIntermediate": true,
+      "intermediate": "/productos/grafica",
+      "groupRefs": [],
+      "incoming": [
+        "CatalogMosaic: /productos?categoria=grafica",
+        "Relacionado en /productos/ficha/backlite",
+        "/soluciones/comercios: Marquesinas y cartelería",
+        "Intermedia /productos/grafica"
+      ],
+      "guide": {
+        "src": {
+          "src": "/images/catalogo/guias/marquesinas.webp"
+        },
+        "alt": "Imagen ilustrativa de Marquesinas, generada con IA y sin marca",
+        "illustrative": true
+      },
+      "renderedIncoming": [
+        {
+          "source": "/productos/grafica",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/ficha/backlite",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/soluciones/comercios",
+          "label": "Marquesinas y cartelería"
+        }
+      ],
+      "afterRetirement": "Accesible directamente desde /productos?categoria=grafica"
+    },
+    {
+      "title": "Vidrieras",
+      "slug": "vidrieras",
+      "category": "grafica",
+      "commercialCategory": "Cartelería y servicios",
+      "href": "/productos/ficha/vidrieras",
+      "inMosaic": true,
+      "inIntermediate": true,
+      "intermediate": "/productos/grafica",
+      "groupRefs": [],
+      "incoming": [
+        "CatalogMosaic: /productos?categoria=grafica",
+        "Relacionado en /productos/ficha/vinilos",
+        "Relacionado en /productos/ficha/microperforados",
+        "Relacionado en /productos/ficha/marquesinas",
+        "/soluciones/comercios: Ploteo de vidrieras",
+        "Intermedia /productos/grafica"
+      ],
+      "guide": {
+        "src": {
+          "src": "/images/catalogo/guias/vidrieras.webp"
+        },
+        "alt": "Imagen ilustrativa de Vidrieras, generada con IA y sin marca",
+        "illustrative": true
+      },
+      "renderedIncoming": [
+        {
+          "source": "/",
+          "label": "Ploteo de vidrieras"
+        },
+        {
+          "source": "/productos/grafica",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/ficha/vinilos",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/ficha/microperforados",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/ficha/marquesinas",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/soluciones/comercios",
+          "label": "Ploteo de vidrieras"
+        }
+      ],
+      "afterRetirement": "Accesible directamente desde /productos?categoria=grafica"
+    },
+    {
+      "title": "Ploteo Vehicular",
+      "slug": "ploteo-vehicular",
+      "category": "grafica",
+      "commercialCategory": "Cartelería y servicios",
+      "href": "/productos/ficha/ploteo-vehicular",
+      "inMosaic": true,
+      "inIntermediate": true,
+      "intermediate": "/productos/grafica",
+      "groupRefs": [],
+      "incoming": [
+        "CatalogMosaic: /productos?categoria=grafica",
+        "Intermedia /productos/grafica"
+      ],
+      "guide": {
+        "src": {
+          "src": "/images/catalogo/guias/ploteo-vehicular.webp"
+        },
+        "alt": "Imagen ilustrativa de Ploteo Vehicular, generada con IA y sin marca",
+        "illustrative": true
+      },
+      "renderedIncoming": [
+        {
+          "source": "/productos/grafica",
+          "label": "Ver ficha →"
+        }
+      ],
+      "afterRetirement": "Accesible directamente desde /productos?categoria=grafica"
+    },
+    {
+      "title": "Stands y Cartelería",
+      "slug": "stands-y-carteleria",
+      "category": "grafica",
+      "commercialCategory": "Cartelería y servicios",
+      "href": "/productos/ficha/stands-y-carteleria",
+      "inMosaic": true,
+      "inIntermediate": true,
+      "intermediate": "/productos/grafica",
+      "groupRefs": [],
+      "incoming": [
+        "CatalogMosaic: /productos?categoria=grafica",
+        "Relacionado en /productos/ficha/banners",
+        "/soluciones/eventos: Armado de stands",
+        "Intermedia /productos/grafica"
+      ],
+      "guide": {
+        "src": {
+          "src": "/images/catalogo/guias/stands-y-carteleria.webp"
+        },
+        "alt": "Imagen ilustrativa de Stands y Cartelería, generada con IA y sin marca",
+        "illustrative": true
+      },
+      "renderedIncoming": [
+        {
+          "source": "/",
+          "label": "Armado de stands"
+        },
+        {
+          "source": "/productos/grafica",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/ficha/banners",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/soluciones/eventos",
+          "label": "Armado de stands"
+        }
+      ],
+      "afterRetirement": "Accesible directamente desde /productos?categoria=grafica"
+    },
+    {
+      "title": "Camperas",
+      "slug": "camperas",
+      "category": "indumentaria",
+      "commercialCategory": "Indumentaria",
+      "href": "/productos/ficha/camperas",
+      "inMosaic": true,
+      "inIntermediate": true,
+      "intermediate": "/productos/indumentaria",
+      "groupRefs": [
+        {
+          "id": "personalizada",
+          "title": "Personalizada",
+          "route": "/productos/ficha/personalizada"
+        }
+      ],
+      "incoming": [
+        "CatalogMosaic: /productos?categoria=indumentaria",
+        "Línea Personalizada: /productos/ficha/personalizada",
+        "Relacionado en /productos/indumentaria/remeras-personalizadas",
+        "Intermedia /productos/indumentaria"
+      ],
+      "guide": {
+        "src": {
+          "src": "/images/catalogo/guias/camperas.webp"
+        },
+        "alt": "Imagen ilustrativa de Camperas, generada con IA y sin marca",
+        "illustrative": true
+      },
+      "renderedIncoming": [
+        {
+          "source": "/productos",
+          "label": "Camperas"
+        },
+        {
+          "source": "/productos/indumentaria",
+          "label": "Camperas"
+        },
+        {
+          "source": "/productos/ficha/personalizada",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/indumentaria/remeras-personalizadas",
+          "label": "Ver ficha →"
+        }
+      ],
+      "afterRetirement": "Accesible directamente desde /productos?categoria=indumentaria"
+    },
+    {
+      "title": "Conjuntos Deportivos",
+      "slug": "conjuntos-deportivos",
+      "category": "indumentaria",
+      "commercialCategory": "Indumentaria",
+      "href": "/productos/ficha/conjuntos-deportivos",
+      "inMosaic": true,
+      "inIntermediate": true,
+      "intermediate": "/productos/indumentaria",
+      "groupRefs": [
+        {
+          "id": "deportiva",
+          "title": "Deportiva",
+          "route": "/productos/ficha/deportiva"
+        }
+      ],
+      "incoming": [
+        "CatalogMosaic: /productos?categoria=indumentaria",
+        "Línea Deportiva: /productos/ficha/deportiva",
+        "Relacionado en /productos/indumentaria/remeras-personalizadas",
+        "Relacionado en /productos/ficha/botineros",
+        "Relacionado en /productos/ficha/banderas-deportivas",
+        "Intermedia /productos/indumentaria"
+      ],
+      "guide": {
+        "src": {
+          "src": "/images/catalogo/guias/conjuntos-deportivos.webp"
+        },
+        "alt": "Imagen ilustrativa de Conjuntos Deportivos, generada con IA y sin marca",
+        "illustrative": true
+      },
+      "renderedIncoming": [
+        {
+          "source": "/productos",
+          "label": "Conjuntos Deportivos"
+        },
+        {
+          "source": "/productos/indumentaria",
+          "label": "Conjuntos Deportivos"
+        },
+        {
+          "source": "/productos/ficha/deportiva",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/indumentaria/remeras-personalizadas",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/ficha/botineros",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/ficha/banderas-deportivas",
+          "label": "Ver ficha →"
+        }
+      ],
+      "afterRetirement": "Accesible directamente desde /productos?categoria=indumentaria"
+    },
+    {
+      "title": "Banderas",
+      "slug": "banderas",
+      "category": "merchandising",
+      "commercialCategory": "Merchandising",
+      "href": "/productos/ficha/banderas",
+      "inMosaic": true,
+      "inIntermediate": true,
+      "intermediate": "/productos/merchandising",
+      "groupRefs": [],
+      "incoming": [
+        "CatalogMosaic: /productos?categoria=merchandising",
+        "Intermedia /productos/merchandising"
+      ],
+      "guide": {
+        "src": {
+          "src": "/images/catalogo/guias/banderas.webp"
+        },
+        "alt": "Imagen ilustrativa de Banderas publicitarias, generada con IA y sin marca",
+        "illustrative": true
+      },
+      "renderedIncoming": [
+        {
+          "source": "/productos/merchandising",
+          "label": "Ver ficha →"
+        }
+      ],
+      "afterRetirement": "Accesible directamente desde /productos?categoria=merchandising"
+    },
+    {
+      "title": "Regalos Empresariales",
+      "slug": "regalos-empresariales",
+      "category": "merchandising",
+      "commercialCategory": "Merchandising",
+      "href": "/productos/ficha/regalos-empresariales",
+      "inMosaic": true,
+      "inIntermediate": true,
+      "intermediate": "/productos/merchandising",
+      "groupRefs": [],
+      "incoming": [
+        "CatalogMosaic: /productos?categoria=merchandising",
+        "Relacionado en /productos/ficha/tazas",
+        "/soluciones/empresas: Regalos empresariales",
+        "Intermedia /productos/merchandising"
+      ],
+      "guide": {
+        "src": {
+          "src": "/images/catalogo/guias/regalos-empresariales.webp"
+        },
+        "alt": "Imagen ilustrativa de Regalos Empresariales, generada con IA y sin marca",
+        "illustrative": true
+      },
+      "renderedIncoming": [
+        {
+          "source": "/",
+          "label": "Regalos empresariales"
+        },
+        {
+          "source": "/productos/merchandising",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/productos/ficha/tazas",
+          "label": "Ver ficha →"
+        },
+        {
+          "source": "/soluciones/empresas",
+          "label": "Regalos empresariales"
+        }
+      ],
+      "afterRetirement": "Accesible directamente desde /productos?categoria=merchandising"
+    }
+  ],
+  "categories": [
+    {
+      "slug": "indumentaria",
+      "title": "Indumentaria",
+      "description": "Prendas confeccionadas y estampadas en nuestro taller para colegios, clubes, empresas y proyectos independientes. Producción directa sin intermediarios.",
+      "ids": [
+        "remeras-personalizadas",
+        "camperas",
+        "conjuntos-deportivos"
+      ]
+    },
+    {
+      "slug": "merchandising",
+      "title": "Merchandising",
+      "description": "Desarrollo y producción de artículos promocionales y accesorios personalizados para empresas, eventos, marcas y entidades deportivas.",
+      "ids": [
+        "gorras",
+        "tazas",
+        "buzos-y-hoodies",
+        "llaveros",
+        "neceseres",
+        "banderas",
+        "regalos-empresariales",
+        "botineros",
+        "mochilas",
+        "toallones",
+        "banderas-deportivas"
+      ]
+    },
+    {
+      "slug": "grafica",
+      "title": "Gráfica",
+      "description": "Impresión gráfica de gran formato, cartelería y señalética comercial con tecnología de plotter ecosolvente. Soluciones a medida para locales, vía pública, vehículos y eventos.",
+      "ids": [
+        "lonas",
+        "banners",
+        "vinilos",
+        "microperforados",
+        "backlite",
+        "marquesinas",
+        "vidrieras",
+        "ploteo-vehicular",
+        "stands-y-carteleria"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "slug": "egresados",
+      "title": "Egresados",
+      "href": "/productos/ficha/egresados",
+      "description": "Buzos, camperas, remeras y chombas para egresados de todos los niveles. Diseños exclusivos con bordado y serigrafía.",
+      "products": [
+        "/productos/indumentaria/remeras-personalizadas"
+      ]
+    },
+    {
+      "slug": "deportiva",
+      "title": "Deportiva",
+      "href": "/productos/ficha/deportiva",
+      "description": "Camisetas, shorts y conjuntos técnicos para clubes y equipos. Confección en Dry Fit y telas de alto rendimiento con sublimación full color.",
+      "products": [
+        "/productos/ficha/conjuntos-deportivos"
+      ]
+    },
+    {
+      "slug": "empresarial",
+      "title": "Empresarial",
+      "href": "/productos/ficha/empresarial",
+      "description": "Uniformes de trabajo, chombas, remeras de staff y ropa de abrigo corporativa con identificación duradera de marca.",
+      "products": [
+        "/productos/indumentaria/remeras-personalizadas"
+      ]
+    },
+    {
+      "slug": "bandas",
+      "title": "Bandas",
+      "href": "/productos/ficha/bandas",
+      "description": "Remeras, buzos y merchandising textil para bandas, músicos y eventos culturales. Estampados de alta resolución y fidelidad de color.",
+      "products": []
+    },
+    {
+      "slug": "personalizada",
+      "title": "Personalizada",
+      "href": "/productos/ficha/personalizada",
+      "description": "Prendas personalizadas a medida para marcas independientes, promociones o diseños propios con variedad de técnicas de estampado.",
+      "products": [
+        "/productos/indumentaria/remeras-personalizadas",
+        "/productos/ficha/camperas"
+      ]
+    }
+  ],
+  "solutionProfiles": {
+    "clubes-y-equipos": {
+      "title": "Clubes y Equipos",
+      "items": [
+        "Indumentaria deportiva",
+        "Banderas y estandartes",
+        "Bolsos botineros",
+        "Merchandising para hinchas"
+      ],
+      "photo": {
+        "src": {
+          "src": "/images/optimizadas/clubes.webp"
+        },
+        "alt": "Equipo con indumentaria deportiva personalizada",
+        "position": "50% 45%"
+      },
+      "catalogHref": "/productos/indumentaria"
+    },
+    "empresas": {
+      "title": "Empresas",
+      "items": [
+        "Indumentaria corporativa",
+        "Regalos empresariales",
+        "Gráfica para oficinas",
+        "Kits de bienvenida"
+      ],
+      "photo": {
+        "src": {
+          "src": "/images/productos/uniformes-corporativos.webp"
+        },
+        "alt": "Gorras e indumentaria corporativa personalizadas",
+        "position": "50% 20%"
+      },
+      "catalogHref": "/productos/indumentaria"
+    },
+    "comercios": {
+      "title": "Comercios",
+      "items": [
+        "Ploteo de vidrieras",
+        "Marquesinas y cartelería",
+        "Decoración interior",
+        "Uniformes para staff"
+      ],
+      "photo": {
+        "src": {
+          "src": "/images/optimizadas/vidriera.webp"
+        },
+        "alt": "Vidriera de comercio con gráfica personalizada",
+        "position": "50% 30%"
+      },
+      "catalogHref": "/productos/grafica"
+    },
+    "eventos": {
+      "title": "Eventos",
+      "items": [
+        "Banners y fly banners",
+        "Armado de stands",
+        "Acreditaciones y pulseras",
+        "Souvenirs"
+      ],
+      "photo": {
+        "src": {
+          "src": "/images/trabajos/trabajo-03-stand.webp"
+        },
+        "alt": "Stand y paneles gráficos para un evento",
+        "position": "50% 55%"
+      },
+      "catalogHref": "/productos/grafica"
+    },
+    "obras": {
+      "title": "Obras",
+      "items": [
+        "Frentes de obra en lona",
+        "Cartelería de seguridad",
+        "Mallas microperforadas"
+      ],
+      "photo": {
+        "src": {
+          "src": "/images/optimizadas/carteleria.webp"
+        },
+        "alt": "Carteles impresos para una empresa de obras",
+        "position": "50% 20%"
+      },
+      "catalogHref": "/productos/grafica"
+    }
+  },
+  "solutionServiceLinks": {
+    "clubes-y-equipos": {
+      "Indumentaria deportiva": "/productos/ficha/deportiva",
+      "Banderas y estandartes": "/productos/ficha/banderas-deportivas",
+      "Bolsos botineros": "/productos/ficha/botineros",
+      "Merchandising para hinchas": "/productos/merchandising#articulos-clubes"
+    },
+    "empresas": {
+      "Indumentaria corporativa": "/productos/ficha/empresarial",
+      "Regalos empresariales": "/productos/ficha/regalos-empresariales"
+    },
+    "comercios": {
+      "Ploteo de vidrieras": "/productos/ficha/vidrieras",
+      "Marquesinas y cartelería": "/productos/ficha/marquesinas",
+      "Uniformes para staff": "/productos/ficha/empresarial"
+    },
+    "eventos": {
+      "Armado de stands": "/productos/ficha/stands-y-carteleria"
+    },
+    "obras": {
+      "Frentes de obra en lona": "/productos/ficha/lonas"
+    }
+  }
+}

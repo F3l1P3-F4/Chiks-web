@@ -1,0 +1,623 @@
+{
+  "views": [
+    {
+      "variant": "variant-a",
+      "width": 320,
+      "overflow": false,
+      "broken": 0,
+      "firstPhoto": 1209.40625,
+      "links": [
+        "http://localhost:3000/productos",
+        "http://localhost:3000/contacto",
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/contacto"
+      ],
+      "lineNames": [
+        "Egresados",
+        "Deportiva",
+        "Empresarial",
+        "Bandas",
+        "Personalizada"
+      ],
+      "products": [],
+      "smallControls": []
+    },
+    {
+      "variant": "variant-b",
+      "width": 320,
+      "overflow": false,
+      "broken": 0,
+      "firstPhoto": 562.234375,
+      "links": [
+        "http://localhost:3000/productos",
+        "http://localhost:3000/contacto",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/contacto"
+      ],
+      "lineNames": [
+        "Egresados",
+        "Deportiva",
+        "Empresarial",
+        "Bandas",
+        "Personalizada"
+      ],
+      "products": [
+        "remeras-personalizadas",
+        "camperas",
+        "conjuntos-deportivos"
+      ],
+      "smallControls": []
+    },
+    {
+      "variant": "variant-c",
+      "width": 320,
+      "overflow": false,
+      "broken": 0,
+      "firstPhoto": 782.546875,
+      "links": [
+        "http://localhost:3000/productos",
+        "http://localhost:3000/contacto",
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/contacto"
+      ],
+      "lineNames": [],
+      "products": [
+        "remeras-personalizadas",
+        "camperas",
+        "conjuntos-deportivos"
+      ],
+      "smallControls": []
+    },
+    {
+      "variant": "variant-a",
+      "width": 390,
+      "overflow": false,
+      "broken": 0,
+      "firstPhoto": 1110.8125,
+      "links": [
+        "http://localhost:3000/productos",
+        "http://localhost:3000/contacto",
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/contacto"
+      ],
+      "lineNames": [
+        "Egresados",
+        "Deportiva",
+        "Empresarial",
+        "Bandas",
+        "Personalizada"
+      ],
+      "products": [],
+      "smallControls": []
+    },
+    {
+      "variant": "variant-b",
+      "width": 390,
+      "overflow": false,
+      "broken": 0,
+      "firstPhoto": 486.734375,
+      "links": [
+        "http://localhost:3000/productos",
+        "http://localhost:3000/contacto",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/contacto"
+      ],
+      "lineNames": [
+        "Egresados",
+        "Deportiva",
+        "Empresarial",
+        "Bandas",
+        "Personalizada"
+      ],
+      "products": [
+        "remeras-personalizadas",
+        "camperas",
+        "conjuntos-deportivos"
+      ],
+      "smallControls": []
+    },
+    {
+      "variant": "variant-c",
+      "width": 390,
+      "overflow": false,
+      "broken": 0,
+      "firstPhoto": 655.046875,
+      "links": [
+        "http://localhost:3000/productos",
+        "http://localhost:3000/contacto",
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/contacto"
+      ],
+      "lineNames": [],
+      "products": [
+        "remeras-personalizadas",
+        "camperas",
+        "conjuntos-deportivos"
+      ],
+      "smallControls": []
+    },
+    {
+      "variant": "variant-a",
+      "width": 768,
+      "overflow": false,
+      "broken": 0,
+      "firstPhoto": 559.140625,
+      "links": [
+        "http://localhost:3000/productos",
+        "http://localhost:3000/contacto",
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/contacto"
+      ],
+      "lineNames": [
+        "Egresados",
+        "Deportiva",
+        "Empresarial",
+        "Bandas",
+        "Personalizada"
+      ],
+      "products": [],
+      "smallControls": []
+    },
+    {
+      "variant": "variant-b",
+      "width": 768,
+      "overflow": false,
+      "broken": 0,
+      "firstPhoto": 449.140625,
+      "links": [
+        "http://localhost:3000/productos",
+        "http://localhost:3000/contacto",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/contacto"
+      ],
+      "lineNames": [
+        "Egresados",
+        "Deportiva",
+        "Empresarial",
+        "Bandas",
+        "Personalizada"
+      ],
+      "products": [
+        "remeras-personalizadas",
+        "camperas",
+        "conjuntos-deportivos"
+      ],
+      "smallControls": []
+    },
+    {
+      "variant": "variant-c",
+      "width": 768,
+      "overflow": false,
+      "broken": 0,
+      "firstPhoto": 569.046875,
+      "links": [
+        "http://localhost:3000/productos",
+        "http://localhost:3000/contacto",
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/contacto"
+      ],
+      "lineNames": [],
+      "products": [
+        "remeras-personalizadas",
+        "camperas",
+        "conjuntos-deportivos"
+      ],
+      "smallControls": []
+    },
+    {
+      "variant": "variant-a",
+      "width": 1024,
+      "overflow": false,
+      "broken": 0,
+      "firstPhoto": 516.8125,
+      "links": [
+        "http://localhost:3000/productos",
+        "http://localhost:3000/contacto",
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/contacto"
+      ],
+      "lineNames": [
+        "Egresados",
+        "Deportiva",
+        "Empresarial",
+        "Bandas",
+        "Personalizada"
+      ],
+      "products": [],
+      "smallControls": []
+    },
+    {
+      "variant": "variant-b",
+      "width": 1024,
+      "overflow": false,
+      "broken": 0,
+      "firstPhoto": 406.8125,
+      "links": [
+        "http://localhost:3000/productos",
+        "http://localhost:3000/contacto",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/contacto"
+      ],
+      "lineNames": [
+        "Egresados",
+        "Deportiva",
+        "Empresarial",
+        "Bandas",
+        "Personalizada"
+      ],
+      "products": [
+        "remeras-personalizadas",
+        "camperas",
+        "conjuntos-deportivos"
+      ],
+      "smallControls": []
+    },
+    {
+      "variant": "variant-c",
+      "width": 1024,
+      "overflow": false,
+      "broken": 0,
+      "firstPhoto": 526.71875,
+      "links": [
+        "http://localhost:3000/productos",
+        "http://localhost:3000/contacto",
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/contacto"
+      ],
+      "lineNames": [],
+      "products": [
+        "remeras-personalizadas",
+        "camperas",
+        "conjuntos-deportivos"
+      ],
+      "smallControls": []
+    },
+    {
+      "variant": "variant-a",
+      "width": 1440,
+      "overflow": false,
+      "broken": 0,
+      "firstPhoto": 524.421875,
+      "links": [
+        "http://localhost:3000/productos",
+        "http://localhost:3000/contacto",
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/contacto"
+      ],
+      "lineNames": [
+        "Egresados",
+        "Deportiva",
+        "Empresarial",
+        "Bandas",
+        "Personalizada"
+      ],
+      "products": [],
+      "smallControls": []
+    },
+    {
+      "variant": "variant-b",
+      "width": 1440,
+      "overflow": false,
+      "broken": 0,
+      "firstPhoto": 414.421875,
+      "links": [
+        "http://localhost:3000/productos",
+        "http://localhost:3000/contacto",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/contacto"
+      ],
+      "lineNames": [
+        "Egresados",
+        "Deportiva",
+        "Empresarial",
+        "Bandas",
+        "Personalizada"
+      ],
+      "products": [
+        "remeras-personalizadas",
+        "camperas",
+        "conjuntos-deportivos"
+      ],
+      "smallControls": []
+    },
+    {
+      "variant": "variant-c",
+      "width": 1440,
+      "overflow": false,
+      "broken": 0,
+      "firstPhoto": 534.328125,
+      "links": [
+        "http://localhost:3000/productos",
+        "http://localhost:3000/contacto",
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/contacto"
+      ],
+      "lineNames": [],
+      "products": [
+        "remeras-personalizadas",
+        "camperas",
+        "conjuntos-deportivos"
+      ],
+      "smallControls": []
+    }
+  ],
+  "filters": [
+    {
+      "slug": "egresados",
+      "selected": "true",
+      "products": [
+        "remeras-personalizadas"
+      ],
+      "text": "1 ficha vinculada a Egresados. Para preparar tu consulta, abrí una ficha.",
+      "links": [
+        "http://localhost:3000/productos",
+        "http://localhost:3000/contacto",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/contacto"
+      ]
+    },
+    {
+      "slug": "deportiva",
+      "selected": "true",
+      "products": [
+        "conjuntos-deportivos"
+      ],
+      "text": "1 ficha vinculada a Deportiva. Para preparar tu consulta, abrí una ficha.",
+      "links": [
+        "http://localhost:3000/productos",
+        "http://localhost:3000/contacto",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/contacto"
+      ]
+    },
+    {
+      "slug": "empresarial",
+      "selected": "true",
+      "products": [
+        "remeras-personalizadas"
+      ],
+      "text": "1 ficha vinculada a Empresarial. Para preparar tu consulta, abrí una ficha.",
+      "links": [
+        "http://localhost:3000/productos",
+        "http://localhost:3000/contacto",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/contacto"
+      ]
+    },
+    {
+      "slug": "bandas",
+      "selected": "true",
+      "products": [],
+      "text": "0 fichas vinculadas a Bandas. Para preparar tu consulta, abrí una ficha.",
+      "links": [
+        "http://localhost:3000/productos",
+        "http://localhost:3000/contacto",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/contacto",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/contacto"
+      ]
+    },
+    {
+      "slug": "personalizada",
+      "selected": "true",
+      "products": [
+        "remeras-personalizadas",
+        "camperas"
+      ],
+      "text": "2 fichas vinculadas a Personalizada. Para preparar tu consulta, abrí una ficha.",
+      "links": [
+        "http://localhost:3000/productos",
+        "http://localhost:3000/contacto",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/contacto"
+      ]
+    },
+    {
+      "slug": "all",
+      "selected": "true",
+      "products": [
+        "remeras-personalizadas",
+        "camperas",
+        "conjuntos-deportivos"
+      ],
+      "text": "3 fichas vinculadas a Indumentaria. Para preparar tu consulta, abrí una ficha.",
+      "links": [
+        "http://localhost:3000/productos",
+        "http://localhost:3000/contacto",
+        "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+        "http://localhost:3000/productos/ficha/camperas",
+        "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+        "http://localhost:3000/productos/ficha/egresados",
+        "http://localhost:3000/productos/ficha/deportiva",
+        "http://localhost:3000/productos/ficha/empresarial",
+        "http://localhost:3000/productos/ficha/bandas",
+        "http://localhost:3000/productos/ficha/personalizada",
+        "http://localhost:3000/contacto"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "url": "http://localhost:3000/productos",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/contacto",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/productos/indumentaria/remeras-personalizadas",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/productos/ficha/camperas",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/productos/ficha/conjuntos-deportivos",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/productos/ficha/egresados",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/productos/ficha/deportiva",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/productos/ficha/empresarial",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/productos/ficha/bandas",
+      "status": 200
+    },
+    {
+      "url": "http://localhost:3000/productos/ficha/personalizada",
+      "status": 200
+    }
+  ],
+  "keyboard": [
+    "Pestañas con flechas y foco coherente",
+    "Foco visible al llegar por Tab a la tarjeta",
+    "Enter navega a la ficha existente"
+  ],
+  "exceptions": []
+}
