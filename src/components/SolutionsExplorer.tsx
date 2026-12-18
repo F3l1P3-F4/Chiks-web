@@ -1,10 +1,9 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import Link from 'next/link';
 import type { SolutionDiscoveryProfile } from '@/data/solutionDiscovery';
 import SolutionCard from './SolutionCard';
-import CatalogImage from './CatalogImage';
+import SolutionProductsCarousel from './SolutionProductsCarousel';
 import Button from './Button';
 import styles from './SolutionsExplorer.module.css';
 
@@ -52,16 +51,7 @@ export default function SolutionsExplorer({ profiles }: { profiles: SolutionDisc
         </div>
         <button type="button" className={styles.changeProfile} onClick={changeProfile}>Cambiar perfil</button>
       </div>
-      <ul className={styles.products}>
-        {profile.products.map(product => <li key={product.id}>
-          <Link href={product.href} className={styles.productLink} data-solution-product={product.id}
-            aria-label={`Ver ficha de ${product.title}${product.id === 'banderas-deportivas' ? ' · Para clubes' : ''}`}>
-            <span className={styles.productImage}><CatalogImage photo={product.photo} sizes="76px" thumbnail /></span>
-            <span className={styles.productCopy}><strong>{product.title}</strong><span>{product.category}</span></span>
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg>
-          </Link>
-        </li>)}
-      </ul>
+      <SolutionProductsCarousel key={profile.slug} profile={profile} />
       <div className={styles.resultsFooter}>
         <p>Imágenes ilustrativas. Los productos y sus características están sujetos a confirmación.</p>
         <Button href="/productos" className={styles.catalogLink}>Ver catálogo completo</Button>

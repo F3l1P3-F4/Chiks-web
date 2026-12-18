@@ -7,28 +7,28 @@ const discoveryProfiles = [
   {
     slug: 'clubes-y-equipos', title: 'Clubes y Equipos',
     description: 'Indumentaria deportiva, conjuntos personalizados, botineros y banderas.',
-    products: ['conjuntos-deportivos', 'remeras-personalizadas', 'botineros', 'banderas-deportivas'],
+    products: ['conjuntos-deportivos', 'remeras-personalizadas', 'botineros', 'banderas-deportivas', 'mochilas', 'toallones', 'gorras', 'camperas', 'banderas'],
   },
   {
     slug: 'comercios', title: 'Comercio',
     description: 'Vinilos, marquesinas, ploteos de vidrieras y cartelería.',
-    products: ['vinilos', 'marquesinas', 'vidrieras', 'ploteo-vehicular'],
+    products: ['vinilos', 'marquesinas', 'vidrieras', 'ploteo-vehicular', 'microperforados', 'backlite'],
   },
   {
     slug: 'eventos', title: 'Eventos',
     description: 'Banners, stands, merchandising y productos personalizados.',
-    products: ['banners', 'stands-y-carteleria', 'tazas', 'gorras'],
+    products: ['banners', 'stands-y-carteleria', 'tazas', 'gorras', 'remeras-personalizadas', 'buzos-y-hoodies', 'llaveros', 'lonas'],
   },
   {
     slug: 'empresas', title: 'Empresas',
     description: 'Indumentaria, regalos empresariales y accesorios promocionales.',
-    products: ['remeras-personalizadas', 'regalos-empresariales', 'buzos-y-hoodies', 'tazas'],
+    products: ['remeras-personalizadas', 'regalos-empresariales', 'buzos-y-hoodies', 'tazas', 'camperas', 'llaveros', 'neceseres', 'ploteo-vehicular', 'vinilos'],
   },
   {
     slug: 'obras', title: 'Obras',
     description: 'Lonas, cartelería y materiales gráficos para obras e instalaciones.',
     // Microperforados describe vinilo para vidrio, no malla de obra. Asociación pendiente.
-    products: ['lonas', 'banners', 'stands-y-carteleria'],
+    products: ['lonas', 'banners', 'stands-y-carteleria', 'vinilos'],
   },
 ] as const satisfies readonly {
   slug: keyof typeof solutionProfiles;

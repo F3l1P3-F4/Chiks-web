@@ -122,10 +122,10 @@ export default function ConsultationRequest({ hasProductDrafts }: { hasProductDr
               <div className="flex flex-wrap items-center gap-4">
                 {authorized ? <>
                   <a href={action.url} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer" onClick={beforeOpen} aria-describedby="whatsapp-confirmation" data-button-variant="solid" className={externalLinkStyle}>
-                    {action.prefilled ? 'Abrir WhatsApp con mi consulta' : 'Abrir chat de WhatsApp sin texto'}
+                    {action.prefilled ? 'Enviar consulta por WhatsApp' : 'Abrir chat de WhatsApp sin texto'}
                   </a>
                   {action.prefilled && <a href={action.chatUrl} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer" onClick={beforeOpen} className="py-2 text-sm font-bold underline underline-offset-4">Abrir chat sin texto precargado</a>}
-                </> : <Button disabled variant="solid" className="max-w-full text-center" aria-describedby="whatsapp-privacy" showArrow={false}>Abrir WhatsApp</Button>}
+                </> : <Button disabled variant="solid" className="max-w-full text-center" aria-describedby="whatsapp-privacy" showArrow={false}>Enviar consulta por WhatsApp</Button>}
               </div>
               <p id="whatsapp-confirmation" className="text-sm">Revisá el mensaje en WhatsApp y presioná Enviar para completar tu consulta. Los productos seguirán en Mi consulta.</p>
             </>}

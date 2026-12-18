@@ -16,7 +16,7 @@ load.extensions['.ts'] = (module, filename) => {
 
 try {
   const { buildConsultationMessage, validateConsultationProducts } = load('../src/lib/consultationMessage.ts');
-  const { normalizeWhatsAppNumber, buildWhatsAppAction, MAX_WHATSAPP_URL_LENGTH } = load('../src/lib/whatsapp.ts');
+  const { normalizeWhatsAppNumber, buildWhatsAppAction, MAX_WHATSAPP_URL_LENGTH, COMMERCIAL_WHATSAPP_NUMBER } = load('../src/lib/whatsapp.ts');
   const customer = { fullName: 'Cliente de prueba', phone: '+1 202 555 0199', email: '', comment: '' };
   const shirt = { id: 'remeras-personalizadas', name: 'Remeras Personalizadas', path: '/productos/indumentaria/remeras-personalizadas', quantity: 20, notes: '' };
   const mug = { id: 'tazas', name: 'Tazas', path: '/productos/ficha/tazas', quantity: 30, notes: 'Dos diseños\nCon acentos: áéíóú y emoji 🎨' };
@@ -49,6 +49,11 @@ try {
   assert.equal(new URL(action.url).hostname, 'wa.me');
   assert.ok(action.url.length <= MAX_WHATSAPP_URL_LENGTH);
   assert.throws(() => buildWhatsAppAction('mal configurado', message));
+  assert.equal(COMMERCIAL_WHATSAPP_NUMBER, '5491163372060');
+  assert.equal(normalizeWhatsAppNumber('+54 9 11 6337-2060'), COMMERCIAL_WHATSAPP_NUMBER);
+  const commercial = buildWhatsAppAction(COMMERCIAL_WHATSAPP_NUMBER, message);
+  assert.equal(new URL(commercial.url).pathname, '/5491163372060');
+  assert.equal(new URL(commercial.url).searchParams.get('text'), message);
   const many = Array.from({ length: 23 }, (_, i) => ({ ...shirt, id: 'prueba-' + i, name: 'Artículo de prueba ' + i, quantity: i + 1, notes: 'á'.repeat(2000) }));
   const longMessage = buildConsultationMessage(many, { ...values, comment: 'z'.repeat(2000) });
   const longAction = buildWhatsAppAction('12025550123', longMessage);

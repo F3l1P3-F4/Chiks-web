@@ -98,7 +98,11 @@ async function verify() {
         await a.click(`[data-solution-profile="${id}"]`);
         await a.wait(`document.querySelector('[data-solution-results]')?.dataset.solutionResults==='${id}'&&document.activeElement.id==='productos-perfil-title'`);
         const result = await a.eval("({ids:[...document.querySelectorAll('[data-solution-product]')].map(e=>e.dataset.solutionProduct),links:[...document.querySelectorAll('[data-solution-product]')].map(e=>({id:e.dataset.solutionProduct,href:e.getAttribute('href')})),overflow:document.documentElement.scrollWidth>innerWidth,pressed:[...document.querySelectorAll('[data-solution-profile][aria-pressed=true]')].map(e=>e.dataset.solutionProfile)})");
-        assert.deepEqual(result.ids, products); assert.deepEqual(result.pressed, [id]); assert(!result.overflow);
+        // A06.3 conserva las asociaciones originales en primer lugar y amplía el carrusel.
+        assert.deepEqual(result.ids.slice(0, products.length), products);
+        assert.equal(new Set(result.ids).size, result.ids.length);
+        if (id === 'obras') assert(!result.ids.includes('microperforados'));
+        assert.deepEqual(result.pressed, [id]); assert(!result.overflow);
         for (const link of result.links) assert.equal(link.href, base + inventory.products.find(p => p.slug === link.id).href);
         await a.text('Cambiar perfil'); assert.equal(await a.eval('document.activeElement.dataset.solutionProfile'), id);
         report.profiles.push({ width, id, ...result });

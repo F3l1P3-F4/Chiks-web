@@ -1,4 +1,9 @@
-// Número público incorporado por Next.js durante la compilación; nunca inferir el país.
+// Número comercial público confirmado en A11.1. No contiene credenciales.
+export const COMMERCIAL_WHATSAPP_NUMBER = '5491163372060';
+
+// Una variable pública de compilación puede reemplazarlo en otro entorno.
+// GitHub Actions entrega una cadena vacía cuando la variable no está configurada.
+// Nunca inferir el país ni redirigir silenciosamente una configuración inválida.
 export function normalizeWhatsAppNumber(value: string | undefined): string | null {
   const raw = value?.trim();
   if (!raw || raw.length > 40 || !/^\+?[\d\s().-]+$/.test(raw)) return null;
@@ -7,7 +12,7 @@ export function normalizeWhatsAppNumber(value: string | undefined): string | nul
   return /^[1-9]\d{7,14}$/.test(number) ? number : null;
 }
 
-export const whatsAppNumber = normalizeWhatsAppNumber(process.env.NEXT_PUBLIC_WHATSAPP_NUMBER);
+export const whatsAppNumber = normalizeWhatsAppNumber(process.env.NEXT_PUBLIC_WHATSAPP_NUMBER?.trim() || COMMERCIAL_WHATSAPP_NUMBER);
 
 // Umbral conservador del sitio, no un límite oficial de WhatsApp. Nunca truncar el texto.
 export const MAX_WHATSAPP_URL_LENGTH = 2000;

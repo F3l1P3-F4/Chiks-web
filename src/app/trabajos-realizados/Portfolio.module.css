@@ -11,7 +11,6 @@
 .empty h2 { margin-bottom: 12px; font-size: 24px; text-transform: none; }
 .empty p { color: #354560; font-size: 16px; line-height: 1.65; }
 .galleryActions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; }
-.back { display: inline-flex; min-height: 44px; align-items: center; padding-block: 8px; text-decoration: underline; text-underline-offset: 4px; }
 
 @media (max-width: 1099px) {
   .intro .heading { font-size: clamp(32px, 5vw, 54px); }

@@ -1,0 +1,633 @@
+{
+  "profiles": [
+    {
+      "id": "clubes-y-equipos",
+      "width": 1440,
+      "count": 9,
+      "perPage": 3,
+      "pages": 3,
+      "arrows": true,
+      "dots": true,
+      "lastCardVisible": true,
+      "overflow": false
+    },
+    {
+      "id": "comercios",
+      "width": 1440,
+      "count": 6,
+      "perPage": 3,
+      "pages": 2,
+      "arrows": true,
+      "dots": true,
+      "lastCardVisible": true,
+      "overflow": false
+    },
+    {
+      "id": "eventos",
+      "width": 1440,
+      "count": 8,
+      "perPage": 3,
+      "pages": 3,
+      "arrows": true,
+      "dots": true,
+      "lastCardVisible": true,
+      "overflow": false
+    },
+    {
+      "id": "empresas",
+      "width": 1440,
+      "count": 9,
+      "perPage": 3,
+      "pages": 3,
+      "arrows": true,
+      "dots": true,
+      "lastCardVisible": true,
+      "overflow": false
+    },
+    {
+      "id": "obras",
+      "width": 1440,
+      "count": 4,
+      "perPage": 3,
+      "pages": 2,
+      "arrows": true,
+      "dots": true,
+      "lastCardVisible": true,
+      "overflow": false
+    },
+    {
+      "id": "clubes-y-equipos",
+      "width": 390,
+      "count": 9,
+      "perPage": 1,
+      "pages": 9,
+      "arrows": true,
+      "dots": true,
+      "lastCardVisible": true,
+      "overflow": false
+    },
+    {
+      "id": "comercios",
+      "width": 390,
+      "count": 6,
+      "perPage": 1,
+      "pages": 6,
+      "arrows": true,
+      "dots": true,
+      "lastCardVisible": true,
+      "overflow": false
+    },
+    {
+      "id": "eventos",
+      "width": 390,
+      "count": 8,
+      "perPage": 1,
+      "pages": 8,
+      "arrows": true,
+      "dots": true,
+      "lastCardVisible": true,
+      "overflow": false
+    },
+    {
+      "id": "empresas",
+      "width": 390,
+      "count": 9,
+      "perPage": 1,
+      "pages": 9,
+      "arrows": true,
+      "dots": true,
+      "lastCardVisible": true,
+      "overflow": false
+    },
+    {
+      "id": "obras",
+      "width": 390,
+      "count": 4,
+      "perPage": 1,
+      "pages": 4,
+      "arrows": true,
+      "dots": true,
+      "lastCardVisible": true,
+      "overflow": false
+    }
+  ],
+  "responsive": [
+    {
+      "width": 320,
+      "perPage": 1,
+      "page": 1,
+      "pages": 9,
+      "dots": 9,
+      "activeDots": 1,
+      "previous": true,
+      "next": false,
+      "scroll": 0,
+      "overflow": false,
+      "visible": 1,
+      "products": [
+        {
+          "id": "conjuntos-deportivos",
+          "href": "/Chiks-web/productos/ficha/conjuntos-deportivos",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "id": "remeras-personalizadas",
+          "href": "/Chiks-web/productos/indumentaria/remeras-personalizadas",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "id": "botineros",
+          "href": "/Chiks-web/productos/ficha/botineros",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "id": "banderas-deportivas",
+          "href": "/Chiks-web/productos/ficha/banderas-deportivas",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "id": "mochilas",
+          "href": "/Chiks-web/productos/ficha/mochilas",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "id": "toallones",
+          "href": "/Chiks-web/productos/ficha/toallones",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "id": "gorras",
+          "href": "/Chiks-web/productos/ficha/gorras",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "id": "camperas",
+          "href": "/Chiks-web/productos/ficha/camperas",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "id": "banderas",
+          "href": "/Chiks-web/productos/ficha/banderas",
+          "loaded": true,
+          "fit": "contain"
+        }
+      ],
+      "targets": [
+        {
+          "width": 44,
+          "height": 44
+        },
+        {
+          "width": 44,
+          "height": 44
+        },
+        {
+          "width": 44,
+          "height": 44
+        },
+        {
+          "width": 44,
+          "height": 44
+        },
+        {
+          "width": 44,
+          "height": 44
+        },
+        {
+          "width": 44,
+          "height": 44
+        },
+        {
+          "width": 44,
+          "height": 44
+        },
+        {
+          "width": 44,
+          "height": 44
+        },
+        {
+          "width": 44,
+          "height": 44
+        },
+        {
+          "width": 44,
+          "height": 44
+        },
+        {
+          "width": 44,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "perPage": 2,
+      "page": 1,
+      "pages": 5,
+      "dots": 5,
+      "activeDots": 1,
+      "previous": true,
+      "next": false,
+      "scroll": 0,
+      "overflow": false,
+      "visible": 2,
+      "products": [
+        {
+          "id": "conjuntos-deportivos",
+          "href": "/Chiks-web/productos/ficha/conjuntos-deportivos",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "id": "remeras-personalizadas",
+          "href": "/Chiks-web/productos/indumentaria/remeras-personalizadas",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "id": "botineros",
+          "href": "/Chiks-web/productos/ficha/botineros",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "id": "banderas-deportivas",
+          "href": "/Chiks-web/productos/ficha/banderas-deportivas",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "id": "mochilas",
+          "href": "/Chiks-web/productos/ficha/mochilas",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "id": "toallones",
+          "href": "/Chiks-web/productos/ficha/toallones",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "id": "gorras",
+          "href": "/Chiks-web/productos/ficha/gorras",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "id": "camperas",
+          "href": "/Chiks-web/productos/ficha/camperas",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "id": "banderas",
+          "href": "/Chiks-web/productos/ficha/banderas",
+          "loaded": true,
+          "fit": "contain"
+        }
+      ],
+      "targets": [
+        {
+          "width": 44,
+          "height": 44
+        },
+        {
+          "width": 44,
+          "height": 44
+        },
+        {
+          "width": 44,
+          "height": 44
+        },
+        {
+          "width": 44,
+          "height": 44
+        },
+        {
+          "width": 44,
+          "height": 44
+        },
+        {
+          "width": 44,
+          "height": 44
+        },
+        {
+          "width": 44,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "perPage": 3,
+      "page": 1,
+      "pages": 3,
+      "dots": 3,
+      "activeDots": 1,
+      "previous": true,
+      "next": false,
+      "scroll": 0,
+      "overflow": false,
+      "visible": 3,
+      "products": [
+        {
+          "id": "conjuntos-deportivos",
+          "href": "/Chiks-web/productos/ficha/conjuntos-deportivos",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "id": "remeras-personalizadas",
+          "href": "/Chiks-web/productos/indumentaria/remeras-personalizadas",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "id": "botineros",
+          "href": "/Chiks-web/productos/ficha/botineros",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "id": "banderas-deportivas",
+          "href": "/Chiks-web/productos/ficha/banderas-deportivas",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "id": "mochilas",
+          "href": "/Chiks-web/productos/ficha/mochilas",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "id": "toallones",
+          "href": "/Chiks-web/productos/ficha/toallones",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "id": "gorras",
+          "href": "/Chiks-web/productos/ficha/gorras",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "id": "camperas",
+          "href": "/Chiks-web/productos/ficha/camperas",
+          "loaded": true,
+          "fit": "contain"
+        },
+        {
+          "id": "banderas",
+          "href": "/Chiks-web/productos/ficha/banderas",
+          "loaded": true,
+          "fit": "contain"
+        }
+      ],
+      "targets": [
+        {
+          "width": 44,
+          "height": 44
+        },
+        {
+          "width": 44,
+          "height": 44
+        },
+        {
+          "width": 44,
+          "height": 44
+        },
+        {
+          "width": 44,
+          "height": 44
+        },
+        {
+          "width": 44,
+          "height": 44
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "href": "/Chiks-web/productos/ficha/conjuntos-deportivos",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/indumentaria/remeras-personalizadas",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/botineros",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/banderas-deportivas",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/mochilas",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/toallones",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/gorras",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/camperas",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/banderas",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/vinilos",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/marquesinas",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/vidrieras",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/ploteo-vehicular",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/microperforados",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/backlite",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/banners",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/stands-y-carteleria",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/tazas",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/buzos-y-hoodies",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/llaveros",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/lonas",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/regalos-empresariales",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/neceseres",
+      "status": 200
+    }
+  ],
+  "keyboard": [
+    {
+      "id": "conjuntos-deportivos",
+      "outline": "solid",
+      "visible": true
+    },
+    {
+      "id": "remeras-personalizadas",
+      "outline": "solid",
+      "visible": true
+    },
+    {
+      "id": "botineros",
+      "outline": "solid",
+      "visible": true
+    },
+    {
+      "id": "banderas-deportivas",
+      "outline": "solid",
+      "visible": true
+    },
+    {
+      "id": "mochilas",
+      "outline": "solid",
+      "visible": true
+    },
+    {
+      "id": "toallones",
+      "outline": "solid",
+      "visible": true
+    },
+    {
+      "id": "gorras",
+      "outline": "solid",
+      "visible": true
+    },
+    {
+      "id": "camperas",
+      "outline": "solid",
+      "visible": true
+    },
+    {
+      "id": "banderas",
+      "outline": "solid",
+      "visible": true
+    }
+  ],
+  "motion": {
+    "normal": {
+      "frames": [
+        {
+          "file": "movimiento/normal/antes.png",
+          "scroll": 0
+        },
+        {
+          "beforeCapture": 10,
+          "file": "movimiento/normal/paso-0.png",
+          "scroll": 525
+        },
+        {
+          "beforeCapture": 1029,
+          "file": "movimiento/normal/paso-1.png",
+          "scroll": 1209
+        },
+        {
+          "beforeCapture": 1328,
+          "file": "movimiento/normal/paso-2.png",
+          "scroll": 1328
+        }
+      ],
+      "immediate": {
+        "media": false,
+        "scroll": 0
+      },
+      "media": false
+    },
+    "reducido": {
+      "frames": [
+        {
+          "file": "movimiento/reducido/antes.png",
+          "scroll": 0
+        },
+        {
+          "beforeCapture": 1327,
+          "file": "movimiento/reducido/paso-0.png",
+          "scroll": 1327
+        },
+        {
+          "beforeCapture": 1327,
+          "file": "movimiento/reducido/paso-1.png",
+          "scroll": 1327
+        },
+        {
+          "beforeCapture": 1327,
+          "file": "movimiento/reducido/paso-2.png",
+          "scroll": 1327
+        }
+      ],
+      "immediate": {
+        "media": true,
+        "scroll": 1327
+      },
+      "media": true
+    }
+  },
+  "captures": [
+    "capturas/a06.3-1440.png",
+    "capturas/a06.3-390.png",
+    "capturas/a06.3-obras-1440.png"
+  ],
+  "console": [],
+  "touch": {
+    "passed": true,
+    "page": 2
+  },
+  "autoplay": false,
+  "passed": true,
+  "exceptions": []
+}

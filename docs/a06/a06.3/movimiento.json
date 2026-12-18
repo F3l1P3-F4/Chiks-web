@@ -1,0 +1,71 @@
+{
+  "profiles": [],
+  "responsive": [],
+  "routes": [],
+  "keyboard": [],
+  "motion": {
+    "normal": {
+      "frames": [
+        {
+          "file": "movimiento/normal/antes.png",
+          "scroll": 0
+        },
+        {
+          "beforeCapture": 24,
+          "file": "movimiento/normal/paso-0.png",
+          "scroll": 768
+        },
+        {
+          "beforeCapture": 1165,
+          "file": "movimiento/normal/paso-1.png",
+          "scroll": 1281
+        },
+        {
+          "beforeCapture": 1328,
+          "file": "movimiento/normal/paso-2.png",
+          "scroll": 1328
+        }
+      ],
+      "immediate": {
+        "media": false,
+        "scroll": 0
+      },
+      "media": false
+    },
+    "reducido": {
+      "frames": [
+        {
+          "file": "movimiento/reducido/antes.png",
+          "scroll": 0
+        },
+        {
+          "beforeCapture": 1327,
+          "file": "movimiento/reducido/paso-0.png",
+          "scroll": 1327
+        },
+        {
+          "beforeCapture": 1327,
+          "file": "movimiento/reducido/paso-1.png",
+          "scroll": 1327
+        },
+        {
+          "beforeCapture": 1327,
+          "file": "movimiento/reducido/paso-2.png",
+          "scroll": 1327
+        }
+      ],
+      "immediate": {
+        "media": true,
+        "scroll": 1327
+      },
+      "media": true
+    }
+  },
+  "captures": [
+    "capturas/a06.3-obras-1440.png"
+  ],
+  "console": [],
+  "autoplay": false,
+  "passed": true,
+  "exceptions": []
+}

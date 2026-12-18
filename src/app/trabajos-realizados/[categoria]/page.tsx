@@ -2,7 +2,6 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Breadcrumb from '@/components/Breadcrumb';
 import Button from '@/components/Button';
-import Link from 'next/link';
 import { findWorkPortfolioCategory, workPortfolioCategories, workPortfolioHref } from '@/data/workPortfolio';
 import { absoluteUrl } from '@/lib/siteUrl';
 import styles from '../Portfolio.module.css';
@@ -31,11 +30,10 @@ export default async function WorkCategoryPage({ params }: { params: Promise<{ c
     <Breadcrumb currentPath={workPortfolioHref(category.slug)} wrap items={[{ label: 'Trabajos realizados', href: '/trabajos-realizados' }, { label: category.title }]} />
     <h1>{category.title}</h1>
     <section className={`internal-surface ${styles.empty}`} aria-labelledby="galeria-estado">
-      <h2 id="galeria-estado">Galería en preparación</h2>
-      <p>Esta categoría todavía no tiene fotografías publicadas. La selección de trabajos se incorporará después de su validación.</p>
+      <h2 id="galeria-estado">Estamos trabajando en su visualización.</h2>
     </section>
     <div className={styles.galleryActions}>
-      <Link href="/trabajos-realizados" className={styles.back}>Volver a Trabajos realizados</Link>
+      <Button href="/trabajos-realizados" showArrow={false}>Volver a Trabajos realizados</Button>
       <Button href="/contacto" variant="solid">Consultar en Contacto</Button>
     </div>
   </div></div>;

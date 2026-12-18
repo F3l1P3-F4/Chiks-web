@@ -59,9 +59,11 @@ async function verify() {
     await a.key('Enter',13);await a.wait(`location.pathname==='${base}/trabajos-realizados/grafica-para-obras'`);
     for(const[id,title]of expected){
       phase='galeria-'+id;await home(1440);await a.click(`[data-work-link="${id}"]`);await a.wait(`location.pathname==='${base}/trabajos-realizados/${id}'&&document.querySelector('main h1')?.textContent===${JSON.stringify(title)}`);
-      const state=await a.eval("({title:document.querySelector('main h1').textContent,empty:document.querySelector('main').innerText.includes('Galería en preparación'),photos:document.querySelectorAll('main img').length,robots:document.querySelector('meta[name=robots]')?.content,canonical:document.querySelector('link[rel=canonical]')?.href,back:[...document.querySelectorAll('main a')].find(e=>e.textContent==='Volver a Trabajos realizados')?.getAttribute('href'),overflow:document.documentElement.scrollWidth>innerWidth})");
-      assert(state.empty&&state.photos===0&&state.robots.includes('noindex')&&!state.overflow);assert.equal(state.back,base+'/trabajos-realizados');report.galleries.push({id,...state});
-      await a.click(`main a[href="${base}/trabajos-realizados"]`);await a.wait(`location.pathname==='${base}/trabajos-realizados'`);
+      const state=await a.eval("({title:document.querySelector('main h1').textContent,empty:document.getElementById('galeria-estado')?.textContent==='Estamos trabajando en su visualización.',photos:document.querySelectorAll('main img').length,robots:document.querySelector('meta[name=robots]')?.content,canonical:document.querySelector('link[rel=canonical]')?.href,back:document.querySelector('main a[data-button-variant=outline]')?.getAttribute('href'),backLabel:document.querySelector('main a[data-button-variant=outline]')?.textContent,overflow:document.documentElement.scrollWidth>innerWidth})");
+      assert(state.empty&&state.photos===0&&state.robots.includes('noindex')&&!state.overflow);assert.equal(state.back,base+'/trabajos-realizados');assert.equal(state.backLabel,'Volver a Trabajos realizados');report.galleries.push({id,...state});
+      if(id===expected[0][0])await capture('galeria-provisional-1440');
+      await a.eval("[...document.querySelectorAll('main nav a')].at(-1).focus()");await a.key('Tab',9);assert(await a.eval("document.activeElement.matches('main a[data-button-variant=outline]')&&getComputedStyle(document.activeElement).outlineStyle!=='none'"));
+      await a.key('Enter',13);await a.wait(`location.pathname==='${base}/trabajos-realizados'`);
     }
     phase='touch';
     await a.send('Emulation.setTouchEmulationEnabled',{enabled:true});
@@ -69,7 +71,11 @@ async function verify() {
       await home(320);await a.send('Emulation.setDeviceMetricsOverride',{width:320,height:1000,deviceScaleFactor:1,mobile:true});await pause(100);
       assert(await a.eval("matchMedia('(hover: none)').matches"));const states=await mediaState();assert(states.every(s=>s.filter==='none'));
       const target=await point(id);await a.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{...target,id:1}]});await a.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
-      await a.wait(`location.pathname==='${base}/trabajos-realizados/${id}'`);const overflow=await a.eval('document.documentElement.scrollWidth>innerWidth');assert(!overflow);report.touch.push({id,width:320,opened:true,overflow});
+      await a.wait(`location.pathname==='${base}/trabajos-realizados/${id}'&&document.getElementById('galeria-estado')?.textContent==='Estamos trabajando en su visualización.'`);const overflow=await a.eval('document.documentElement.scrollWidth>innerWidth');assert(!overflow);
+      if(id===expected[0][0])await capture('galeria-provisional-320');
+      const back=await a.eval("(()=>{const e=document.querySelector('main a[data-button-variant=outline]');e.scrollIntoView({block:'center',behavior:'instant'});const r=e.getBoundingClientRect();return{x:r.x+r.width/2,y:r.y+r.height/2,width:r.width,height:r.height}})()");assert(back.width>=44&&back.height>=44);
+      await a.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:back.x,y:back.y,id:1}]});await a.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});await a.wait(`location.pathname==='${base}/trabajos-realizados'`);
+      report.touch.push({id,width:320,opened:true,returned:true,overflow});
     }
     await a.send('Emulation.setTouchEmulationEnabled',{enabled:false});
     phase='regresion';
