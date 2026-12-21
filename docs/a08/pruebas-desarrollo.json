@@ -1,0 +1,726 @@
+{
+  "page": "nosotros",
+  "inspect": false,
+  "production": false,
+  "views": [
+    {
+      "width": 1440,
+      "title": "Nosotros",
+      "h1": 1,
+      "overflow": false,
+      "links": [
+        {
+          "text": "Inicio",
+          "href": "/",
+          "height": 32
+        },
+        {
+          "text": "Ver Indumentaria",
+          "href": "/productos?categoria=indumentaria",
+          "height": 44
+        },
+        {
+          "text": "Ver Gráfica",
+          "href": "/productos?categoria=grafica",
+          "height": 44
+        },
+        {
+          "text": "Ver Merchandising",
+          "href": "/productos?categoria=merchandising",
+          "height": 44
+        },
+        {
+          "text": "Ver soluciones por perfil",
+          "href": "/soluciones",
+          "height": 44
+        },
+        {
+          "text": "Ver catálogo→",
+          "href": "/productos",
+          "height": 50
+        },
+        {
+          "text": "Preguntas frecuentes→",
+          "href": "/faq",
+          "height": 50
+        }
+      ],
+      "images": [],
+      "contrast": [
+        {
+          "text": "Inicio",
+          "ratio": 7.008514367441025,
+          "minimum": 4.5
+        },
+        {
+          "text": "Nosotros",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Las Chikas Design reúne soluciones de indumentaria, gráfica ",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "Qué hacemos",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Indumentaria",
+          "ratio": 17.445003144449252,
+          "minimum": 3
+        },
+        {
+          "text": "Prendas personalizadas para clubes, equipos, empresas y proy",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Ver Indumentaria",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "Gráfica",
+          "ratio": 17.445003144449252,
+          "minimum": 3
+        },
+        {
+          "text": "Impresión, cartelería y ploteos para comercios, vehículos, e",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Ver Gráfica",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "Merchandising",
+          "ratio": 17.445003144449252,
+          "minimum": 3
+        },
+        {
+          "text": "Artículos y accesorios personalizados, como gorras, tazas y ",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Ver Merchandising",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "Para cada proyecto",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Encontrá soluciones para clubes y equipos, empresas, comerci",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "Ver soluciones por perfil",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Cómo trabajamos",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "1. Consulta",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Contanos tu idea.",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "2. Diseño",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Propuesta visual personalizada.",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "3. Producción",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Impresión con calidad profesional.",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "Ver catálogo→",
+          "ratio": 5.331505095683613,
+          "minimum": 4.5
+        },
+        {
+          "text": "Preguntas frecuentes→",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        }
+      ],
+      "capture": "C:\\Users\\Felo\\Desktop\\LasChikas\\docs\\a08\\capturas\\nosotros-1440.png"
+    },
+    {
+      "width": 390,
+      "title": "Nosotros",
+      "h1": 1,
+      "overflow": false,
+      "links": [
+        {
+          "text": "Inicio",
+          "href": "/",
+          "height": 32
+        },
+        {
+          "text": "Ver Indumentaria",
+          "href": "/productos?categoria=indumentaria",
+          "height": 44
+        },
+        {
+          "text": "Ver Gráfica",
+          "href": "/productos?categoria=grafica",
+          "height": 44
+        },
+        {
+          "text": "Ver Merchandising",
+          "href": "/productos?categoria=merchandising",
+          "height": 44
+        },
+        {
+          "text": "Ver soluciones por perfil",
+          "href": "/soluciones",
+          "height": 44
+        },
+        {
+          "text": "Ver catálogo→",
+          "href": "/productos",
+          "height": 50
+        },
+        {
+          "text": "Preguntas frecuentes→",
+          "href": "/faq",
+          "height": 50
+        }
+      ],
+      "images": [],
+      "contrast": [
+        {
+          "text": "Inicio",
+          "ratio": 7.008514367441025,
+          "minimum": 4.5
+        },
+        {
+          "text": "Nosotros",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Las Chikas Design reúne soluciones de indumentaria, gráfica ",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "Qué hacemos",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Indumentaria",
+          "ratio": 17.445003144449252,
+          "minimum": 3
+        },
+        {
+          "text": "Prendas personalizadas para clubes, equipos, empresas y proy",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Ver Indumentaria",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "Gráfica",
+          "ratio": 17.445003144449252,
+          "minimum": 3
+        },
+        {
+          "text": "Impresión, cartelería y ploteos para comercios, vehículos, e",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Ver Gráfica",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "Merchandising",
+          "ratio": 17.445003144449252,
+          "minimum": 3
+        },
+        {
+          "text": "Artículos y accesorios personalizados, como gorras, tazas y ",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Ver Merchandising",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "Para cada proyecto",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Encontrá soluciones para clubes y equipos, empresas, comerci",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "Ver soluciones por perfil",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Cómo trabajamos",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "1. Consulta",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Contanos tu idea.",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "2. Diseño",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Propuesta visual personalizada.",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "3. Producción",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Impresión con calidad profesional.",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "Ver catálogo→",
+          "ratio": 5.331505095683613,
+          "minimum": 4.5
+        },
+        {
+          "text": "Preguntas frecuentes→",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        }
+      ],
+      "capture": "C:\\Users\\Felo\\Desktop\\LasChikas\\docs\\a08\\capturas\\nosotros-390.png"
+    },
+    {
+      "width": 320,
+      "title": "Nosotros",
+      "h1": 1,
+      "overflow": false,
+      "links": [
+        {
+          "text": "Inicio",
+          "href": "/",
+          "height": 32
+        },
+        {
+          "text": "Ver Indumentaria",
+          "href": "/productos?categoria=indumentaria",
+          "height": 44
+        },
+        {
+          "text": "Ver Gráfica",
+          "href": "/productos?categoria=grafica",
+          "height": 44
+        },
+        {
+          "text": "Ver Merchandising",
+          "href": "/productos?categoria=merchandising",
+          "height": 44
+        },
+        {
+          "text": "Ver soluciones por perfil",
+          "href": "/soluciones",
+          "height": 44
+        },
+        {
+          "text": "Ver catálogo→",
+          "href": "/productos",
+          "height": 50
+        },
+        {
+          "text": "Preguntas frecuentes→",
+          "href": "/faq",
+          "height": 66
+        }
+      ],
+      "images": [],
+      "contrast": [
+        {
+          "text": "Inicio",
+          "ratio": 7.008514367441025,
+          "minimum": 4.5
+        },
+        {
+          "text": "Nosotros",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Las Chikas Design reúne soluciones de indumentaria, gráfica ",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "Qué hacemos",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Indumentaria",
+          "ratio": 17.445003144449252,
+          "minimum": 3
+        },
+        {
+          "text": "Prendas personalizadas para clubes, equipos, empresas y proy",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Ver Indumentaria",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "Gráfica",
+          "ratio": 17.445003144449252,
+          "minimum": 3
+        },
+        {
+          "text": "Impresión, cartelería y ploteos para comercios, vehículos, e",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Ver Gráfica",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "Merchandising",
+          "ratio": 17.445003144449252,
+          "minimum": 3
+        },
+        {
+          "text": "Artículos y accesorios personalizados, como gorras, tazas y ",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Ver Merchandising",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "Para cada proyecto",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Encontrá soluciones para clubes y equipos, empresas, comerci",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "Ver soluciones por perfil",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Cómo trabajamos",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "1. Consulta",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Contanos tu idea.",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "2. Diseño",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Propuesta visual personalizada.",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "3. Producción",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Impresión con calidad profesional.",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "Ver catálogo→",
+          "ratio": 5.331505095683613,
+          "minimum": 4.5
+        },
+        {
+          "text": "Preguntas frecuentes→",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "title": "Nosotros",
+      "h1": 1,
+      "overflow": false,
+      "links": [
+        {
+          "text": "Inicio",
+          "href": "/",
+          "height": 32
+        },
+        {
+          "text": "Ver Indumentaria",
+          "href": "/productos?categoria=indumentaria",
+          "height": 44
+        },
+        {
+          "text": "Ver Gráfica",
+          "href": "/productos?categoria=grafica",
+          "height": 44
+        },
+        {
+          "text": "Ver Merchandising",
+          "href": "/productos?categoria=merchandising",
+          "height": 44
+        },
+        {
+          "text": "Ver soluciones por perfil",
+          "href": "/soluciones",
+          "height": 44
+        },
+        {
+          "text": "Ver catálogo→",
+          "href": "/productos",
+          "height": 50
+        },
+        {
+          "text": "Preguntas frecuentes→",
+          "href": "/faq",
+          "height": 50
+        }
+      ],
+      "images": [],
+      "contrast": [
+        {
+          "text": "Inicio",
+          "ratio": 7.008514367441025,
+          "minimum": 4.5
+        },
+        {
+          "text": "Nosotros",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Las Chikas Design reúne soluciones de indumentaria, gráfica ",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "Qué hacemos",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Indumentaria",
+          "ratio": 17.445003144449252,
+          "minimum": 3
+        },
+        {
+          "text": "Prendas personalizadas para clubes, equipos, empresas y proy",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Ver Indumentaria",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "Gráfica",
+          "ratio": 17.445003144449252,
+          "minimum": 3
+        },
+        {
+          "text": "Impresión, cartelería y ploteos para comercios, vehículos, e",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Ver Gráfica",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "Merchandising",
+          "ratio": 17.445003144449252,
+          "minimum": 3
+        },
+        {
+          "text": "Artículos y accesorios personalizados, como gorras, tazas y ",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Ver Merchandising",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "Para cada proyecto",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Encontrá soluciones para clubes y equipos, empresas, comerci",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "Ver soluciones por perfil",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Cómo trabajamos",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "1. Consulta",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Contanos tu idea.",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "2. Diseño",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Propuesta visual personalizada.",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "3. Producción",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Impresión con calidad profesional.",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "Ver catálogo→",
+          "ratio": 5.331505095683613,
+          "minimum": 4.5
+        },
+        {
+          "text": "Preguntas frecuentes→",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "href": "/",
+      "status": 200
+    },
+    {
+      "href": "/productos?categoria=indumentaria",
+      "status": 200
+    },
+    {
+      "href": "/productos?categoria=grafica",
+      "status": 200
+    },
+    {
+      "href": "/productos?categoria=merchandising",
+      "status": 200
+    },
+    {
+      "href": "/soluciones",
+      "status": 200
+    },
+    {
+      "href": "/productos",
+      "status": 200
+    },
+    {
+      "href": "/faq",
+      "status": 200
+    }
+  ],
+  "console": [],
+  "exceptions": [],
+  "passed": true
+}

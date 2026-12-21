@@ -2,45 +2,63 @@ import { pageMetadata } from '@/lib/seo';
 ﻿import React from 'react';
 import Breadcrumb from '@/components/Breadcrumb';
 import Link from 'next/link';
+import Button from '@/components/Button';
+import { buildWhatsAppAction, COMMERCIAL_WHATSAPP_NUMBER, whatsAppNumber } from '@/lib/whatsapp';
+import info from '../Institutional.module.css';
+import styles from './Contact.module.css';
 
 export const metadata = pageMetadata('/contacto');
 
 export default function Page() {
+  const generalChat = whatsAppNumber ? buildWhatsAppAction(whatsAppNumber, '').chatUrl : null;
+  const phoneLabel = whatsAppNumber === COMMERCIAL_WHATSAPP_NUMBER ? '+54 9 11 6337-2060' : whatsAppNumber ? `+${whatsAppNumber}` : null;
   return (
     <div className="internal-page container mx-auto px-4 lg:px-8 py-12">
       <Breadcrumb currentPath="/contacto" wrap items={[{ label: 'Contacto' }]} />
-      <div className="max-w-4xl mb-12">
-        <h1 className="text-3xl sm:text-5xl md:text-7xl font-extrabold tracking-tighter uppercase mb-8 break-words">Contacto</h1>
-        <p className="text-xl text-gray-600 leading-relaxed">Consultas generales y presupuestos de productos: conocé cómo preparar cada consulta y el estado de los canales de contacto.</p>
+      <div className={info.intro}>
+        <h1 className={info.heading}>Contacto</h1>
+        <p className={info.lead}>Hacé una consulta general por WhatsApp o prepará un presupuesto con los productos del catálogo.</p>
       </div>
 
-      <section aria-labelledby="canales-title" className="mb-12">
-        <h2 id="canales-title" className="text-2xl md:text-3xl mb-6">Consultas generales</h2>
-        <p className="max-w-3xl text-gray-600 leading-relaxed mb-8">Para hacer una pregunta o consultar por un proyecto que no encuentres en el catálogo, no necesitás seleccionar productos. Prepará tu pregunta y las referencias que quieras compartir. Los datos de contacto se publicarán una vez confirmados; actualmente no hay un canal directo habilitado desde esta página.</p>
-        <dl className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {['Teléfono y WhatsApp', 'Correo electrónico', 'Ubicación y horarios', 'Redes sociales'].map((channel) => (
-            <div key={channel} className="internal-surface border border-divider p-6 min-w-0">
-              <dt className="font-bold text-lg mb-3">{channel}</dt>
-              <dd className="text-gray-600 leading-relaxed">Pendiente de confirmación.</dd>
-            </div>
-          ))}
-        </dl>
+      <div className={styles.layout}>
+      <section aria-labelledby="canales-title" className={`internal-surface ${styles.general}`}>
+        <h2 id="canales-title" className={info.sectionTitle}>Consultas generales</h2>
+        <p className={info.copy}>Para hacer una pregunta o consultar por un proyecto que no encuentres en el catálogo, no necesitás seleccionar productos.</p>
+        {generalChat ? <>
+          <p className={styles.phone}>{phoneLabel}</p>
+          <a href={generalChat} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer" data-general-whatsapp data-info-action data-button-variant="solid"
+            aria-label="Consultar por WhatsApp (se abre en otra pestaña)" aria-describedby="contacto-whatsapp-ayuda" className={styles.whatsappAction}>Consultar por WhatsApp</a>
+          <p id="contacto-whatsapp-ayuda" className={`${styles.help} mt-4`}>Se abre WhatsApp en otra pestaña. El mensaje se envía cuando lo confirmás desde esa aplicación.</p>
+        </> : <p role="status" className={`${styles.help} mt-4`}>El canal de WhatsApp no está disponible en este entorno.</p>}
       </section>
 
-      <section aria-labelledby="consulta-title" className="max-w-3xl border-t border-divider pt-8 mb-12">
-        <h2 id="consulta-title" className="text-2xl md:text-3xl mb-6">Presupuestos de productos</h2>
-        <p className="text-gray-600 leading-relaxed mb-5">Podés preparar una solicitud con varios productos del catálogo:</p>
-        <ul className="list-disc pl-5 space-y-3 text-gray-600 leading-relaxed">
-          <li>Abrí cada ficha, indicá la cantidad y agregá observaciones si las necesitás. Pulsá «Agregar a mi consulta» para seguir eligiendo productos.</li>
-          <li>Entrá a Mi consulta para revisar o modificar tu selección y completar Tus datos.</li>
-          <li>Pulsá «Revisar solicitud» y copiá el resumen completo. Prepararlo o copiarlo no envía la consulta.</li>
-          <li>Cuando se configure el número comercial, podrás abrir WhatsApp, revisar el mensaje y presionar Enviar desde esa aplicación. Abrir el chat no confirma el envío ni la recepción.</li>
-        </ul>
+      <section aria-labelledby="consulta-title">
+        <h2 id="consulta-title" className={info.sectionTitle}>Presupuestos de productos</h2>
+        <p className={info.copy}>Podés reunir varios productos en una sola consulta:</p>
+        <ol className={styles.steps}>
+          <li>Abrí cada ficha, indicá la cantidad y las observaciones, y pulsá «Agregar a mi consulta».</li>
+          <li>Entrá a Mi consulta para revisar tu selección y completar Tus datos.</li>
+          <li>Pulsá «Revisar solicitud», controlá el resumen y aceptá continuar a WhatsApp.</li>
+          <li>Revisá el mensaje en WhatsApp y confirmá Enviar. Si el resumen es extenso, copialo completo y pegalo en el chat.</li>
+        </ol>
+        <div className={info.actions}>
+          <Button href="/productos">Elegir productos</Button>
+          <Link href="/mi-consulta" data-info-action className={info.actionLink}>Ver mi consulta</Link>
+        </div>
+        <p className={`${styles.help} mt-4`}>Preparar el resumen o abrir WhatsApp no confirma el envío ni la recepción.</p>
       </section>
-      <nav aria-label="Información para tu consulta" className="flex flex-wrap gap-6 text-sm font-bold">
-        <Link href="/productos" className="py-2 underline underline-offset-4 hover:text-brand">Elegir productos</Link>
-        <Link href="/mi-consulta" className="py-2 underline underline-offset-4 hover:text-brand">Ver mi consulta</Link>
-        <Link href="/faq" className="py-2 underline underline-offset-4 hover:text-brand">Leer preguntas frecuentes</Link>
+      </div>
+
+      <section aria-labelledby="otros-datos-title" className={styles.pending}>
+        <h2 id="otros-datos-title" className={info.sectionTitle}>Otros datos de contacto</h2>
+        <dl className={styles.otherChannels}>
+          {['Correo electrónico', 'Ubicación y horarios', 'Redes sociales'].map(channel => <div key={channel}>
+            <dt>{channel}</dt><dd>Pendiente de confirmación.</dd>
+          </div>)}
+        </dl>
+      </section>
+      <nav aria-label="Más información" className={info.actions}>
+        <Link href="/faq" data-info-action className={info.actionLink}>Leer preguntas frecuentes</Link>
       </nav>
     </div>
   );

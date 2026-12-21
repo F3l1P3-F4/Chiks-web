@@ -1,0 +1,205 @@
+{
+  "routes": [
+    {
+      "route": "/",
+      "status": 200
+    },
+    {
+      "route": "/productos?categoria=indumentaria",
+      "status": 200
+    },
+    {
+      "route": "/productos?categoria=merchandising",
+      "status": 200
+    },
+    {
+      "route": "/productos?categoria=grafica",
+      "status": 200
+    },
+    {
+      "route": "/soluciones",
+      "status": 200
+    },
+    {
+      "route": "/trabajos-realizados",
+      "status": 200
+    },
+    {
+      "route": "/mi-consulta",
+      "status": 200
+    },
+    {
+      "route": "/nosotros",
+      "status": 200
+    },
+    {
+      "route": "/faq",
+      "status": 200
+    },
+    {
+      "route": "/contacto",
+      "status": 200
+    }
+  ],
+  "products": [
+    {
+      "href": "/productos/indumentaria/remeras-personalizadas",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/gorras",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/tazas",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/buzos-y-hoodies",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/llaveros",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/neceseres",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/botineros",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/mochilas",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/toallones",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/banderas-deportivas",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/lonas",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/banners",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/vinilos",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/microperforados",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/backlite",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/marquesinas",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/vidrieras",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/ploteo-vehicular",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/stands-y-carteleria",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/camperas",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/conjuntos-deportivos",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/banderas",
+      "status": 200
+    },
+    {
+      "href": "/productos/ficha/regalos-empresariales",
+      "status": 200
+    }
+  ],
+  "resources": [
+    {
+      "path": "/Chiks-web/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/media/logo.16cpfui2z97be.webp",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/chunks/3rl097yw_thzv.css",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/chunks/3afqb9gorj9zq.css",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/chunks/1n-7tobxj6wmn.css",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/chunks/1pcw6gskne7pf.js",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/chunks/1wnov70f88xjy.js",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/chunks/3jn_x8ihwq16e.js",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/chunks/0u941-9fuos3g.js",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/chunks/turbopack-0amq3fz0yqvkw.js",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/chunks/0_f61l5rsfg_8.js",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/chunks/2_qal85v_uqe2.js",
+      "status": 200
+    },
+    {
+      "path": "/Chiks-web/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "status": 200
+    }
+  ],
+  "unexpectedSourceChanges": [],
+  "pendingAnswersPreserved": true,
+  "changedSources": [
+    "src/app/contacto/page.tsx",
+    "src/app/faq/Faq.module.css",
+    "src/app/faq/page.tsx",
+    "src/app/nosotros/page.tsx",
+    "src/data/faqs.ts",
+    "src/app/Institutional.module.css",
+    "src/app/contacto/Contact.module.css"
+  ],
+  "pendingAnswers": 5,
+  "passed": true
+}

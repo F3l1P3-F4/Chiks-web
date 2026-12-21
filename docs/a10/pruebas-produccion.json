@@ -1,0 +1,470 @@
+{
+  "page": "contacto",
+  "inspect": false,
+  "production": true,
+  "views": [
+    {
+      "width": 1440,
+      "title": "Contacto",
+      "h1": 1,
+      "overflow": false,
+      "links": [
+        {
+          "text": "Inicio",
+          "href": "/Chiks-web",
+          "height": 32
+        },
+        {
+          "text": "Consultar por WhatsApp",
+          "href": "https://wa.me/5491163372060",
+          "height": 49
+        },
+        {
+          "text": "Elegir productos→",
+          "href": "/Chiks-web/productos",
+          "height": 50
+        },
+        {
+          "text": "Ver mi consulta",
+          "href": "/Chiks-web/mi-consulta",
+          "height": 44
+        },
+        {
+          "text": "Leer preguntas frecuentes",
+          "href": "/Chiks-web/faq",
+          "height": 44
+        }
+      ],
+      "images": [],
+      "contrast": [
+        {
+          "text": "Inicio",
+          "ratio": 7.008514367441025,
+          "minimum": 4.5
+        },
+        {
+          "text": "Contacto",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Hacé una consulta general por WhatsApp o prepará un presupue",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "Consultas generales",
+          "ratio": 17.445003144449252,
+          "minimum": 3
+        },
+        {
+          "text": "Para hacer una pregunta o consultar por un proyecto que no e",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "+54 9 11 6337-2060",
+          "ratio": 17.445003144449252,
+          "minimum": 3
+        },
+        {
+          "text": "Consultar por WhatsApp",
+          "ratio": 5.331505095683613,
+          "minimum": 4.5
+        },
+        {
+          "text": "Se abre WhatsApp en otra pestaña. El mensaje se envía cuando",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Presupuestos de productos",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Podés reunir varios productos en una sola consulta:",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "Elegir productos→",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Ver mi consulta",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Preparar el resumen o abrir WhatsApp no confirma el envío ni",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "Otros datos de contacto",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Leer preguntas frecuentes",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        }
+      ],
+      "capture": "C:\\Users\\Felo\\Desktop\\LasChikas\\docs\\a10\\capturas\\contacto-1440.png"
+    },
+    {
+      "width": 390,
+      "title": "Contacto",
+      "h1": 1,
+      "overflow": false,
+      "links": [
+        {
+          "text": "Inicio",
+          "href": "/Chiks-web",
+          "height": 32
+        },
+        {
+          "text": "Consultar por WhatsApp",
+          "href": "https://wa.me/5491163372060",
+          "height": 49
+        },
+        {
+          "text": "Elegir productos→",
+          "href": "/Chiks-web/productos",
+          "height": 50
+        },
+        {
+          "text": "Ver mi consulta",
+          "href": "/Chiks-web/mi-consulta",
+          "height": 44
+        },
+        {
+          "text": "Leer preguntas frecuentes",
+          "href": "/Chiks-web/faq",
+          "height": 44
+        }
+      ],
+      "images": [],
+      "contrast": [
+        {
+          "text": "Inicio",
+          "ratio": 7.008514367441025,
+          "minimum": 4.5
+        },
+        {
+          "text": "Contacto",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Hacé una consulta general por WhatsApp o prepará un presupue",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "Consultas generales",
+          "ratio": 17.445003144449252,
+          "minimum": 3
+        },
+        {
+          "text": "Para hacer una pregunta o consultar por un proyecto que no e",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "+54 9 11 6337-2060",
+          "ratio": 17.445003144449252,
+          "minimum": 3
+        },
+        {
+          "text": "Consultar por WhatsApp",
+          "ratio": 5.331505095683613,
+          "minimum": 4.5
+        },
+        {
+          "text": "Se abre WhatsApp en otra pestaña. El mensaje se envía cuando",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Presupuestos de productos",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Podés reunir varios productos en una sola consulta:",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "Elegir productos→",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Ver mi consulta",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Preparar el resumen o abrir WhatsApp no confirma el envío ni",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "Otros datos de contacto",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Leer preguntas frecuentes",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        }
+      ],
+      "capture": "C:\\Users\\Felo\\Desktop\\LasChikas\\docs\\a10\\capturas\\contacto-390.png"
+    },
+    {
+      "width": 320,
+      "title": "Contacto",
+      "h1": 1,
+      "overflow": false,
+      "links": [
+        {
+          "text": "Inicio",
+          "href": "/Chiks-web",
+          "height": 32
+        },
+        {
+          "text": "Consultar por WhatsApp",
+          "href": "https://wa.me/5491163372060",
+          "height": 49
+        },
+        {
+          "text": "Elegir productos→",
+          "href": "/Chiks-web/productos",
+          "height": 50
+        },
+        {
+          "text": "Ver mi consulta",
+          "href": "/Chiks-web/mi-consulta",
+          "height": 44
+        },
+        {
+          "text": "Leer preguntas frecuentes",
+          "href": "/Chiks-web/faq",
+          "height": 44
+        }
+      ],
+      "images": [],
+      "contrast": [
+        {
+          "text": "Inicio",
+          "ratio": 7.008514367441025,
+          "minimum": 4.5
+        },
+        {
+          "text": "Contacto",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Hacé una consulta general por WhatsApp o prepará un presupue",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "Consultas generales",
+          "ratio": 17.445003144449252,
+          "minimum": 3
+        },
+        {
+          "text": "Para hacer una pregunta o consultar por un proyecto que no e",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "+54 9 11 6337-2060",
+          "ratio": 17.445003144449252,
+          "minimum": 3
+        },
+        {
+          "text": "Consultar por WhatsApp",
+          "ratio": 5.331505095683613,
+          "minimum": 4.5
+        },
+        {
+          "text": "Se abre WhatsApp en otra pestaña. El mensaje se envía cuando",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Presupuestos de productos",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Podés reunir varios productos en una sola consulta:",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "Elegir productos→",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Ver mi consulta",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Preparar el resumen o abrir WhatsApp no confirma el envío ni",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "Otros datos de contacto",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Leer preguntas frecuentes",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "title": "Contacto",
+      "h1": 1,
+      "overflow": false,
+      "links": [
+        {
+          "text": "Inicio",
+          "href": "/Chiks-web",
+          "height": 32
+        },
+        {
+          "text": "Consultar por WhatsApp",
+          "href": "https://wa.me/5491163372060",
+          "height": 49
+        },
+        {
+          "text": "Elegir productos→",
+          "href": "/Chiks-web/productos",
+          "height": 50
+        },
+        {
+          "text": "Ver mi consulta",
+          "href": "/Chiks-web/mi-consulta",
+          "height": 44
+        },
+        {
+          "text": "Leer preguntas frecuentes",
+          "href": "/Chiks-web/faq",
+          "height": 44
+        }
+      ],
+      "images": [],
+      "contrast": [
+        {
+          "text": "Inicio",
+          "ratio": 7.008514367441025,
+          "minimum": 4.5
+        },
+        {
+          "text": "Contacto",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Hacé una consulta general por WhatsApp o prepará un presupue",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "Consultas generales",
+          "ratio": 17.445003144449252,
+          "minimum": 3
+        },
+        {
+          "text": "Para hacer una pregunta o consultar por un proyecto que no e",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "+54 9 11 6337-2060",
+          "ratio": 17.445003144449252,
+          "minimum": 3
+        },
+        {
+          "text": "Consultar por WhatsApp",
+          "ratio": 5.331505095683613,
+          "minimum": 4.5
+        },
+        {
+          "text": "Se abre WhatsApp en otra pestaña. El mensaje se envía cuando",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Presupuestos de productos",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Podés reunir varios productos en una sola consulta:",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "Elegir productos→",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Ver mi consulta",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Preparar el resumen o abrir WhatsApp no confirma el envío ni",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "Otros datos de contacto",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Leer preguntas frecuentes",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "href": "/Chiks-web/productos",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/mi-consulta",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/faq",
+      "status": 200
+    }
+  ],
+  "console": [],
+  "exceptions": [],
+  "passed": true
+}

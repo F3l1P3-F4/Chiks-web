@@ -1,0 +1,15 @@
+.intro { max-width: 56rem; margin-bottom: clamp(32px, 4vw, 48px); }
+.intro .heading { margin-bottom: 24px; letter-spacing: -.03em; overflow-wrap: normal; }
+.lead { max-width: 65ch; color: var(--color-gray-600); font-size: clamp(18px, 1.5vw, 20px); line-height: 1.65; }
+.section { margin-bottom: clamp(36px, 4vw, 48px); }
+.sectionTitle { margin-bottom: 24px; font-size: clamp(24px, 2.2vw, 30px); line-height: 1.25; }
+.copy { max-width: 65ch; color: var(--color-gray-600); line-height: 1.7; }
+.actionLink { display: inline-flex; width: fit-content; min-height: 44px; align-items: center; padding-block: 8px; font-size: 14px; font-weight: 700; line-height: 1.5; text-decoration: underline; text-underline-offset: 4px; }
+.actionLink:hover { color: var(--brand); }
+.actions { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; }
+.actions > a { min-height: 44px; max-width: 100%; }
+
+@media (max-width: 639px) {
+  .actions { flex-direction: column; align-items: stretch; }
+  .actions > a { width: 100%; }
+}

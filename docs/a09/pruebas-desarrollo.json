@@ -1,0 +1,1030 @@
+{
+  "page": "faq",
+  "inspect": false,
+  "production": false,
+  "views": [
+    {
+      "width": 1440,
+      "title": "Preguntas frecuentes",
+      "h1": 1,
+      "overflow": false,
+      "links": [
+        {
+          "text": "Inicio",
+          "href": "/",
+          "height": 32
+        },
+        {
+          "text": "Solicitud de presupuesto",
+          "href": "#presupuestos",
+          "height": 44
+        },
+        {
+          "text": "Personalización",
+          "href": "#personalizacion",
+          "height": 44
+        },
+        {
+          "text": "Archivos de diseño",
+          "href": "#archivos",
+          "height": 44
+        },
+        {
+          "text": "Producción",
+          "href": "#produccion",
+          "height": 44
+        },
+        {
+          "text": "Entrega",
+          "href": "#entrega",
+          "height": 44
+        },
+        {
+          "text": "Explorar el catálogo",
+          "href": "/productos",
+          "height": 44
+        },
+        {
+          "text": "Ver opciones de contacto",
+          "href": "/contacto",
+          "height": 44
+        }
+      ],
+      "images": [],
+      "contrast": [
+        {
+          "text": "Inicio",
+          "ratio": 7.008514367441025,
+          "minimum": 4.5
+        },
+        {
+          "text": "Preguntas frecuentes",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Información para preparar tu consulta y conocer qué condicio",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "Solicitud de presupuesto",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Personalización",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Archivos de diseño",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Producción",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Entrega",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Solicitud de presupuesto",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "¿Qué información conviene preparar para consultar?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Indicá el producto o servicio que necesitás, una cantidad ap",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "¿Dónde puedo solicitar un presupuesto?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Abrí una ficha, indicá la cantidad y las observaciones, y ag",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "¿Revisar el resumen significa que ya envié la consulta?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "No. Preparar, revisar, copiar o abrir WhatsApp no envía la c",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "¿Puedo hacer una consulta sin seleccionar productos?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Sí. En Contacto podés abrir WhatsApp para hacer una pregunta",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Personalización",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "¿Qué productos puedo personalizar?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "El catálogo incluye indumentaria, artículos de merchandising",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "¿Qué técnica corresponde a mi producto?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Pendiente de confirmación",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "Las fichas existentes describen opciones de personalización.",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Archivos de diseño",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "¿En qué formato debo enviar mi diseño?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Pendiente de confirmación",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "Los formatos admitidos, la resolución, las medidas y la nece",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Producción",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "¿Hay una cantidad mínima por pedido?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Pendiente de confirmación",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "Las cantidades mínimas y las condiciones de producción deben",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "¿Cuánto demora la producción?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Pendiente de confirmación",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "El plazo de producción debe confirmarse para cada pedido. La",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Entrega",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "¿Cómo se coordina la entrega o el retiro?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Pendiente de confirmación",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "Las modalidades de entrega y retiro, las zonas de envío, los",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Explorar el catálogo",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Ver opciones de contacto",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        }
+      ],
+      "capture": "C:\\Users\\Felo\\Desktop\\LasChikas\\docs\\a09\\capturas\\faq-1440.png"
+    },
+    {
+      "width": 390,
+      "title": "Preguntas frecuentes",
+      "h1": 1,
+      "overflow": false,
+      "links": [
+        {
+          "text": "Inicio",
+          "href": "/",
+          "height": 32
+        },
+        {
+          "text": "Solicitud de presupuesto",
+          "href": "#presupuestos",
+          "height": 44
+        },
+        {
+          "text": "Personalización",
+          "href": "#personalizacion",
+          "height": 44
+        },
+        {
+          "text": "Archivos de diseño",
+          "href": "#archivos",
+          "height": 44
+        },
+        {
+          "text": "Producción",
+          "href": "#produccion",
+          "height": 44
+        },
+        {
+          "text": "Entrega",
+          "href": "#entrega",
+          "height": 44
+        },
+        {
+          "text": "Explorar el catálogo",
+          "href": "/productos",
+          "height": 44
+        },
+        {
+          "text": "Ver opciones de contacto",
+          "href": "/contacto",
+          "height": 44
+        }
+      ],
+      "images": [],
+      "contrast": [
+        {
+          "text": "Inicio",
+          "ratio": 7.008514367441025,
+          "minimum": 4.5
+        },
+        {
+          "text": "Preguntas frecuentes",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Información para preparar tu consulta y conocer qué condicio",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "Solicitud de presupuesto",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Personalización",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Archivos de diseño",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Producción",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Entrega",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Solicitud de presupuesto",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "¿Qué información conviene preparar para consultar?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Indicá el producto o servicio que necesitás, una cantidad ap",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "¿Dónde puedo solicitar un presupuesto?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Abrí una ficha, indicá la cantidad y las observaciones, y ag",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "¿Revisar el resumen significa que ya envié la consulta?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "No. Preparar, revisar, copiar o abrir WhatsApp no envía la c",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "¿Puedo hacer una consulta sin seleccionar productos?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Sí. En Contacto podés abrir WhatsApp para hacer una pregunta",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Personalización",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "¿Qué productos puedo personalizar?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "El catálogo incluye indumentaria, artículos de merchandising",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "¿Qué técnica corresponde a mi producto?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Pendiente de confirmación",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "Las fichas existentes describen opciones de personalización.",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Archivos de diseño",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "¿En qué formato debo enviar mi diseño?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Pendiente de confirmación",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "Los formatos admitidos, la resolución, las medidas y la nece",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Producción",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "¿Hay una cantidad mínima por pedido?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Pendiente de confirmación",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "Las cantidades mínimas y las condiciones de producción deben",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "¿Cuánto demora la producción?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Pendiente de confirmación",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "El plazo de producción debe confirmarse para cada pedido. La",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Entrega",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "¿Cómo se coordina la entrega o el retiro?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Pendiente de confirmación",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "Las modalidades de entrega y retiro, las zonas de envío, los",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Explorar el catálogo",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Ver opciones de contacto",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        }
+      ],
+      "capture": "C:\\Users\\Felo\\Desktop\\LasChikas\\docs\\a09\\capturas\\faq-390.png"
+    },
+    {
+      "width": 320,
+      "title": "Preguntas frecuentes",
+      "h1": 1,
+      "overflow": false,
+      "links": [
+        {
+          "text": "Inicio",
+          "href": "/",
+          "height": 32
+        },
+        {
+          "text": "Solicitud de presupuesto",
+          "href": "#presupuestos",
+          "height": 44
+        },
+        {
+          "text": "Personalización",
+          "href": "#personalizacion",
+          "height": 44
+        },
+        {
+          "text": "Archivos de diseño",
+          "href": "#archivos",
+          "height": 44
+        },
+        {
+          "text": "Producción",
+          "href": "#produccion",
+          "height": 44
+        },
+        {
+          "text": "Entrega",
+          "href": "#entrega",
+          "height": 44
+        },
+        {
+          "text": "Explorar el catálogo",
+          "href": "/productos",
+          "height": 44
+        },
+        {
+          "text": "Ver opciones de contacto",
+          "href": "/contacto",
+          "height": 44
+        }
+      ],
+      "images": [],
+      "contrast": [
+        {
+          "text": "Inicio",
+          "ratio": 7.008514367441025,
+          "minimum": 4.5
+        },
+        {
+          "text": "Preguntas frecuentes",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Información para preparar tu consulta y conocer qué condicio",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "Solicitud de presupuesto",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Personalización",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Archivos de diseño",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Producción",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Entrega",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Solicitud de presupuesto",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "¿Qué información conviene preparar para consultar?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Indicá el producto o servicio que necesitás, una cantidad ap",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "¿Dónde puedo solicitar un presupuesto?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Abrí una ficha, indicá la cantidad y las observaciones, y ag",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "¿Revisar el resumen significa que ya envié la consulta?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "No. Preparar, revisar, copiar o abrir WhatsApp no envía la c",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "¿Puedo hacer una consulta sin seleccionar productos?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Sí. En Contacto podés abrir WhatsApp para hacer una pregunta",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Personalización",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "¿Qué productos puedo personalizar?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "El catálogo incluye indumentaria, artículos de merchandising",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "¿Qué técnica corresponde a mi producto?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Pendiente de confirmación",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "Las fichas existentes describen opciones de personalización.",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Archivos de diseño",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "¿En qué formato debo enviar mi diseño?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Pendiente de confirmación",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "Los formatos admitidos, la resolución, las medidas y la nece",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Producción",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "¿Hay una cantidad mínima por pedido?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Pendiente de confirmación",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "Las cantidades mínimas y las condiciones de producción deben",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "¿Cuánto demora la producción?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Pendiente de confirmación",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "El plazo de producción debe confirmarse para cada pedido. La",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Entrega",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "¿Cómo se coordina la entrega o el retiro?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Pendiente de confirmación",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "Las modalidades de entrega y retiro, las zonas de envío, los",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Explorar el catálogo",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Ver opciones de contacto",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "title": "Preguntas frecuentes",
+      "h1": 1,
+      "overflow": false,
+      "links": [
+        {
+          "text": "Inicio",
+          "href": "/",
+          "height": 32
+        },
+        {
+          "text": "Solicitud de presupuesto",
+          "href": "#presupuestos",
+          "height": 44
+        },
+        {
+          "text": "Personalización",
+          "href": "#personalizacion",
+          "height": 44
+        },
+        {
+          "text": "Archivos de diseño",
+          "href": "#archivos",
+          "height": 44
+        },
+        {
+          "text": "Producción",
+          "href": "#produccion",
+          "height": 44
+        },
+        {
+          "text": "Entrega",
+          "href": "#entrega",
+          "height": 44
+        },
+        {
+          "text": "Explorar el catálogo",
+          "href": "/productos",
+          "height": 44
+        },
+        {
+          "text": "Ver opciones de contacto",
+          "href": "/contacto",
+          "height": 44
+        }
+      ],
+      "images": [],
+      "contrast": [
+        {
+          "text": "Inicio",
+          "ratio": 7.008514367441025,
+          "minimum": 4.5
+        },
+        {
+          "text": "Preguntas frecuentes",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "Información para preparar tu consulta y conocer qué condicio",
+          "ratio": 8.112055405479703,
+          "minimum": 4.5
+        },
+        {
+          "text": "Solicitud de presupuesto",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Personalización",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Archivos de diseño",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Producción",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Entrega",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Solicitud de presupuesto",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "¿Qué información conviene preparar para consultar?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Indicá el producto o servicio que necesitás, una cantidad ap",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "¿Dónde puedo solicitar un presupuesto?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Abrí una ficha, indicá la cantidad y las observaciones, y ag",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "¿Revisar el resumen significa que ya envié la consulta?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "No. Preparar, revisar, copiar o abrir WhatsApp no envía la c",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "¿Puedo hacer una consulta sin seleccionar productos?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Sí. En Contacto podés abrir WhatsApp para hacer una pregunta",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Personalización",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "¿Qué productos puedo personalizar?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "El catálogo incluye indumentaria, artículos de merchandising",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "¿Qué técnica corresponde a mi producto?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Pendiente de confirmación",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "Las fichas existentes describen opciones de personalización.",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Archivos de diseño",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "¿En qué formato debo enviar mi diseño?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Pendiente de confirmación",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "Los formatos admitidos, la resolución, las medidas y la nece",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Producción",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "¿Hay una cantidad mínima por pedido?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Pendiente de confirmación",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "Las cantidades mínimas y las condiciones de producción deben",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "¿Cuánto demora la producción?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Pendiente de confirmación",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "El plazo de producción debe confirmarse para cada pedido. La",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Entrega",
+          "ratio": 9.96701046704645,
+          "minimum": 3
+        },
+        {
+          "text": "¿Cómo se coordina la entrega o el retiro?",
+          "ratio": 7.334011342986327,
+          "minimum": 4.5
+        },
+        {
+          "text": "Pendiente de confirmación",
+          "ratio": 17.445003144449252,
+          "minimum": 4.5
+        },
+        {
+          "text": "Las modalidades de entrega y retiro, las zonas de envío, los",
+          "ratio": 9.67059563204189,
+          "minimum": 4.5
+        },
+        {
+          "text": "Explorar el catálogo",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        },
+        {
+          "text": "Ver opciones de contacto",
+          "ratio": 9.96701046704645,
+          "minimum": 4.5
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "href": "/",
+      "status": 200
+    },
+    {
+      "href": "/productos",
+      "status": 200
+    },
+    {
+      "href": "/contacto",
+      "status": 200
+    }
+  ],
+  "console": [],
+  "exceptions": [],
+  "passed": true
+}
