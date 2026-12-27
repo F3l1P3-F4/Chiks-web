@@ -1,0 +1,201 @@
+{
+  "version": "0.1.0",
+  "name": "las-chikas",
+  "dependencies": {
+    "eslint-config-next": {
+      "version": "16.4.5",
+      "resolved": "https://registry.npmjs.org/eslint-config-next/-/eslint-config-next-16.4.5.tgz",
+      "overridden": false,
+      "dependencies": {
+        "eslint-import-resolver-node": {
+          "version": "0.3.10",
+          "resolved": "https://registry.npmjs.org/eslint-import-resolver-node/-/eslint-import-resolver-node-0.3.10.tgz",
+          "overridden": false,
+          "dependencies": {
+            "resolve": {
+              "version": "2.0.0-next.7",
+              "resolved": "https://registry.npmjs.org/resolve/-/resolve-2.0.0-next.7.tgz",
+              "overridden": false,
+              "dependencies": {
+                "node-exports-info": {
+                  "version": "1.6.2",
+                  "resolved": "https://registry.npmjs.org/node-exports-info/-/node-exports-info-1.6.2.tgz",
+                  "overridden": false,
+                  "dependencies": {
+                    "semver": {
+                      "version": "6.3.1"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "eslint-import-resolver-typescript": {
+          "version": "3.10.1",
+          "resolved": "https://registry.npmjs.org/eslint-import-resolver-typescript/-/eslint-import-resolver-typescript-3.10.1.tgz",
+          "overridden": false,
+          "dependencies": {
+            "is-bun-module": {
+              "version": "2.0.0",
+              "resolved": "https://registry.npmjs.org/is-bun-module/-/is-bun-module-2.0.0.tgz",
+              "overridden": false,
+              "dependencies": {
+                "semver": {
+                  "version": "7.8.5",
+                  "resolved": "https://registry.npmjs.org/semver/-/semver-7.8.5.tgz",
+                  "overridden": false
+                }
+              }
+            }
+          }
+        },
+        "eslint-plugin-import": {
+          "version": "2.32.0",
+          "resolved": "https://registry.npmjs.org/eslint-plugin-import/-/eslint-plugin-import-2.32.0.tgz",
+          "overridden": false,
+          "dependencies": {
+            "minimatch": {
+              "version": "3.1.5"
+            },
+            "semver": {
+              "version": "6.3.1",
+              "resolved": "https://registry.npmjs.org/semver/-/semver-6.3.1.tgz",
+              "overridden": false
+            }
+          }
+        },
+        "eslint-plugin-jsx-a11y": {
+          "version": "6.10.2",
+          "resolved": "https://registry.npmjs.org/eslint-plugin-jsx-a11y/-/eslint-plugin-jsx-a11y-6.10.2.tgz",
+          "overridden": false,
+          "dependencies": {
+            "minimatch": {
+              "version": "3.1.5"
+            }
+          }
+        },
+        "eslint-plugin-react-hooks": {
+          "version": "7.1.1",
+          "resolved": "https://registry.npmjs.org/eslint-plugin-react-hooks/-/eslint-plugin-react-hooks-7.1.1.tgz",
+          "overridden": false,
+          "dependencies": {
+            "@babel/core": {
+              "version": "7.29.7",
+              "resolved": "https://registry.npmjs.org/@babel/core/-/core-7.29.7.tgz",
+              "overridden": false,
+              "dependencies": {
+                "@babel/helper-compilation-targets": {
+                  "version": "7.29.7",
+                  "resolved": "https://registry.npmjs.org/@babel/helper-compilation-targets/-/helper-compilation-targets-7.29.7.tgz",
+                  "overridden": false,
+                  "dependencies": {
+                    "semver": {
+                      "version": "6.3.1"
+                    }
+                  }
+                },
+                "semver": {
+                  "version": "6.3.1"
+                }
+              }
+            }
+          }
+        },
+        "eslint-plugin-react": {
+          "version": "7.37.5",
+          "resolved": "https://registry.npmjs.org/eslint-plugin-react/-/eslint-plugin-react-7.37.5.tgz",
+          "overridden": false,
+          "dependencies": {
+            "minimatch": {
+              "version": "3.1.5"
+            },
+            "semver": {
+              "version": "6.3.1"
+            }
+          }
+        },
+        "typescript-eslint": {
+          "version": "8.73.0",
+          "resolved": "https://registry.npmjs.org/typescript-eslint/-/typescript-eslint-8.73.0.tgz",
+          "overridden": false,
+          "dependencies": {
+            "@typescript-eslint/typescript-estree": {
+              "version": "8.73.0",
+              "resolved": "https://registry.npmjs.org/@typescript-eslint/typescript-estree/-/typescript-estree-8.73.0.tgz",
+              "overridden": false,
+              "dependencies": {
+                "minimatch": {
+                  "version": "11.0.9",
+                  "resolved": "https://registry.npmjs.org/minimatch/-/minimatch-11.0.9.tgz",
+                  "overridden": false
+                },
+                "semver": {
+                  "version": "7.8.6",
+                  "resolved": "https://registry.npmjs.org/semver/-/semver-7.8.6.tgz",
+                  "overridden": false
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "eslint": {
+      "version": "9.39.5",
+      "resolved": "https://registry.npmjs.org/eslint/-/eslint-9.39.5.tgz",
+      "overridden": false,
+      "dependencies": {
+        "@eslint/config-array": {
+          "version": "0.21.2",
+          "resolved": "https://registry.npmjs.org/@eslint/config-array/-/config-array-0.21.2.tgz",
+          "overridden": false,
+          "dependencies": {
+            "minimatch": {
+              "version": "3.1.5"
+            }
+          }
+        },
+        "@eslint/eslintrc": {
+          "version": "3.3.7",
+          "resolved": "https://registry.npmjs.org/@eslint/eslintrc/-/eslintrc-3.3.7.tgz",
+          "overridden": false,
+          "dependencies": {
+            "minimatch": {
+              "version": "3.1.5"
+            }
+          }
+        },
+        "cross-spawn": {
+          "version": "7.0.6",
+          "resolved": "https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.0.6.tgz",
+          "overridden": false
+        },
+        "minimatch": {
+          "version": "3.1.5",
+          "resolved": "https://registry.npmjs.org/minimatch/-/minimatch-3.1.5.tgz",
+          "overridden": false
+        }
+      }
+    },
+    "next": {
+      "version": "16.4.5",
+      "resolved": "https://registry.npmjs.org/next/-/next-16.4.5.tgz",
+      "overridden": false,
+      "dependencies": {
+        "sharp": {
+          "version": "0.35.5",
+          "resolved": "https://registry.npmjs.org/sharp/-/sharp-0.35.5.tgz",
+          "overridden": false,
+          "dependencies": {
+            "semver": {
+              "version": "7.8.6",
+              "resolved": "https://registry.npmjs.org/semver/-/semver-7.8.6.tgz",
+              "overridden": false
+            }
+          }
+        }
+      }
+    }
+  }
+}

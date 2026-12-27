@@ -1,22 +1,27 @@
 'use client';
 
 import { useState } from 'react';
+import type { ReactNode } from 'react';
 import Button from './Button';
 import { customerDetailsLimits, validateCustomerDetails } from '@/lib/customerDetails';
 import type { CustomerDetails, CustomerField } from '@/lib/customerDetails';
 
 const fields = [
   { name: 'fullName', label: 'Nombre y apellido', type: 'text', autoComplete: 'name', required: true, help: 'Escribí el nombre de la persona que realiza la consulta.' },
-  { name: 'phone', label: 'Celular o WhatsApp', type: 'tel', autoComplete: 'tel', required: true, help: 'Incluí el código de área. Podés usar +54 u otro prefijo internacional.' },
   { name: 'email', label: 'Correo electrónico', type: 'email', autoComplete: 'email', required: false, help: 'Opcional. Por ejemplo, nombre@dominio.com.' },
   { name: 'comment', label: 'Comentario general sobre el pedido', type: 'textarea', autoComplete: 'off', required: false, help: 'Opcional. Agregá información general sobre tu consulta (hasta 2.000 caracteres).' },
 ] as const;
 
-export default function ConsultationCustomerDetails({ visible, values, onChange, onReview, demonstration = false }: {
+export default function ConsultationCustomerDetails({ visible, values, onChange, onReview, onSend, children, heading, description, headerIcon, demonstration = false }: {
   visible: boolean;
   values: CustomerDetails;
   onChange: (values: CustomerDetails) => void;
-  onReview: () => void;
+  onReview?: () => void;
+  onSend?: () => void;
+  children?: ReactNode;
+  heading?: string;
+  description?: string;
+  headerIcon?: ReactNode;
   demonstration?: boolean;
 }) {
   const [touched, setTouched] = useState<Partial<Record<CustomerField, boolean>>>({});
@@ -25,19 +30,23 @@ export default function ConsultationCustomerDetails({ visible, values, onChange,
   // La instancia permanece montada al vaciar la consulta; no reinicia la edición.
   if (!visible) return null;
 
+  const header = <>
+    <h2 id="tus-datos-title" tabIndex={-1} className="text-xl mb-3">{heading ?? 'Tus datos'}</h2>
+    <p id="tus-datos-help" className="text-sm text-gray-600 mb-6">
+      {description ?? (demonstration ? 'Usá datos de prueba. Se conservan sólo en esta demostración y permiten revisar un mensaje ilustrativo, sin copiarlo ni abrir WhatsApp.' : 'El nombre es obligatorio; correo y comentario son opcionales. Tus datos quedan sólo en esta pestaña y se borran al recargarla o cerrarla.')}
+    </p>
+  </>;
+
   return (
     <section aria-labelledby="tus-datos-title" className="internal-surface border border-divider p-6 mb-8">
-      <h2 id="tus-datos-title" className="text-xl mb-3">Tus datos</h2>
-      <p id="tus-datos-help" className="text-sm text-gray-600 mb-6">
-        {demonstration ? 'Usá datos de prueba. Se conservan sólo en esta demostración y permiten revisar un mensaje ilustrativo, sin copiarlo ni abrir WhatsApp.' : 'Nombre y celular son obligatorios. Tus datos se conservan sólo en la memoria de esta pestaña mientras navegás; se borran al recargarla o cerrarla. Podrás revisar el resumen antes de compartirlo con WhatsApp.'}
-      </p>
+      {headerIcon ? <div data-query-card-heading>{headerIcon}<div>{header}</div></div> : header}
       <form aria-labelledby="tus-datos-title" aria-describedby="tus-datos-help" noValidate
         onSubmit={(event) => {
           event.preventDefault();
-          setTouched({ fullName: true, phone: true, email: true, comment: true });
+          setTouched({ fullName: true, email: true, comment: true });
           const firstError = fields.find((field) => errors[field.name]);
           if (firstError) event.currentTarget.querySelector<HTMLInputElement | HTMLTextAreaElement>(`[name="${firstError.name}"]`)?.focus();
-          else onReview();
+          else (onSend ?? onReview)?.();
         }}
         className="grid grid-cols-1 md:grid-cols-2 gap-5"
       >
@@ -67,9 +76,10 @@ export default function ConsultationCustomerDetails({ visible, values, onChange,
             </div>
           );
         })}
-        <div className="md:col-span-2">
+        {onReview && <div className="md:col-span-2">
           <Button type="submit" variant="solid" className="max-w-full text-center">Revisar solicitud</Button>
-        </div>
+        </div>}
+        {children && <div className="md:col-span-2">{children}</div>}
       </form>
     </section>
   );

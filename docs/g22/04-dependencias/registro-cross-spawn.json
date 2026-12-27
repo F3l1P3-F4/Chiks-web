@@ -1,0 +1,24 @@
+{
+  "version": "7.1.1",
+  "engines": {
+    "node": ">= 8"
+  },
+  "dependencies": {
+    "which": "^2.0.1",
+    "path-key": "^3.1.0",
+    "shebang-command": "^2.0.0"
+  },
+  "dist": {
+    "shasum": "8be22fc31701a24c57d5a0f624cfce8503bac5af",
+    "tarball": "https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.1.1.tgz",
+    "fileCount": 9,
+    "integrity": "sha512-5C1f5EJPk6MZcJQRmWrfv8T5Vo+9H/OIZTOJdrTAZlmQDeMdmZxMQD6IHJMkvmF253SajbDvJ8UHJy3xjj9tyA==",
+    "signatures": [
+      {
+        "sig": "MEUCIQCr9qm/PIt+OKm02ZFAdpw3NItSlbEinnPCv/6o/fwCQgIgDe4YTL1NkEur6TxPvS4JeREHEtyu8b663bKfnugKQUM=",
+        "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+      }
+    ],
+    "unpackedSize": 22984
+  }
+}

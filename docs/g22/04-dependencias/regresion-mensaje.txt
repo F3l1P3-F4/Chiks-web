@@ -1,0 +1,1 @@
+R4.4: mensaje exacto, opcionales, validaciones, número comercial, Unicode y alternativa extensa: correctos. Sin solicitudes externas.

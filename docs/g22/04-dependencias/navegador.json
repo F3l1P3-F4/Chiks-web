@@ -1,0 +1,196 @@
+{
+  "views": [
+    {
+      "width": 390,
+      "route": "/",
+      "h1": "Tintas que hablan",
+      "overflow": false,
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/",
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/productos",
+      "h1": "Catálogo",
+      "overflow": false,
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos",
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/productos/indumentaria/remeras-personalizadas",
+      "h1": "Remeras Personalizadas",
+      "overflow": false,
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/indumentaria/remeras-personalizadas",
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "route": "/mi-consulta",
+      "h1": "Tu proyecto empieza acá.",
+      "overflow": false,
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/mi-consulta",
+      "robots": "noindex, follow",
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "h1": "Tintas que hablan",
+      "overflow": false,
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/",
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/productos",
+      "h1": "Catálogo",
+      "overflow": false,
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos",
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/productos/indumentaria/remeras-personalizadas",
+      "h1": "Remeras Personalizadas",
+      "overflow": false,
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/productos/indumentaria/remeras-personalizadas",
+      "brokenImages": []
+    },
+    {
+      "width": 1440,
+      "route": "/mi-consulta",
+      "h1": "Tu proyecto empieza acá.",
+      "overflow": false,
+      "canonical": "https://f3l1p3-f4.github.io/Chiks-web/mi-consulta",
+      "robots": "noindex, follow",
+      "brokenImages": []
+    }
+  ],
+  "categories": [
+    {
+      "category": "indumentaria",
+      "count": 3
+    },
+    {
+      "category": "merchandising",
+      "count": 11
+    },
+    {
+      "category": "grafica",
+      "count": 9
+    }
+  ],
+  "routes": [
+    {
+      "href": "/Chiks-web/productos/indumentaria/remeras-personalizadas",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/camperas",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/conjuntos-deportivos",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/gorras",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/tazas",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/buzos-y-hoodies",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/llaveros",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/neceseres",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/banderas",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/regalos-empresariales",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/botineros",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/mochilas",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/toallones",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/banderas-deportivas",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/lonas",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/banners",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/vinilos",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/microperforados",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/backlite",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/marquesinas",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/vidrieras",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/ploteo-vehicular",
+      "status": 200
+    },
+    {
+      "href": "/Chiks-web/productos/ficha/stands-y-carteleria",
+      "status": 200
+    }
+  ],
+  "errors": [],
+  "httpErrors": [],
+  "externalRequests": [],
+  "whatsapp": {
+    "number": "5491163372060",
+    "multipleProducts": true,
+    "preparedOnly": true
+  },
+  "consultation": {
+    "add20": true,
+    "personalization": true,
+    "reload": true,
+    "edit25": true,
+    "noDuplicates": true,
+    "temporaryCustomerPreserved": true
+  },
+  "empty": true,
+  "passed": true
+}

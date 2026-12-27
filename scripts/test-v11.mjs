@@ -54,7 +54,7 @@ async function validate(Page, origin, base, dir) {
     });
     await test('Editar sin duplicar y generar/copiar un único mensaje completo',async()=>{
       await page.click('#'+p+'-technique-vinilo');await page.fill('#'+p+'-notes','Texto editado de V11');await next();await page.text('Guardar cambios');await page.wait("!!document.getElementById('cliente-fullName')");assert.equal((await page.items()).length,1);assert.equal((await page.items())[0].configurationId,id);
-      await page.fill('#cliente-fullName','Cliente V11 de prueba');await page.fill('#cliente-phone','+1 202 555 0199');await page.text('Revisar solicitud');await page.wait("!!document.getElementById('resumen-solicitud-texto')");const message=await page.eval("document.getElementById('resumen-solicitud-texto').value");
+      await page.fill('#cliente-fullName','Cliente V11 de prueba');await page.text('Revisar solicitud');await page.wait("!!document.getElementById('resumen-solicitud-texto')");const message=await page.eval("document.getElementById('resumen-solicitud-texto').value");
       for(const value of ['Modelo solicitado: Corte amplio solicitado','Material solicitado: Tela suave a confirmar','Cantidad total: 20','Referencia A: 8 · Referencia B: 12','Confirmar equivalencias de talles','Color: Azul Francia','Técnica de personalización: Estampa vinilo','Ubicación del diseño: Frente y Espalda','Texto editado de V11','Cliente V11 de prueba'])assert(message.includes(value),value);
       await page.text('Copiar resumen completo');assert.equal(await page.eval('window.__copied'),message);await fs.writeFile(path.join(dir,'mensaje-prueba.txt'),message+'\n');
     });

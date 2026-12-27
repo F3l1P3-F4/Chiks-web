@@ -1,0 +1,59 @@
+
+> las-chikas@0.1.0 build
+> next build
+
+▲ Next.js 16.4.5 (Turbopack)
+✓ Running next.config.ts took 84ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 3.6s
+  Running TypeScript ...
+  Finished TypeScript in 5.2s ...
+  Collecting page data using 3 workers ...
+  Generating static pages using 3 workers (0/53) ...
+  Generating static pages using 3 workers (13/53) 
+  Generating static pages using 3 workers (26/53) 
+  Generating static pages using 3 workers (39/53) 
+✓ Generating static pages using 3 workers (53/53) in 3.3s
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /contacto
+├ ○ /faq
+├ ○ /mi-consulta
+├ ○ /nosotros
+├ ○ /productos
+├   /productos/ficha/[slug]
+│ ├ ● /productos/ficha/gorras
+│ ├ ● /productos/ficha/tazas
+│ ├ ● /productos/ficha/buzos-y-hoodies
+│ └ ● [+24 more paths]
+├ ○ /productos/grafica
+├ ○ /productos/indumentaria
+├ ○ /productos/indumentaria/remeras-personalizadas
+├ ○ /productos/merchandising
+├ ○ /sitemap.xml
+├ ○ /soluciones
+├ ○ /soluciones/clubes-y-equipos
+├ ○ /soluciones/comercios
+├ ○ /soluciones/empresas
+├ ○ /soluciones/eventos
+├ ○ /soluciones/obras
+├ ○ /trabajos-realizados
+└   /trabajos-realizados/[categoria]
+  ├ ● /trabajos-realizados/indumentaria-personalizada
+  ├ ● /trabajos-realizados/grafica-comercial
+  ├ ● /trabajos-realizados/produccion-de-eventos
+  └ ● [+2 more paths]
+
+
+○  (Static)  prerendered as static content
+●  (SSG)     prerendered as static HTML (uses generateStaticParams)
+
+
+> las-chikas@0.1.0 postbuild
+> node scripts/fix-static-segment-paths.mjs
+
+Exportación estática verificada. 49 nombres de segmentos normalizados.

@@ -1,0 +1,65 @@
+{
+  "passed": true,
+  "tests": [
+    {
+      "name": "Compatibilidad v1 y clave intactas, sin migración destructiva",
+      "passed": true
+    },
+    {
+      "name": "Dos configuraciones, edición, recarga y eliminación independientes",
+      "passed": true
+    },
+    {
+      "name": "Selección anterior ampliada conserva identidad y no duplica",
+      "passed": true
+    },
+    {
+      "name": "Sincronización normal y conflicto de cantidades y configuración completa",
+      "passed": true
+    },
+    {
+      "name": "Eliminación temporal, lectura bloqueada y conflicto remoto no resucitan selección",
+      "passed": true
+    },
+    {
+      "name": "Recuperación tras bloqueo y borrado temporal persistido",
+      "passed": true
+    },
+    {
+      "name": "Cantidad, talles, medidas, compatibilidad y límites de observaciones",
+      "passed": true
+    },
+    {
+      "name": "Opciones retiradas se conservan, se señalan y bloquean el envío",
+      "passed": true
+    },
+    {
+      "name": "Datos corruptos o duplicados no se sobrescriben ni se borran",
+      "passed": true
+    },
+    {
+      "name": "Demostraciones aisladas, rechazadas por almacenamiento y mensaje comerciales",
+      "passed": true
+    },
+    {
+      "name": "Mensaje completo, múltiples variantes, espacios y alternativa extensa",
+      "passed": true
+    },
+    {
+      "name": "Propiedades ajenas y datos personales excluidos de la persistencia",
+      "passed": true
+    },
+    {
+      "name": "Campos completos: guardar, recargar, editar y mensaje único por el camino comercial",
+      "passed": true
+    },
+    {
+      "name": "V11: solicitudes libres, talles propios y frente/espalda se conservan hasta el mensaje",
+      "passed": true
+    },
+    {
+      "name": "V12: Lonas solicitadas, varias configuraciones, recuperación y mensaje con Remeras/R4",
+      "passed": true
+    }
+  ]
+}

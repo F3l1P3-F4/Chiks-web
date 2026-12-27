@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "verdict": "APTO CON OBSERVACIONES",
+  "reports": 15,
+  "allMeasuredCls": 0,
+  "views": 79,
+  "contentPages": 49,
+  "catalogProducts": 23,
+  "sitemapUrls": 43,
+  "auditAll": 0,
+  "auditProduction": 0,
+  "applicationLint": 0,
+  "fullLintErrors": 1,
+  "fullLintWarnings": 7,
+  "brokenReportLinks": [],
+  "preservation": {
+    "at": "2026-12-27T16:25:04.284Z",
+    "branch": "desarrollo",
+    "HEAD": "05b806f7404fb9a936256aaf100c51f05516ee54",
+    "preexistingFiles": 1240,
+    "changed": [],
+    "missing": [],
+    "newOutsideTask": [],
+    "sourceUnchanged": true,
+    "AGENTSUnchanged": true,
+    "lockUnchanged": true,
+    "priorDocumentationUnchanged": true,
+    "noCommitPushOrDeployment": true
+  }
+}

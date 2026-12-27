@@ -1,4 +1,6 @@
 .workspace > :nth-child(2) { grid-column: 2; grid-row: 1 / span 2; }
+/* El configurador inicial ocupa más de una pantalla: reservar su espacio mientras se recupera, sin fijar su altura final. */
+.workspace:has(> [data-v10-column='gallery']):has(> p[role='status']) { min-block-size: 100svh; }
 .summaryMount { grid-column: 1; grid-row: 2; align-self: start; min-width: 0; }
 
 @media (min-width: 768px) {

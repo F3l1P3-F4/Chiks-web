@@ -1,0 +1,45 @@
+{
+  "packageUnchanged": true,
+  "changes": [
+    {
+      "path": "node_modules/@typescript-eslint/typescript-estree/node_modules/minimatch",
+      "before": "11.0.9",
+      "after": "11.0.10",
+      "changedFields": [
+        "version",
+        "resolved",
+        "integrity"
+      ]
+    },
+    {
+      "path": "node_modules/cross-spawn",
+      "before": "7.0.6",
+      "after": "7.1.1",
+      "changedFields": [
+        "version",
+        "resolved",
+        "integrity"
+      ]
+    },
+    {
+      "path": "node_modules/is-bun-module/node_modules/semver",
+      "before": "7.8.5",
+      "after": "7.8.6",
+      "changedFields": [
+        "version",
+        "resolved",
+        "integrity"
+      ]
+    },
+    {
+      "path": "node_modules/semver",
+      "before": "6.3.1",
+      "after": "6.3.2",
+      "changedFields": [
+        "version",
+        "resolved",
+        "integrity"
+      ]
+    }
+  ]
+}

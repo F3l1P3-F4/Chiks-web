@@ -1,0 +1,29 @@
+{
+  "branch": "desarrollo",
+  "HEAD": "05b806f7404fb9a936256aaf100c51f05516ee54",
+  "preexistingFiles": 1206,
+  "unchangedPreexistingFiles": 1205,
+  "changedPreexistingFiles": [
+    "package-lock.json"
+  ],
+  "packageJsonUnchanged": true,
+  "applicationSourceUnchanged": true,
+  "AGENTSUnchanged": true,
+  "workflowUnchanged": true,
+  "newFilesOnlyInThisStage": true,
+  "lockEntriesChanged": 4,
+  "lockFieldsChanged": [
+    "version",
+    "resolved",
+    "integrity"
+  ],
+  "sitemap": {
+    "urlCount": 43,
+    "basePath": "/Chiks-web",
+    "excludesPersonalConsultation": true
+  },
+  "remainingAuditVulnerabilities": {
+    "all": 0,
+    "production": 0
+  }
+}

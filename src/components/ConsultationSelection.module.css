@@ -1,0 +1,19 @@
+.heading { margin:0; text-transform:none; letter-spacing:0; }
+.header { display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:12px; width:100%; min-width:0; padding:16px 0; border:0; border-radius:8px; background:transparent; color:#071e50; font:inherit; text-align:left; }
+.header:not(:has(.photo)) { grid-template-columns:minmax(0,1fr) auto; }
+.header:focus-visible { outline:3px solid #005bea; outline-offset:4px; }
+.photo { display:block; position:relative; width:64px; height:72px; overflow:hidden; border:1px solid #dce6f3; border-radius:10px; background:#f4f7fc; }
+.description { display:grid; gap:5px; min-width:0; }
+.name { font-size:18px; line-height:1.3; font-weight:800; overflow-wrap:anywhere; }
+.identifier, .characteristic { font-size:12px; line-height:1.5; font-weight:400; color:#435571; overflow-wrap:anywhere; white-space:pre-wrap; }
+.quantity { padding:8px 10px; border-radius:8px; background:#eaf2ff; font-size:12px; line-height:1.5; font-weight:750; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.body { padding:8px 0 16px; min-width:0; }
+.body[hidden] { display:none; }
+@media(max-width:639px) {
+ .header { grid-template-columns:56px minmax(0,1fr); gap:8px 12px; }
+ .header:not(:has(.photo)) { grid-template-columns:minmax(0,1fr); }
+ .photo { width:56px; height:64px; grid-row:1 / span 2; }
+ .quantity { grid-column:2; justify-self:start; white-space:normal; }
+ .header:not(:has(.photo)) .quantity { grid-column:1; }
+ .name { font-size:17px; }
+}

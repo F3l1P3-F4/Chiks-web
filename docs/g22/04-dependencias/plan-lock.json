@@ -1,0 +1,59 @@
+{
+  "packageUnchanged": true,
+  "changes": [
+    {
+      "path": "node_modules/@isaacs/nonrecursive-glob-match",
+      "before": "1.1.0",
+      "after": "1.1.13"
+    },
+    {
+      "path": "node_modules/@typescript-eslint/typescript-estree/node_modules/brace-expansion",
+      "before": "5.0.13",
+      "after": "5.1.6",
+      "dependenciesBefore": {
+        "balanced-match": "^4.0.2"
+      },
+      "dependenciesAfter": {
+        "balanced-match": "^4.0.2"
+      }
+    },
+    {
+      "path": "node_modules/@typescript-eslint/typescript-estree/node_modules/minimatch",
+      "before": "11.0.9",
+      "after": "11.0.28",
+      "dependenciesBefore": {
+        "@isaacs/nonrecursive-glob-match": "^1.1.0",
+        "brace-expansion": "^5.0.12"
+      },
+      "dependenciesAfter": {
+        "@isaacs/nonrecursive-glob-match": "^1.1.13",
+        "brace-expansion": "^5.1.6"
+      }
+    },
+    {
+      "path": "node_modules/cross-spawn",
+      "before": "7.0.6",
+      "after": "7.1.2",
+      "dependenciesBefore": {
+        "path-key": "^3.1.0",
+        "shebang-command": "^2.0.0",
+        "which": "^2.0.1"
+      },
+      "dependenciesAfter": {
+        "path-key": "^3.1.0",
+        "shebang-command": "^2.0.0",
+        "which": "^2.0.1"
+      }
+    },
+    {
+      "path": "node_modules/is-bun-module/node_modules/semver",
+      "before": "7.8.5",
+      "after": "7.8.6"
+    },
+    {
+      "path": "node_modules/semver",
+      "before": "6.3.1",
+      "after": "6.3.2"
+    }
+  ]
+}

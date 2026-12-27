@@ -6,49 +6,29 @@ import { usePathname } from 'next/navigation';
 import { visualAssets } from '@/data/visualAssets';
 import styles from './Header.module.css';
 import ConsultationIndicator from './ConsultationIndicator';
-import { catalogCategoryHref } from '@/lib/catalogLinks';
-
-const PRODUCT_LINKS = [
-  { href: catalogCategoryHref('indumentaria'), label: 'Indumentaria' },
-  { href: catalogCategoryHref('merchandising'), label: 'Merchandising' },
-  { href: catalogCategoryHref('grafica'), label: 'Gráfica' },
-];
 
 export default function Header() {
   const pathname = usePathname();
   const navClass = (href: string) => `${styles.navLink} ${pathname === href || (href !== '/' && pathname.startsWith(`${href}/`)) ? styles.active : ''}`;
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [isProductsOpen, setIsProductsOpen] = useState(false);
-  const productsRef = useRef<HTMLDivElement>(null);
   const mobileMenuButtonRef = useRef<HTMLButtonElement>(null);
 
   const toggleMenu = () => setIsMenuOpen(!isMenuOpen);
   const closeMenu = () => setIsMenuOpen(false);
 
-  // Escape cierra menús; clic fuera cierra el submenú de escritorio.
+  // Escape cierra el menú móvil y devuelve el foco a su botón.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
         if (document.getElementById('menu-movil')?.contains(document.activeElement)) {
           mobileMenuButtonRef.current?.focus();
         }
-        if (document.getElementById('submenu-productos')?.contains(document.activeElement)) {
-          productsRef.current?.querySelector('button')?.focus();
-        }
-        setIsProductsOpen(false);
         setIsMenuOpen(false);
       }
     };
-    const onClick = (e: MouseEvent) => {
-      if (productsRef.current && !productsRef.current.contains(e.target as Node)) {
-        setIsProductsOpen(false);
-      }
-    };
     document.addEventListener('keydown', onKey);
-    document.addEventListener('mousedown', onClick);
     return () => {
       document.removeEventListener('keydown', onKey);
-      document.removeEventListener('mousedown', onClick);
     };
   }, []);
 
@@ -67,55 +47,7 @@ export default function Header() {
           {/* Desktop Nav */}
           <nav aria-label="Principal" className="hidden xl:flex items-center gap-6 2xl:gap-9 text-base font-bold">
             <Link href="/" className={navClass('/')} aria-current={pathname === '/' ? 'page' : undefined}>Inicio</Link>
-            <div
-              ref={productsRef}
-              className="relative flex items-center gap-1"
-              onMouseEnter={() => setIsProductsOpen(true)}
-              onMouseLeave={() => setIsProductsOpen(false)}
-              onBlur={(e) => {
-                if (!e.currentTarget.contains(e.relatedTarget as Node)) setIsProductsOpen(false);
-              }}
-            >
-              <Link href="/productos" onClick={() => setIsProductsOpen(false)} className={navClass('/productos')}>Catálogo</Link>
-              <button
-                type="button"
-                aria-label="Mostrar categorías de productos"
-                aria-expanded={isProductsOpen}
-                aria-controls="submenu-productos"
-                onClick={(e) => setIsProductsOpen((open) => e.detail === 0 ? !open : true)}
-                className="p-2 hover:text-[#df007c] transition-colors"
-              >
-                <svg className={`w-3 h-3 transition-transform ${isProductsOpen ? 'rotate-180' : ''}`} fill="none" stroke="currentColor" strokeWidth={2.5} viewBox="0 0 24 24" aria-hidden="true">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
-                </svg>
-              </button>
-              {isProductsOpen && (
-                <div id="submenu-productos" className="absolute left-0 top-full pt-2 min-w-56 z-50">
-                  <ul className="flex flex-col bg-white border border-divider rounded-lg shadow-lg">
-                    {PRODUCT_LINKS.map((item) => (
-                      <li key={item.href}>
-                        <Link
-                          href={item.href}
-                          onClick={() => setIsProductsOpen(false)}
-                          className="block px-5 py-3 hover:bg-gray-50 hover:text-[#df007c] transition-colors whitespace-nowrap"
-                        >
-                          {item.label}
-                        </Link>
-                      </li>
-                    ))}
-                    <li className="border-t border-divider">
-                      <Link
-                        href="/productos"
-                        onClick={() => setIsProductsOpen(false)}
-                          className="block px-5 py-3 text-sm text-gray-600 hover:text-[#df007c] transition-colors whitespace-nowrap"
-                      >
-                        Ver todo el catálogo →
-                      </Link>
-                    </li>
-                  </ul>
-                </div>
-              )}
-            </div>
+            <Link href="/productos" className={navClass('/productos')} aria-current={pathname === '/productos' ? 'page' : undefined}>Catálogo</Link>
             <Link href="/soluciones" className={navClass('/soluciones')}>Soluciones</Link>
             <Link href="/trabajos-realizados" className={navClass('/trabajos-realizados')}>Trabajos</Link>
             <Link href="/nosotros" className={navClass('/nosotros')}>Nosotros</Link>
@@ -154,16 +86,7 @@ export default function Header() {
         <div id="menu-movil" className="xl:hidden absolute top-full left-0 w-full bg-white border-b border-divider shadow-lg max-h-[calc(100dvh-8rem)] overflow-y-auto">
           <nav aria-label="Principal móvil" className="flex flex-col px-6 py-6 gap-4 text-base font-bold">
             <Link href="/" onClick={closeMenu} className={navClass('/')}>Inicio</Link>
-            <div className="flex flex-col gap-4">
-              <Link href="/productos" onClick={closeMenu} className={navClass('/productos')}>Catálogo</Link>
-              <ul className="flex flex-col gap-4 pl-4 border-l border-divider text-xs">
-                {PRODUCT_LINKS.map((item) => (
-                  <li key={item.href}>
-                    <Link href={item.href} onClick={closeMenu} className="block py-1 text-gray-600 hover:text-[#df007c] transition-colors">{item.label}</Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
+            <Link href="/productos" onClick={closeMenu} className={navClass('/productos')} aria-current={pathname === '/productos' ? 'page' : undefined}>Catálogo</Link>
             <Link href="/soluciones" onClick={closeMenu} className={navClass('/soluciones')}>Soluciones</Link>
             <Link href="/trabajos-realizados" onClick={closeMenu} className={navClass('/trabajos-realizados')}>Trabajos</Link>
             <Link href="/nosotros" onClick={closeMenu} className={navClass('/nosotros')}>Nosotros</Link>

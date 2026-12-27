@@ -26,7 +26,6 @@ export function buildConsultationMessage(items: readonly ConsultationItem[], cus
   const contact = [
     'Datos del cliente',
     `Nombre y apellido: ${customer.fullName.trim()}`,
-    `Celular: ${customer.phone.trim()}`,
     ...(customer.email.trim() ? [`Correo electrónico: ${customer.email.trim()}`] : []),
   ].join('\n');
   const products = items.map((item, index) => [
