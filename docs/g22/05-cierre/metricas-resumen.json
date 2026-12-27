@@ -1,0 +1,187 @@
+{
+  "reports": 15,
+  "groups": {
+    "consulta-vacia-mobile": {
+      "count": 3,
+      "lcpMs": [
+        3563.4172,
+        3202.1865000000003,
+        3100.18415
+      ],
+      "medianLcpMs": 3202.1865000000003,
+      "cls": [
+        0,
+        0,
+        0
+      ],
+      "targetSizes": [
+        1,
+        1,
+        1
+      ],
+      "elements": [
+        "Tu consulta está vacía. Explorá el catálogo y agregá los productos que te inter…",
+        "Tu consulta está vacía. Explorá el catálogo y agregá los productos que te inter…",
+        "Tu consulta está vacía. Explorá el catálogo y agregá los productos que te inter…"
+      ]
+    },
+    "remeras-mobile": {
+      "count": 3,
+      "lcpMs": [
+        2733.5333,
+        2878.04805,
+        2757.6486
+      ],
+      "medianLcpMs": 2757.6486,
+      "cls": [
+        0,
+        0,
+        0
+      ],
+      "targetSizes": [
+        1,
+        1,
+        1
+      ],
+      "elements": [
+        "Remeras con estampados corporativos",
+        "Remeras con estampados corporativos",
+        "Remeras con estampados corporativos"
+      ]
+    },
+    "consulta-uno-mobile": {
+      "count": 1,
+      "lcpMs": [
+        916.3921
+      ],
+      "medianLcpMs": 916.3921,
+      "cls": [
+        0
+      ],
+      "targetSizes": [
+        1
+      ],
+      "elements": [
+        "Completá tus datos y prepará tu consulta para enviarla por WhatsApp."
+      ]
+    },
+    "consulta-varios-mobile": {
+      "count": 1,
+      "lcpMs": [
+        920.2994000000001
+      ],
+      "medianLcpMs": 920.2994000000001,
+      "cls": [
+        0
+      ],
+      "targetSizes": [
+        1
+      ],
+      "elements": [
+        "Completá tus datos y prepará tu consulta para enviarla por WhatsApp."
+      ]
+    },
+    "inicio-mobile": {
+      "count": 3,
+      "lcpMs": [
+        3539.8755,
+        2638.486,
+        3241.6400000000003
+      ],
+      "medianLcpMs": 3241.6400000000003,
+      "cls": [
+        0,
+        0,
+        0
+      ],
+      "targetSizes": [
+        1,
+        1,
+        1
+      ],
+      "elements": [
+        "Remeras con estampados personalizados",
+        "Remeras con estampados personalizados",
+        "Remeras con estampados personalizados"
+      ]
+    },
+    "consulta-0-desktop": {
+      "count": 1,
+      "lcpMs": [
+        358.3332
+      ],
+      "medianLcpMs": 358.3332,
+      "cls": [
+        0
+      ],
+      "targetSizes": [
+        1
+      ],
+      "elements": [
+        "Tu proyecto empieza acá."
+      ]
+    },
+    "consulta-1-desktop": {
+      "count": 1,
+      "lcpMs": [
+        250.3911
+      ],
+      "medianLcpMs": 250.3911,
+      "cls": [
+        0
+      ],
+      "targetSizes": [
+        1
+      ],
+      "elements": [
+        "Tu proyecto empieza acá."
+      ]
+    },
+    "consulta-2-desktop": {
+      "count": 1,
+      "lcpMs": [
+        251.11939999999998
+      ],
+      "medianLcpMs": 251.11939999999998,
+      "cls": [
+        0
+      ],
+      "targetSizes": [
+        1
+      ],
+      "elements": [
+        "Tu proyecto empieza acá."
+      ]
+    },
+    "remeras-desktop": {
+      "count": 1,
+      "lcpMs": [
+        580.585
+      ],
+      "medianLcpMs": 580.585,
+      "cls": [
+        0
+      ],
+      "targetSizes": [
+        1
+      ],
+      "elements": [
+        "Remeras con estampados corporativos"
+      ]
+    }
+  },
+  "comparison": {
+    "consulta": {
+      "previousMedianLcpMs": 3179,
+      "currentMedianLcpMs": 3202.1865000000003
+    },
+    "remeras": {
+      "previousMedianLcpMs": 2814,
+      "currentMedianLcpMs": 2757.6486
+    },
+    "inicio": {
+      "previousMedianLcpMs": 2640,
+      "currentMedianLcpMs": 3241.6400000000003
+    }
+  }
+}

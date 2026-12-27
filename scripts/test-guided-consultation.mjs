@@ -17,7 +17,7 @@ try {
   const products=[{id:'remeras-personalizadas',name:'Remeras Personalizadas',path:'/productos/indumentaria/remeras-personalizadas'},{id:'lonas',name:'Lonas',path:'/productos/ficha/lonas'},{id:'tazas',name:'Tazas',path:'/productos/ficha/tazas'}];
   const old={...products[0],quantity:20,notes:'Texto anterior\nCon espacios  y áéíóú'};
   const mug={...products[2],quantity:30,notes:''};
-  const customer={fullName:'Cliente de prueba',phone:'+1 202 555 0199',email:'',comment:''};
+  const customer={fullName:'Cliente de prueba',email:'',comment:''};
   const config=(kind='remeras',source='confirmed')=>({version:1,kind,source,choices:{},sizes:[],advice:['general']});
   const shirt=(key='cfg-prueba-0001',extra={})=>({...products[0],configurationId:key,quantity:20,notes:'Texto\n  completo  ',configuration:config(),...extra});
   const state=store=>store.stateFromSnapshot(store.getSnapshot());

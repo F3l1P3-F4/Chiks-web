@@ -1,0 +1,1460 @@
+{
+  "at": "2026-12-27T16:14:45.770Z",
+  "runs": [
+    {
+      "name": "consulta-vacia",
+      "route": "/mi-consulta",
+      "count": 0,
+      "mode": "mobile",
+      "iteration": 1,
+      "lcpMs": 3563.4172,
+      "cls": 0,
+      "fcpMs": 917.2085999999999,
+      "tbtMs": 157.89570000000003,
+      "scores": {
+        "performance": 89,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 66
+      },
+      "targetSize": 1,
+      "element": {
+        "type": "node",
+        "lhId": "page-0-P",
+        "path": "1,HTML,1,BODY,2,MAIN,0,DIV,1,DIV,2,DIV,0,DIV,1,ASIDE,1,SECTION,1,DIV,1,P",
+        "selector": "aside > section#consulta-panel > div.Q1daQa_contents > p.mb-8",
+        "boundingRect": {
+          "top": 540,
+          "bottom": 627,
+          "left": 37,
+          "right": 353,
+          "width": 316,
+          "height": 86
+        },
+        "snippet": "<p class=\"mb-8 text-lg text-gray-600\" data-consultation-empty=\"true\">",
+        "nodeLabel": "Tu consulta está vacía. Explorá el catálogo y agregá los productos que te inter…"
+      },
+      "settings": {
+        "output": [
+          "html",
+          "json"
+        ],
+        "maxWaitForFcp": 30000,
+        "maxWaitForLoad": 30000,
+        "pauseAfterFcpMs": 1000,
+        "pauseAfterLoadMs": 1000,
+        "networkQuietThresholdMs": 1000,
+        "cpuQuietThresholdMs": 1000,
+        "formFactor": "mobile",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "throttlingMethod": "simulate",
+        "screenEmulation": {
+          "mobile": true,
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        },
+        "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+        "auditMode": false,
+        "gatherMode": false,
+        "clearStorageTypes": [
+          "file_systems",
+          "shader_cache",
+          "service_workers",
+          "cache_storage"
+        ],
+        "disableStorageReset": false,
+        "debugNavigation": false,
+        "channel": "node",
+        "usePassiveGathering": false,
+        "disableFullPageScreenshot": false,
+        "skipAboutBlank": false,
+        "blankPage": "about:blank",
+        "ignoreStatusCode": false,
+        "locale": "en-US",
+        "blockedUrlPatterns": null,
+        "additionalTraceCategories": null,
+        "extraHeaders": null,
+        "precomputedLanternData": null,
+        "onlyAudits": null,
+        "onlyCategories": [
+          "performance",
+          "accessibility",
+          "best-practices",
+          "seo"
+        ],
+        "skipAudits": null
+      },
+      "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "lighthouse": "13.9.1",
+      "warnings": [],
+      "report": "lighthouse/consulta-vacia-mobile-1.html"
+    },
+    {
+      "name": "remeras",
+      "route": "/productos/indumentaria/remeras-personalizadas",
+      "count": 0,
+      "mode": "mobile",
+      "iteration": 1,
+      "lcpMs": 2733.5333,
+      "cls": 0,
+      "fcpMs": 915.0221999999999,
+      "tbtMs": 149.48889999999983,
+      "scores": {
+        "performance": 94,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "targetSize": 1,
+      "element": {
+        "type": "node",
+        "lhId": "page-1-IMG",
+        "path": "1,HTML,1,BODY,2,MAIN,0,DIV,1,DIV,2,DIV,0,DIV,0,DIV,0,DIV,0,SECTION,0,DIV,0,IMG",
+        "selector": "div.MxenAG_gallery > section.min-w-0 > div#product-main-image > img.object-contain",
+        "boundingRect": {
+          "top": 354,
+          "bottom": 504,
+          "left": 16,
+          "right": 374,
+          "width": 358,
+          "height": 150
+        },
+        "snippet": "<img alt=\"Remeras con estampados corporativos\" loading=\"lazy\" decoding=\"async\" data-nimg=\"fill\" class=\"object-contain\" style=\"position: absolute; height: 100%; width: 100%; inset: 0px;\" src=\"http://127.0.0.1:3111/Chiks-web/_next/static/media/indumentaria-corporativ…\">",
+        "nodeLabel": "Remeras con estampados corporativos"
+      },
+      "settings": {
+        "output": [
+          "html",
+          "json"
+        ],
+        "maxWaitForFcp": 30000,
+        "maxWaitForLoad": 30000,
+        "pauseAfterFcpMs": 1000,
+        "pauseAfterLoadMs": 1000,
+        "networkQuietThresholdMs": 1000,
+        "cpuQuietThresholdMs": 1000,
+        "formFactor": "mobile",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "throttlingMethod": "simulate",
+        "screenEmulation": {
+          "mobile": true,
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        },
+        "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+        "auditMode": false,
+        "gatherMode": false,
+        "clearStorageTypes": [
+          "file_systems",
+          "shader_cache",
+          "service_workers",
+          "cache_storage"
+        ],
+        "disableStorageReset": false,
+        "debugNavigation": false,
+        "channel": "node",
+        "usePassiveGathering": false,
+        "disableFullPageScreenshot": false,
+        "skipAboutBlank": false,
+        "blankPage": "about:blank",
+        "ignoreStatusCode": false,
+        "locale": "en-US",
+        "blockedUrlPatterns": null,
+        "additionalTraceCategories": null,
+        "extraHeaders": null,
+        "precomputedLanternData": null,
+        "onlyAudits": null,
+        "onlyCategories": [
+          "performance",
+          "accessibility",
+          "best-practices",
+          "seo"
+        ],
+        "skipAudits": null
+      },
+      "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "lighthouse": "13.9.1",
+      "warnings": [],
+      "report": "lighthouse/remeras-mobile-1.html"
+    },
+    {
+      "name": "consulta-vacia",
+      "route": "/mi-consulta",
+      "count": 0,
+      "mode": "mobile",
+      "iteration": 2,
+      "lcpMs": 3202.1865000000003,
+      "cls": 0,
+      "fcpMs": 919.7909999999999,
+      "tbtMs": 214.50000000000023,
+      "scores": {
+        "performance": 89,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 66
+      },
+      "targetSize": 1,
+      "element": {
+        "type": "node",
+        "lhId": "page-0-P",
+        "path": "1,HTML,1,BODY,2,MAIN,0,DIV,1,DIV,2,DIV,0,DIV,1,ASIDE,1,SECTION,1,DIV,1,P",
+        "selector": "aside > section#consulta-panel > div.Q1daQa_contents > p.mb-8",
+        "boundingRect": {
+          "top": 540,
+          "bottom": 627,
+          "left": 37,
+          "right": 353,
+          "width": 316,
+          "height": 86
+        },
+        "snippet": "<p class=\"mb-8 text-lg text-gray-600\" data-consultation-empty=\"true\">",
+        "nodeLabel": "Tu consulta está vacía. Explorá el catálogo y agregá los productos que te inter…"
+      },
+      "settings": {
+        "output": [
+          "html",
+          "json"
+        ],
+        "maxWaitForFcp": 30000,
+        "maxWaitForLoad": 30000,
+        "pauseAfterFcpMs": 1000,
+        "pauseAfterLoadMs": 1000,
+        "networkQuietThresholdMs": 1000,
+        "cpuQuietThresholdMs": 1000,
+        "formFactor": "mobile",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "throttlingMethod": "simulate",
+        "screenEmulation": {
+          "mobile": true,
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        },
+        "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+        "auditMode": false,
+        "gatherMode": false,
+        "clearStorageTypes": [
+          "file_systems",
+          "shader_cache",
+          "service_workers",
+          "cache_storage"
+        ],
+        "disableStorageReset": false,
+        "debugNavigation": false,
+        "channel": "node",
+        "usePassiveGathering": false,
+        "disableFullPageScreenshot": false,
+        "skipAboutBlank": false,
+        "blankPage": "about:blank",
+        "ignoreStatusCode": false,
+        "locale": "en-US",
+        "blockedUrlPatterns": null,
+        "additionalTraceCategories": null,
+        "extraHeaders": null,
+        "precomputedLanternData": null,
+        "onlyAudits": null,
+        "onlyCategories": [
+          "performance",
+          "accessibility",
+          "best-practices",
+          "seo"
+        ],
+        "skipAudits": null
+      },
+      "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "lighthouse": "13.9.1",
+      "warnings": [],
+      "report": "lighthouse/consulta-vacia-mobile-2.html"
+    },
+    {
+      "name": "remeras",
+      "route": "/productos/indumentaria/remeras-personalizadas",
+      "count": 0,
+      "mode": "mobile",
+      "iteration": 2,
+      "lcpMs": 2878.04805,
+      "cls": 0,
+      "fcpMs": 914.6986999999999,
+      "tbtMs": 288,
+      "scores": {
+        "performance": 89,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "targetSize": 1,
+      "element": {
+        "type": "node",
+        "lhId": "page-1-IMG",
+        "path": "1,HTML,1,BODY,2,MAIN,0,DIV,1,DIV,2,DIV,0,DIV,0,DIV,0,DIV,0,SECTION,0,DIV,0,IMG",
+        "selector": "div.MxenAG_gallery > section.min-w-0 > div#product-main-image > img.object-contain",
+        "boundingRect": {
+          "top": 354,
+          "bottom": 504,
+          "left": 16,
+          "right": 374,
+          "width": 358,
+          "height": 150
+        },
+        "snippet": "<img alt=\"Remeras con estampados corporativos\" loading=\"lazy\" decoding=\"async\" data-nimg=\"fill\" class=\"object-contain\" style=\"position: absolute; height: 100%; width: 100%; inset: 0px;\" src=\"http://127.0.0.1:3111/Chiks-web/_next/static/media/indumentaria-corporativ…\">",
+        "nodeLabel": "Remeras con estampados corporativos"
+      },
+      "settings": {
+        "output": [
+          "html",
+          "json"
+        ],
+        "maxWaitForFcp": 30000,
+        "maxWaitForLoad": 30000,
+        "pauseAfterFcpMs": 1000,
+        "pauseAfterLoadMs": 1000,
+        "networkQuietThresholdMs": 1000,
+        "cpuQuietThresholdMs": 1000,
+        "formFactor": "mobile",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "throttlingMethod": "simulate",
+        "screenEmulation": {
+          "mobile": true,
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        },
+        "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+        "auditMode": false,
+        "gatherMode": false,
+        "clearStorageTypes": [
+          "file_systems",
+          "shader_cache",
+          "service_workers",
+          "cache_storage"
+        ],
+        "disableStorageReset": false,
+        "debugNavigation": false,
+        "channel": "node",
+        "usePassiveGathering": false,
+        "disableFullPageScreenshot": false,
+        "skipAboutBlank": false,
+        "blankPage": "about:blank",
+        "ignoreStatusCode": false,
+        "locale": "en-US",
+        "blockedUrlPatterns": null,
+        "additionalTraceCategories": null,
+        "extraHeaders": null,
+        "precomputedLanternData": null,
+        "onlyAudits": null,
+        "onlyCategories": [
+          "performance",
+          "accessibility",
+          "best-practices",
+          "seo"
+        ],
+        "skipAudits": null
+      },
+      "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "lighthouse": "13.9.1",
+      "warnings": [],
+      "report": "lighthouse/remeras-mobile-2.html"
+    },
+    {
+      "name": "consulta-vacia",
+      "route": "/mi-consulta",
+      "count": 0,
+      "mode": "mobile",
+      "iteration": 3,
+      "lcpMs": 3100.18415,
+      "cls": 0,
+      "fcpMs": 914.4561000000001,
+      "tbtMs": 84,
+      "scores": {
+        "performance": 93,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 66
+      },
+      "targetSize": 1,
+      "element": {
+        "type": "node",
+        "lhId": "page-0-P",
+        "path": "1,HTML,1,BODY,2,MAIN,0,DIV,1,DIV,2,DIV,0,DIV,1,ASIDE,1,SECTION,1,DIV,1,P",
+        "selector": "aside > section#consulta-panel > div.Q1daQa_contents > p.mb-8",
+        "boundingRect": {
+          "top": 540,
+          "bottom": 627,
+          "left": 37,
+          "right": 353,
+          "width": 316,
+          "height": 86
+        },
+        "snippet": "<p class=\"mb-8 text-lg text-gray-600\" data-consultation-empty=\"true\">",
+        "nodeLabel": "Tu consulta está vacía. Explorá el catálogo y agregá los productos que te inter…"
+      },
+      "settings": {
+        "output": [
+          "html",
+          "json"
+        ],
+        "maxWaitForFcp": 30000,
+        "maxWaitForLoad": 30000,
+        "pauseAfterFcpMs": 1000,
+        "pauseAfterLoadMs": 1000,
+        "networkQuietThresholdMs": 1000,
+        "cpuQuietThresholdMs": 1000,
+        "formFactor": "mobile",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "throttlingMethod": "simulate",
+        "screenEmulation": {
+          "mobile": true,
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        },
+        "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+        "auditMode": false,
+        "gatherMode": false,
+        "clearStorageTypes": [
+          "file_systems",
+          "shader_cache",
+          "service_workers",
+          "cache_storage"
+        ],
+        "disableStorageReset": false,
+        "debugNavigation": false,
+        "channel": "node",
+        "usePassiveGathering": false,
+        "disableFullPageScreenshot": false,
+        "skipAboutBlank": false,
+        "blankPage": "about:blank",
+        "ignoreStatusCode": false,
+        "locale": "en-US",
+        "blockedUrlPatterns": null,
+        "additionalTraceCategories": null,
+        "extraHeaders": null,
+        "precomputedLanternData": null,
+        "onlyAudits": null,
+        "onlyCategories": [
+          "performance",
+          "accessibility",
+          "best-practices",
+          "seo"
+        ],
+        "skipAudits": null
+      },
+      "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "lighthouse": "13.9.1",
+      "warnings": [],
+      "report": "lighthouse/consulta-vacia-mobile-3.html"
+    },
+    {
+      "name": "remeras",
+      "route": "/productos/indumentaria/remeras-personalizadas",
+      "count": 0,
+      "mode": "mobile",
+      "iteration": 3,
+      "lcpMs": 2757.6486,
+      "cls": 0,
+      "fcpMs": 913.4323999999999,
+      "tbtMs": 154.49999999999977,
+      "scores": {
+        "performance": 94,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "targetSize": 1,
+      "element": {
+        "type": "node",
+        "lhId": "page-1-IMG",
+        "path": "1,HTML,1,BODY,2,MAIN,0,DIV,1,DIV,2,DIV,0,DIV,0,DIV,0,DIV,0,SECTION,0,DIV,0,IMG",
+        "selector": "div.MxenAG_gallery > section.min-w-0 > div#product-main-image > img.object-contain",
+        "boundingRect": {
+          "top": 354,
+          "bottom": 504,
+          "left": 16,
+          "right": 374,
+          "width": 358,
+          "height": 150
+        },
+        "snippet": "<img alt=\"Remeras con estampados corporativos\" loading=\"lazy\" decoding=\"async\" data-nimg=\"fill\" class=\"object-contain\" style=\"position: absolute; height: 100%; width: 100%; inset: 0px;\" src=\"http://127.0.0.1:3111/Chiks-web/_next/static/media/indumentaria-corporativ…\">",
+        "nodeLabel": "Remeras con estampados corporativos"
+      },
+      "settings": {
+        "output": [
+          "html",
+          "json"
+        ],
+        "maxWaitForFcp": 30000,
+        "maxWaitForLoad": 30000,
+        "pauseAfterFcpMs": 1000,
+        "pauseAfterLoadMs": 1000,
+        "networkQuietThresholdMs": 1000,
+        "cpuQuietThresholdMs": 1000,
+        "formFactor": "mobile",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "throttlingMethod": "simulate",
+        "screenEmulation": {
+          "mobile": true,
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        },
+        "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+        "auditMode": false,
+        "gatherMode": false,
+        "clearStorageTypes": [
+          "file_systems",
+          "shader_cache",
+          "service_workers",
+          "cache_storage"
+        ],
+        "disableStorageReset": false,
+        "debugNavigation": false,
+        "channel": "node",
+        "usePassiveGathering": false,
+        "disableFullPageScreenshot": false,
+        "skipAboutBlank": false,
+        "blankPage": "about:blank",
+        "ignoreStatusCode": false,
+        "locale": "en-US",
+        "blockedUrlPatterns": null,
+        "additionalTraceCategories": null,
+        "extraHeaders": null,
+        "precomputedLanternData": null,
+        "onlyAudits": null,
+        "onlyCategories": [
+          "performance",
+          "accessibility",
+          "best-practices",
+          "seo"
+        ],
+        "skipAudits": null
+      },
+      "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "lighthouse": "13.9.1",
+      "warnings": [],
+      "report": "lighthouse/remeras-mobile-3.html"
+    },
+    {
+      "name": "consulta-uno",
+      "route": "/mi-consulta",
+      "count": 1,
+      "mode": "mobile",
+      "iteration": 1,
+      "lcpMs": 916.3921,
+      "cls": 0,
+      "fcpMs": 916.3921,
+      "tbtMs": 99.5,
+      "scores": {
+        "performance": 99,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 66
+      },
+      "targetSize": 1,
+      "element": {
+        "type": "node",
+        "lhId": "page-0-P",
+        "path": "1,HTML,1,BODY,2,MAIN,0,DIV,1,DIV,1,HEADER,1,P",
+        "selector": "div.internal-page > div.GjB_xa_content > header.GjB_xa_intro > p",
+        "boundingRect": {
+          "top": 270,
+          "bottom": 322,
+          "left": 16,
+          "right": 374,
+          "width": 358,
+          "height": 51
+        },
+        "snippet": "<p>",
+        "nodeLabel": "Completá tus datos y prepará tu consulta para enviarla por WhatsApp."
+      },
+      "settings": {
+        "output": [
+          "html",
+          "json"
+        ],
+        "maxWaitForFcp": 30000,
+        "maxWaitForLoad": 30000,
+        "pauseAfterFcpMs": 1000,
+        "pauseAfterLoadMs": 1000,
+        "networkQuietThresholdMs": 1000,
+        "cpuQuietThresholdMs": 1000,
+        "formFactor": "mobile",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "throttlingMethod": "simulate",
+        "screenEmulation": {
+          "mobile": true,
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        },
+        "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+        "auditMode": false,
+        "gatherMode": false,
+        "clearStorageTypes": [
+          "file_systems",
+          "shader_cache",
+          "service_workers",
+          "cache_storage"
+        ],
+        "disableStorageReset": true,
+        "debugNavigation": false,
+        "channel": "node",
+        "usePassiveGathering": false,
+        "disableFullPageScreenshot": false,
+        "skipAboutBlank": false,
+        "blankPage": "about:blank",
+        "ignoreStatusCode": false,
+        "locale": "en-US",
+        "blockedUrlPatterns": null,
+        "additionalTraceCategories": null,
+        "extraHeaders": null,
+        "precomputedLanternData": null,
+        "onlyAudits": null,
+        "onlyCategories": [
+          "performance",
+          "accessibility",
+          "best-practices",
+          "seo"
+        ],
+        "skipAudits": null
+      },
+      "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "lighthouse": "13.9.1",
+      "warnings": [],
+      "report": "lighthouse/consulta-uno-mobile-1.html"
+    },
+    {
+      "name": "consulta-varios",
+      "route": "/mi-consulta",
+      "count": 2,
+      "mode": "mobile",
+      "iteration": 1,
+      "lcpMs": 920.2994000000001,
+      "cls": 0,
+      "fcpMs": 920.2994000000001,
+      "tbtMs": 94.5,
+      "scores": {
+        "performance": 99,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 66
+      },
+      "targetSize": 1,
+      "element": {
+        "type": "node",
+        "lhId": "page-0-P",
+        "path": "1,HTML,1,BODY,2,MAIN,0,DIV,1,DIV,1,HEADER,1,P",
+        "selector": "div.internal-page > div.GjB_xa_content > header.GjB_xa_intro > p",
+        "boundingRect": {
+          "top": 270,
+          "bottom": 322,
+          "left": 16,
+          "right": 374,
+          "width": 358,
+          "height": 51
+        },
+        "snippet": "<p>",
+        "nodeLabel": "Completá tus datos y prepará tu consulta para enviarla por WhatsApp."
+      },
+      "settings": {
+        "output": [
+          "html",
+          "json"
+        ],
+        "maxWaitForFcp": 30000,
+        "maxWaitForLoad": 30000,
+        "pauseAfterFcpMs": 1000,
+        "pauseAfterLoadMs": 1000,
+        "networkQuietThresholdMs": 1000,
+        "cpuQuietThresholdMs": 1000,
+        "formFactor": "mobile",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "throttlingMethod": "simulate",
+        "screenEmulation": {
+          "mobile": true,
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        },
+        "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+        "auditMode": false,
+        "gatherMode": false,
+        "clearStorageTypes": [
+          "file_systems",
+          "shader_cache",
+          "service_workers",
+          "cache_storage"
+        ],
+        "disableStorageReset": true,
+        "debugNavigation": false,
+        "channel": "node",
+        "usePassiveGathering": false,
+        "disableFullPageScreenshot": false,
+        "skipAboutBlank": false,
+        "blankPage": "about:blank",
+        "ignoreStatusCode": false,
+        "locale": "en-US",
+        "blockedUrlPatterns": null,
+        "additionalTraceCategories": null,
+        "extraHeaders": null,
+        "precomputedLanternData": null,
+        "onlyAudits": null,
+        "onlyCategories": [
+          "performance",
+          "accessibility",
+          "best-practices",
+          "seo"
+        ],
+        "skipAudits": null
+      },
+      "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "lighthouse": "13.9.1",
+      "warnings": [],
+      "report": "lighthouse/consulta-varios-mobile-1.html"
+    },
+    {
+      "name": "inicio",
+      "route": "/",
+      "count": 0,
+      "mode": "mobile",
+      "iteration": 1,
+      "lcpMs": 3539.8755,
+      "cls": 0,
+      "fcpMs": 911.9004,
+      "tbtMs": 46,
+      "scores": {
+        "performance": 91,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "targetSize": 1,
+      "element": {
+        "type": "node",
+        "lhId": "page-6-IMG",
+        "path": "1,HTML,1,BODY,2,MAIN,0,DIV,1,DIV,0,SECTION,1,DIV,0,DIV,0,DIV,0,DIV,0,IMG",
+        "selector": "div#hero-fotografias > div.KCFGdW_layer > div.KCFGdW_field > img.KCFGdW_image",
+        "boundingRect": {
+          "top": 436,
+          "bottom": 673,
+          "left": 17,
+          "right": 373,
+          "width": 356,
+          "height": 237
+        },
+        "snippet": "<img alt=\"Remeras con estampados personalizados\" draggable=\"false\" decoding=\"async\" data-nimg=\"fill\" class=\"KCFGdW_image\" style=\"position: absolute; height: 100%; width: 100%; inset: 0px;\" src=\"http://127.0.0.1:3111/Chiks-web/_next/static/media/indumentaria-corporativ…\">",
+        "nodeLabel": "Remeras con estampados personalizados"
+      },
+      "settings": {
+        "output": [
+          "html",
+          "json"
+        ],
+        "maxWaitForFcp": 30000,
+        "maxWaitForLoad": 30000,
+        "pauseAfterFcpMs": 1000,
+        "pauseAfterLoadMs": 1000,
+        "networkQuietThresholdMs": 1000,
+        "cpuQuietThresholdMs": 1000,
+        "formFactor": "mobile",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "throttlingMethod": "simulate",
+        "screenEmulation": {
+          "mobile": true,
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        },
+        "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+        "auditMode": false,
+        "gatherMode": false,
+        "clearStorageTypes": [
+          "file_systems",
+          "shader_cache",
+          "service_workers",
+          "cache_storage"
+        ],
+        "disableStorageReset": false,
+        "debugNavigation": false,
+        "channel": "node",
+        "usePassiveGathering": false,
+        "disableFullPageScreenshot": false,
+        "skipAboutBlank": false,
+        "blankPage": "about:blank",
+        "ignoreStatusCode": false,
+        "locale": "en-US",
+        "blockedUrlPatterns": null,
+        "additionalTraceCategories": null,
+        "extraHeaders": null,
+        "precomputedLanternData": null,
+        "onlyAudits": null,
+        "onlyCategories": [
+          "performance",
+          "accessibility",
+          "best-practices",
+          "seo"
+        ],
+        "skipAudits": null
+      },
+      "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "lighthouse": "13.9.1",
+      "warnings": [],
+      "report": "lighthouse/inicio-mobile-1.html"
+    },
+    {
+      "name": "consulta-0",
+      "route": "/mi-consulta",
+      "count": 0,
+      "mode": "desktop",
+      "iteration": 1,
+      "lcpMs": 358.3332,
+      "cls": 0,
+      "fcpMs": 358.3332,
+      "tbtMs": 0,
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 66
+      },
+      "targetSize": 1,
+      "element": {
+        "type": "node",
+        "lhId": "page-0-H1",
+        "path": "1,HTML,1,BODY,2,MAIN,0,DIV,1,DIV,1,HEADER,0,H1",
+        "selector": "div.internal-page > div.GjB_xa_content > header.GjB_xa_intro > h1",
+        "boundingRect": {
+          "top": 185,
+          "bottom": 263,
+          "left": 33,
+          "right": 1153,
+          "width": 1121,
+          "height": 78
+        },
+        "snippet": "<h1>",
+        "nodeLabel": "Tu proyecto empieza acá."
+      },
+      "settings": {
+        "output": [
+          "html",
+          "json"
+        ],
+        "maxWaitForFcp": 30000,
+        "maxWaitForLoad": 30000,
+        "pauseAfterFcpMs": 1000,
+        "pauseAfterLoadMs": 1000,
+        "networkQuietThresholdMs": 1000,
+        "cpuQuietThresholdMs": 1000,
+        "formFactor": "desktop",
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "requestLatencyMs": 0,
+          "downloadThroughputKbps": 0,
+          "uploadThroughputKbps": 0,
+          "cpuSlowdownMultiplier": 1
+        },
+        "throttlingMethod": "simulate",
+        "screenEmulation": {
+          "mobile": false,
+          "width": 1440,
+          "height": 900,
+          "deviceScaleFactor": 1,
+          "disabled": false
+        },
+        "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+        "auditMode": false,
+        "gatherMode": false,
+        "clearStorageTypes": [
+          "file_systems",
+          "shader_cache",
+          "service_workers",
+          "cache_storage"
+        ],
+        "disableStorageReset": false,
+        "debugNavigation": false,
+        "channel": "node",
+        "usePassiveGathering": false,
+        "disableFullPageScreenshot": false,
+        "skipAboutBlank": false,
+        "blankPage": "about:blank",
+        "ignoreStatusCode": false,
+        "locale": "en-US",
+        "blockedUrlPatterns": null,
+        "additionalTraceCategories": null,
+        "extraHeaders": null,
+        "precomputedLanternData": null,
+        "onlyAudits": null,
+        "onlyCategories": [
+          "performance",
+          "accessibility",
+          "best-practices",
+          "seo"
+        ],
+        "skipAudits": null
+      },
+      "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "lighthouse": "13.9.1",
+      "warnings": [],
+      "report": "lighthouse/consulta-0-desktop-1.html"
+    },
+    {
+      "name": "consulta-1",
+      "route": "/mi-consulta",
+      "count": 1,
+      "mode": "desktop",
+      "iteration": 1,
+      "lcpMs": 250.3911,
+      "cls": 0,
+      "fcpMs": 250.3911,
+      "tbtMs": 0,
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 66
+      },
+      "targetSize": 1,
+      "element": {
+        "type": "node",
+        "lhId": "page-0-H1",
+        "path": "1,HTML,1,BODY,2,MAIN,0,DIV,1,DIV,1,HEADER,0,H1",
+        "selector": "div.internal-page > div.GjB_xa_content > header.GjB_xa_intro > h1",
+        "boundingRect": {
+          "top": 185,
+          "bottom": 263,
+          "left": 33,
+          "right": 1153,
+          "width": 1121,
+          "height": 78
+        },
+        "snippet": "<h1>",
+        "nodeLabel": "Tu proyecto empieza acá."
+      },
+      "settings": {
+        "output": [
+          "html",
+          "json"
+        ],
+        "maxWaitForFcp": 30000,
+        "maxWaitForLoad": 30000,
+        "pauseAfterFcpMs": 1000,
+        "pauseAfterLoadMs": 1000,
+        "networkQuietThresholdMs": 1000,
+        "cpuQuietThresholdMs": 1000,
+        "formFactor": "desktop",
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "requestLatencyMs": 0,
+          "downloadThroughputKbps": 0,
+          "uploadThroughputKbps": 0,
+          "cpuSlowdownMultiplier": 1
+        },
+        "throttlingMethod": "simulate",
+        "screenEmulation": {
+          "mobile": false,
+          "width": 1440,
+          "height": 900,
+          "deviceScaleFactor": 1,
+          "disabled": false
+        },
+        "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+        "auditMode": false,
+        "gatherMode": false,
+        "clearStorageTypes": [
+          "file_systems",
+          "shader_cache",
+          "service_workers",
+          "cache_storage"
+        ],
+        "disableStorageReset": true,
+        "debugNavigation": false,
+        "channel": "node",
+        "usePassiveGathering": false,
+        "disableFullPageScreenshot": false,
+        "skipAboutBlank": false,
+        "blankPage": "about:blank",
+        "ignoreStatusCode": false,
+        "locale": "en-US",
+        "blockedUrlPatterns": null,
+        "additionalTraceCategories": null,
+        "extraHeaders": null,
+        "precomputedLanternData": null,
+        "onlyAudits": null,
+        "onlyCategories": [
+          "performance",
+          "accessibility",
+          "best-practices",
+          "seo"
+        ],
+        "skipAudits": null
+      },
+      "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "lighthouse": "13.9.1",
+      "warnings": [],
+      "report": "lighthouse/consulta-1-desktop-1.html"
+    },
+    {
+      "name": "consulta-2",
+      "route": "/mi-consulta",
+      "count": 2,
+      "mode": "desktop",
+      "iteration": 1,
+      "lcpMs": 251.11939999999998,
+      "cls": 0,
+      "fcpMs": 251.11939999999998,
+      "tbtMs": 5.5,
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 66
+      },
+      "targetSize": 1,
+      "element": {
+        "type": "node",
+        "lhId": "page-0-H1",
+        "path": "1,HTML,1,BODY,2,MAIN,0,DIV,1,DIV,1,HEADER,0,H1",
+        "selector": "div.internal-page > div.GjB_xa_content > header.GjB_xa_intro > h1",
+        "boundingRect": {
+          "top": 185,
+          "bottom": 263,
+          "left": 33,
+          "right": 1153,
+          "width": 1121,
+          "height": 78
+        },
+        "snippet": "<h1>",
+        "nodeLabel": "Tu proyecto empieza acá."
+      },
+      "settings": {
+        "output": [
+          "html",
+          "json"
+        ],
+        "maxWaitForFcp": 30000,
+        "maxWaitForLoad": 30000,
+        "pauseAfterFcpMs": 1000,
+        "pauseAfterLoadMs": 1000,
+        "networkQuietThresholdMs": 1000,
+        "cpuQuietThresholdMs": 1000,
+        "formFactor": "desktop",
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "requestLatencyMs": 0,
+          "downloadThroughputKbps": 0,
+          "uploadThroughputKbps": 0,
+          "cpuSlowdownMultiplier": 1
+        },
+        "throttlingMethod": "simulate",
+        "screenEmulation": {
+          "mobile": false,
+          "width": 1440,
+          "height": 900,
+          "deviceScaleFactor": 1,
+          "disabled": false
+        },
+        "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+        "auditMode": false,
+        "gatherMode": false,
+        "clearStorageTypes": [
+          "file_systems",
+          "shader_cache",
+          "service_workers",
+          "cache_storage"
+        ],
+        "disableStorageReset": true,
+        "debugNavigation": false,
+        "channel": "node",
+        "usePassiveGathering": false,
+        "disableFullPageScreenshot": false,
+        "skipAboutBlank": false,
+        "blankPage": "about:blank",
+        "ignoreStatusCode": false,
+        "locale": "en-US",
+        "blockedUrlPatterns": null,
+        "additionalTraceCategories": null,
+        "extraHeaders": null,
+        "precomputedLanternData": null,
+        "onlyAudits": null,
+        "onlyCategories": [
+          "performance",
+          "accessibility",
+          "best-practices",
+          "seo"
+        ],
+        "skipAudits": null
+      },
+      "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "lighthouse": "13.9.1",
+      "warnings": [],
+      "report": "lighthouse/consulta-2-desktop-1.html"
+    },
+    {
+      "name": "remeras",
+      "route": "/productos/indumentaria/remeras-personalizadas",
+      "count": 0,
+      "mode": "desktop",
+      "iteration": 1,
+      "lcpMs": 580.585,
+      "cls": 0,
+      "fcpMs": 261.39,
+      "tbtMs": 6.999999999999943,
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "targetSize": 1,
+      "element": {
+        "type": "node",
+        "lhId": "page-1-IMG",
+        "path": "1,HTML,1,BODY,2,MAIN,0,DIV,1,DIV,2,DIV,0,DIV,0,DIV,0,DIV,0,SECTION,0,DIV,0,IMG",
+        "selector": "div.MxenAG_gallery > section.min-w-0 > div#product-main-image > img.object-contain",
+        "boundingRect": {
+          "top": 345,
+          "bottom": 630,
+          "left": 105,
+          "right": 641,
+          "width": 536,
+          "height": 285
+        },
+        "snippet": "<img alt=\"Remeras con estampados corporativos\" loading=\"lazy\" decoding=\"async\" data-nimg=\"fill\" class=\"object-contain\" style=\"position: absolute; height: 100%; width: 100%; inset: 0px;\" src=\"http://127.0.0.1:3111/Chiks-web/_next/static/media/indumentaria-corporativ…\">",
+        "nodeLabel": "Remeras con estampados corporativos"
+      },
+      "settings": {
+        "output": [
+          "html",
+          "json"
+        ],
+        "maxWaitForFcp": 30000,
+        "maxWaitForLoad": 30000,
+        "pauseAfterFcpMs": 1000,
+        "pauseAfterLoadMs": 1000,
+        "networkQuietThresholdMs": 1000,
+        "cpuQuietThresholdMs": 1000,
+        "formFactor": "desktop",
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "requestLatencyMs": 0,
+          "downloadThroughputKbps": 0,
+          "uploadThroughputKbps": 0,
+          "cpuSlowdownMultiplier": 1
+        },
+        "throttlingMethod": "simulate",
+        "screenEmulation": {
+          "mobile": false,
+          "width": 1440,
+          "height": 900,
+          "deviceScaleFactor": 1,
+          "disabled": false
+        },
+        "emulatedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
+        "auditMode": false,
+        "gatherMode": false,
+        "clearStorageTypes": [
+          "file_systems",
+          "shader_cache",
+          "service_workers",
+          "cache_storage"
+        ],
+        "disableStorageReset": false,
+        "debugNavigation": false,
+        "channel": "node",
+        "usePassiveGathering": false,
+        "disableFullPageScreenshot": false,
+        "skipAboutBlank": false,
+        "blankPage": "about:blank",
+        "ignoreStatusCode": false,
+        "locale": "en-US",
+        "blockedUrlPatterns": null,
+        "additionalTraceCategories": null,
+        "extraHeaders": null,
+        "precomputedLanternData": null,
+        "onlyAudits": null,
+        "onlyCategories": [
+          "performance",
+          "accessibility",
+          "best-practices",
+          "seo"
+        ],
+        "skipAudits": null
+      },
+      "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "lighthouse": "13.9.1",
+      "warnings": [],
+      "report": "lighthouse/remeras-desktop-1.html"
+    },
+    {
+      "name": "inicio",
+      "route": "/",
+      "count": 0,
+      "mode": "mobile",
+      "iteration": 2,
+      "lcpMs": 2638.486,
+      "cls": 0,
+      "fcpMs": 913.4860000000001,
+      "tbtMs": 105,
+      "scores": {
+        "performance": 96,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "targetSize": 1,
+      "element": {
+        "type": "node",
+        "lhId": "page-6-IMG",
+        "path": "1,HTML,1,BODY,2,MAIN,0,DIV,1,DIV,0,SECTION,1,DIV,0,DIV,0,DIV,0,DIV,0,IMG",
+        "selector": "div#hero-fotografias > div.KCFGdW_layer > div.KCFGdW_field > img.KCFGdW_image",
+        "boundingRect": {
+          "top": 436,
+          "bottom": 673,
+          "left": 17,
+          "right": 373,
+          "width": 356,
+          "height": 237
+        },
+        "snippet": "<img alt=\"Remeras con estampados personalizados\" draggable=\"false\" decoding=\"async\" data-nimg=\"fill\" class=\"KCFGdW_image\" style=\"position: absolute; height: 100%; width: 100%; inset: 0px;\" src=\"http://127.0.0.1:3111/Chiks-web/_next/static/media/indumentaria-corporativ…\">",
+        "nodeLabel": "Remeras con estampados personalizados"
+      },
+      "settings": {
+        "output": [
+          "html",
+          "json"
+        ],
+        "maxWaitForFcp": 30000,
+        "maxWaitForLoad": 30000,
+        "pauseAfterFcpMs": 1000,
+        "pauseAfterLoadMs": 1000,
+        "networkQuietThresholdMs": 1000,
+        "cpuQuietThresholdMs": 1000,
+        "formFactor": "mobile",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "throttlingMethod": "simulate",
+        "screenEmulation": {
+          "mobile": true,
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        },
+        "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+        "auditMode": false,
+        "gatherMode": false,
+        "clearStorageTypes": [
+          "file_systems",
+          "shader_cache",
+          "service_workers",
+          "cache_storage"
+        ],
+        "disableStorageReset": false,
+        "debugNavigation": false,
+        "channel": "node",
+        "usePassiveGathering": false,
+        "disableFullPageScreenshot": false,
+        "skipAboutBlank": false,
+        "blankPage": "about:blank",
+        "ignoreStatusCode": false,
+        "locale": "en-US",
+        "blockedUrlPatterns": null,
+        "additionalTraceCategories": null,
+        "extraHeaders": null,
+        "precomputedLanternData": null,
+        "onlyAudits": null,
+        "onlyCategories": [
+          "performance",
+          "accessibility",
+          "best-practices",
+          "seo"
+        ],
+        "skipAudits": null
+      },
+      "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "lighthouse": "13.9.1",
+      "warnings": [],
+      "report": "lighthouse/inicio-mobile-2.html"
+    },
+    {
+      "name": "inicio",
+      "route": "/",
+      "count": 0,
+      "mode": "mobile",
+      "iteration": 3,
+      "lcpMs": 3241.6400000000003,
+      "cls": 0,
+      "fcpMs": 916.6400000000001,
+      "tbtMs": 178.49999999999977,
+      "scores": {
+        "performance": 90,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "targetSize": 1,
+      "element": {
+        "type": "node",
+        "lhId": "page-6-IMG",
+        "path": "1,HTML,1,BODY,2,MAIN,0,DIV,1,DIV,0,SECTION,1,DIV,0,DIV,0,DIV,0,DIV,0,IMG",
+        "selector": "div#hero-fotografias > div.KCFGdW_layer > div.KCFGdW_field > img.KCFGdW_image",
+        "boundingRect": {
+          "top": 436,
+          "bottom": 673,
+          "left": 17,
+          "right": 373,
+          "width": 356,
+          "height": 237
+        },
+        "snippet": "<img alt=\"Remeras con estampados personalizados\" draggable=\"false\" decoding=\"async\" data-nimg=\"fill\" class=\"KCFGdW_image\" style=\"position: absolute; height: 100%; width: 100%; inset: 0px;\" src=\"http://127.0.0.1:3111/Chiks-web/_next/static/media/indumentaria-corporativ…\">",
+        "nodeLabel": "Remeras con estampados personalizados"
+      },
+      "settings": {
+        "output": [
+          "html",
+          "json"
+        ],
+        "maxWaitForFcp": 30000,
+        "maxWaitForLoad": 30000,
+        "pauseAfterFcpMs": 1000,
+        "pauseAfterLoadMs": 1000,
+        "networkQuietThresholdMs": 1000,
+        "cpuQuietThresholdMs": 1000,
+        "formFactor": "mobile",
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "throttlingMethod": "simulate",
+        "screenEmulation": {
+          "mobile": true,
+          "width": 390,
+          "height": 844,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        },
+        "emulatedUserAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36",
+        "auditMode": false,
+        "gatherMode": false,
+        "clearStorageTypes": [
+          "file_systems",
+          "shader_cache",
+          "service_workers",
+          "cache_storage"
+        ],
+        "disableStorageReset": false,
+        "debugNavigation": false,
+        "channel": "node",
+        "usePassiveGathering": false,
+        "disableFullPageScreenshot": false,
+        "skipAboutBlank": false,
+        "blankPage": "about:blank",
+        "ignoreStatusCode": false,
+        "locale": "en-US",
+        "blockedUrlPatterns": null,
+        "additionalTraceCategories": null,
+        "extraHeaders": null,
+        "precomputedLanternData": null,
+        "onlyAudits": null,
+        "onlyCategories": [
+          "performance",
+          "accessibility",
+          "best-practices",
+          "seo"
+        ],
+        "skipAudits": null
+      },
+      "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "lighthouse": "13.9.1",
+      "warnings": [],
+      "report": "lighthouse/inicio-mobile-3.html"
+    }
+  ]
+}

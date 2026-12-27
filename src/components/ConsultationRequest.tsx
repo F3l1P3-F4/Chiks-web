@@ -4,134 +4,116 @@ import { useRef, useState } from 'react';
 import type { MouseEvent } from 'react';
 import Button from './Button';
 import ConsultationCustomerDetails from './ConsultationCustomerDetails';
+import ConsultationDesignAttachment from './ConsultationDesignAttachment';
+import ConsultationDemonstrationRequest from './ConsultationDemonstrationRequest';
 import { useConsultation } from './ConsultationProvider';
 import { validateCustomerDetails } from '@/lib/customerDetails';
 import { useConsultationCustomerDraft } from './ConsultationCustomerDraft';
 import { buildConsultationMessage, validateConsultationProducts } from '@/lib/consultationMessage';
 import { buildWhatsAppAction, whatsAppNumber } from '@/lib/whatsapp';
 
-const conflictHelp = 'Resolvé primero los conflictos de sincronización indicados arriba.';
-const draftHelp = 'Guardá los cambios de productos o resolvé sus borradores antes de revisar la solicitud.';
-const externalLinkStyle = 'inline-flex items-center justify-center px-6 py-4 text-xs font-bold uppercase tracking-widest max-w-full text-center';
+export default function ConsultationRequest({ hasProductDrafts, attachmentTarget = null }: { hasProductDrafts: boolean; attachmentTarget?: HTMLElement | null }) {
+  const { demoCatalog } = useConsultation();
+  return demoCatalog ? <ConsultationDemonstrationRequest hasProductDrafts={hasProductDrafts} /> : <DirectConsultationRequest hasProductDrafts={hasProductDrafts} attachmentTarget={attachmentTarget} />;
+}
 
-export default function ConsultationRequest({ hasProductDrafts }: { hasProductDrafts: boolean }) {
-  const { items, ready, conflicts, readCurrent, storageIssue, demoCatalog } = useConsultation();
-  // Se conserva al ir a una ficha y volver; nunca se pasa al store persistente.
+function DirectConsultationRequest({ hasProductDrafts, attachmentTarget }: { hasProductDrafts: boolean; attachmentTarget: HTMLElement | null }) {
+  const { items, ready, conflicts, readCurrent, storageIssue } = useConsultation();
   const { customer, setCustomer } = useConsultationCustomerDraft();
-  const [reviewedMessage, setReviewedMessage] = useState<string | null>(null);
+  const [actionsTarget, setActionsTarget] = useState<HTMLDivElement | null>(null);
   const [authorizedMessage, setAuthorizedMessage] = useState<string | null>(null);
   const [notice, setNotice] = useState<{ text: string; message: string | null; error: boolean } | null>(null);
   const [copying, setCopying] = useState(false);
-  const previewTitle = useRef<HTMLHeadingElement>(null);
-  const previewText = useRef<HTMLTextAreaElement>(null);
-  const blockingReason = storageIssue ?? (conflicts.length ? conflictHelp : hasProductDrafts ? draftHelp : validateConsultationProducts(items, demoCatalog));
+  const [copyFallback, setCopyFallback] = useState(false);
+  const fallbackText = useRef<HTMLTextAreaElement>(null);
+  const blockingReason = storageIssue ?? (conflicts.length ? 'Resolvé los conflictos de sincronización antes de continuar.' : hasProductDrafts ? 'Guardá los cambios pendientes de los productos antes de continuar.' : validateConsultationProducts(items));
   const validCustomer = Object.keys(validateCustomerDetails(customer)).length === 0;
-  const currentMessage = ready && !blockingReason && validCustomer ? buildConsultationMessage(items, customer, demoCatalog) : null;
-  const previewCurrent = reviewedMessage !== null && reviewedMessage === currentMessage;
-  const authorized = previewCurrent && authorizedMessage === reviewedMessage;
-  const action = !demoCatalog && whatsAppNumber && previewCurrent ? buildWhatsAppAction(whatsAppNumber, reviewedMessage!) : null;
-
-  function latestMessage(): string | null {
-    const current = readCurrent();
-    const reason = current.storageIssue ?? (current.conflicts.length ? conflictHelp : hasProductDrafts ? draftHelp : validateConsultationProducts(current.items, demoCatalog));
-    if (reason || !validCustomer) {
-      setNotice({ text: reason ?? 'Revisá los datos de contacto antes de continuar.', message: null, error: true });
-      return null;
-    }
-    return buildConsultationMessage(current.items, customer, demoCatalog);
-  }
-
-  function review() {
-    const message = latestMessage();
-    if (message === null) return;
-    setReviewedMessage(message);
-    setAuthorizedMessage(null);
-    setNotice(null);
-    requestAnimationFrame(() => previewTitle.current?.focus());
-  }
+  const currentMessage = ready && !blockingReason && validCustomer ? buildConsultationMessage(items, customer) : null;
+  const authorized = currentMessage !== null && authorizedMessage === currentMessage;
+  const action = whatsAppNumber && currentMessage ? buildWhatsAppAction(whatsAppNumber, currentMessage) : null;
+  const visible = ready && items.length > 0;
 
   function checkedMessage(): string | null {
-    const message = latestMessage();
-    if (message === null) return null;
-    if (message !== reviewedMessage) {
-      setNotice({ text: 'La consulta cambió. Volvé a revisar el resumen antes de copiarlo o abrir WhatsApp.', message: null, error: true });
+    const current = readCurrent();
+    const reason = current.storageIssue ?? (current.conflicts.length ? 'Resolvé los conflictos de sincronización antes de continuar.' : hasProductDrafts ? 'Guardá los cambios pendientes de los productos antes de continuar.' : validateConsultationProducts(current.items));
+    if (reason || Object.keys(validateCustomerDetails(customer)).length) {
+      setNotice({ text: reason ?? 'Completá los campos obligatorios y corregí los datos marcados.', message: null, error: true });
       return null;
     }
-    return message;
-  }
-
-  async function copy() {
-    const message = checkedMessage();
-    if (message === null || demoCatalog) return;
-    setCopying(true);
-    try {
-      if (!navigator.clipboard?.writeText) throw new Error('Portapapeles no disponible.');
-      await navigator.clipboard.writeText(message);
-      setNotice({ text: 'Resumen copiado. Podés pegarlo y enviarlo manualmente en WhatsApp.', message, error: false });
-    } catch {
-      setNotice({ text: 'El navegador no permitió copiar. Seleccioná el texto completo del resumen y copialo manualmente.', message, error: true });
-      previewText.current?.focus();
-      previewText.current?.select();
-    } finally {
-      setCopying(false);
+    const latest = buildConsultationMessage(current.items, customer);
+    if (latest !== currentMessage) {
+      setNotice({ text: 'Los productos cambiaron en otra pestaña. Verificá los cambios y aceptá continuar con la consulta actualizada.', message: null, error: true });
+      return null;
     }
+    return latest;
   }
 
   function beforeOpen(event: MouseEvent<HTMLAnchorElement>) {
-    if (demoCatalog || checkedMessage() === null || !authorized || !whatsAppNumber) event.preventDefault();
+    if (checkedMessage() === null || !authorized || !whatsAppNumber) event.preventDefault();
   }
 
-  const visible = ready && items.length > 0;
-  const activeNotice = notice && (notice.message === null || notice.message === currentMessage) ? notice : null;
+  function submitValidated() {
+    if (checkedMessage() === null) return;
+    if (!authorized) {
+      setNotice({ text: 'Aceptá compartir los datos de tu consulta para abrir WhatsApp.', message: currentMessage, error: true });
+      document.getElementById('consulta-whatsapp-consent')?.focus();
+      return;
+    }
+    actionsTarget?.querySelector<HTMLAnchorElement>('a[data-consultation-open]')?.click();
+  }
 
-  return (
-    <>
-      <ConsultationCustomerDetails visible={visible} values={customer} onChange={setCustomer} onReview={review} demonstration={!!demoCatalog} />
-      {visible && <>
-        {blockingReason && <p role="alert" className="mb-5 text-sm font-semibold">{blockingReason}</p>}
-        {demoCatalog ? <p role="note" className="mb-5 text-sm">Prueba aislada. El resumen es ilustrativo; no se permite copiarlo ni abrir WhatsApp desde esta demostración.</p> : !whatsAppNumber && <p role="status" className="mb-5 text-sm">El canal de WhatsApp está pendiente de configuración. Podés revisar y copiar el resumen completo.</p>}
-        {activeNotice && <p role={activeNotice.error ? 'alert' : 'status'} className="mb-5 text-sm font-semibold">{activeNotice.text}</p>}
-        {reviewedMessage !== null && <section aria-labelledby="resumen-solicitud-title" className="internal-surface border border-divider p-6 mb-8 space-y-5">
-          <h2 id="resumen-solicitud-title" tabIndex={-1} ref={previewTitle} className="text-xl focus-visible:outline-2 focus-visible:outline-offset-2">Revisá tu solicitud</h2>
-          {!previewCurrent ? <p role="alert">La consulta cambió. Revisá los datos y pulsá «Revisar solicitud» para actualizar el resumen.</p> : <>
-            <div>
-              <label htmlFor="resumen-solicitud-texto" className="block text-sm font-bold mb-2">Mensaje completo del presupuesto</label>
-              <textarea id="resumen-solicitud-texto" ref={previewText} value={reviewedMessage} readOnly rows={12}
-                className="w-full min-w-0 rounded-lg border border-divider bg-white p-3 text-sm text-[#07134b] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#005bea]" />
-            </div>
-            <div className="flex flex-wrap gap-3">
-              {!demoCatalog && <Button showArrow={false} className="max-w-full text-center" disabled={copying} onClick={copy}>{copying ? 'Copiando…' : 'Copiar resumen completo'}</Button>}
-              <Button showArrow={false} className="max-w-full text-center" onClick={() => {
-                setReviewedMessage(null);
-                setAuthorizedMessage(null);
-                setNotice(null);
-                document.getElementById('cliente-fullName')?.focus();
-              }}>Volver a editar</Button>
-            </div>
-            {action && <>
-              <p id="whatsapp-privacy" className="text-sm">
-                {action.prefilled
-                  ? 'Al abrir WhatsApp con el mensaje precargado, tus datos se compartirán mediante una URL externa que puede quedar en el historial o en registros de navegación. También podés copiar el resumen y abrir el chat sin texto.'
-                  : 'El resumen es extenso. Copialo completo y abrí el chat sin texto precargado; luego pegalo y envialo manualmente. Tus datos no se incluirán en la URL del chat.'}
-              </p>
-              <label className="flex items-start gap-3 text-sm">
-                <input type="checkbox" checked={authorized} onChange={(event) => setAuthorizedMessage(event.target.checked ? reviewedMessage : null)} aria-describedby="whatsapp-privacy whatsapp-confirmation"
-                  className="mt-1 h-5 w-5 shrink-0 accent-[#a90062] focus-visible:outline-2 focus-visible:outline-offset-2" />
-                <span>Entiendo cómo se compartirán mis datos y quiero continuar a WhatsApp.</span>
-              </label>
-              <div className="flex flex-wrap items-center gap-4">
-                {authorized ? <>
-                  <a href={action.url} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer" onClick={beforeOpen} aria-describedby="whatsapp-confirmation" data-button-variant="solid" className={externalLinkStyle}>
-                    {action.prefilled ? 'Enviar consulta por WhatsApp' : 'Abrir chat de WhatsApp sin texto'}
-                  </a>
-                  {action.prefilled && <a href={action.chatUrl} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer" onClick={beforeOpen} className="py-2 text-sm font-bold underline underline-offset-4">Abrir chat sin texto precargado</a>}
-                </> : <Button disabled variant="solid" className="max-w-full text-center" aria-describedby="whatsapp-privacy" showArrow={false}>Enviar consulta por WhatsApp</Button>}
-              </div>
-              <p id="whatsapp-confirmation" className="text-sm">Revisá el mensaje en WhatsApp y presioná Enviar para completar tu consulta. Los productos seguirán en Mi consulta.</p>
-            </>}
-          </>}
-        </section>}
+  async function copyMessage() {
+    const message = checkedMessage();
+    if (message === null) return;
+    setCopying(true);
+    try {
+      if (!navigator.clipboard?.writeText) throw Error('Portapapeles no disponible.');
+      await navigator.clipboard.writeText(message);
+      setNotice({ text: 'Mensaje copiado. Pegalo en WhatsApp; si después necesitás pegar la imagen, volvé a copiarla.', message, error: false });
+    } catch {
+      setCopyFallback(true);
+      setNotice({ text: 'No se pudo copiar. Seleccioná y copiá el mensaje completo de abajo.', message, error: true });
+      requestAnimationFrame(() => { fallbackText.current?.focus(); fallbackText.current?.select(); });
+    } finally { setCopying(false); }
+  }
+
+  const activeNotice = notice && (notice.message === null || notice.message === currentMessage) ? notice : null;
+  return <div data-consultation-request>
+    {visible && <ConsultationDesignAttachment message={currentMessage} authorized={authorized} action={action}
+      checkMessage={checkedMessage} beforeOpen={beforeOpen} actionsTarget={actionsTarget} uploadTarget={attachmentTarget}
+      privacy={<>
+        <p id="whatsapp-privacy" className="text-sm">{action?.prefilled === false ? 'El chat se abre sin texto. Copiá el mensaje completo y pegalo allí.' : 'Al abrir WhatsApp, tus datos se comparten mediante un enlace externo.'}</p>
+        <label className="flex items-start gap-3 text-sm">
+          <input id="consulta-whatsapp-consent" type="checkbox" disabled={!currentMessage} checked={authorized}
+            onChange={event => { setAuthorizedMessage(event.target.checked ? currentMessage : null); setNotice(null); }}
+            aria-describedby="whatsapp-privacy" className="mt-1 h-5 w-5 shrink-0 accent-[#a90062]" />
+          <span>Entiendo cómo se compartirán mis datos y quiero continuar a WhatsApp.</span>
+        </label>
+        {blockingReason && <p role="alert" className="text-sm font-semibold">{blockingReason}</p>}
+        {!whatsAppNumber && <p role="status" className="text-sm">El canal de WhatsApp no está disponible. Podés copiar el mensaje.</p>}
+        {activeNotice && <p role={activeNotice.error ? 'alert' : 'status'} className="text-sm font-semibold">{activeNotice.text}</p>}
       </>}
-    </>
-  );
+      additionalActions={<>
+        <details data-send-alternatives open={copyFallback || action?.prefilled === false}>
+          <summary>Otras opciones de envío</summary>
+          <div className="flex flex-wrap items-center gap-3">
+            <Button showArrow={false} disabled={!currentMessage || copying} onClick={copyMessage}>{copying ? 'Copiando…' : 'Copiar resumen completo'}</Button>
+            {action && authorized ? <a href={action.url} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer" onClick={beforeOpen}>Enviar consulta por WhatsApp</a>
+              : <button type="submit">Enviar consulta por WhatsApp</button>}
+          </div>
+        </details>
+        {(copyFallback || action?.prefilled === false) && currentMessage && <div>
+          <label htmlFor="consulta-message-fallback">Mensaje completo para copiar</label>
+          <textarea id="consulta-message-fallback" ref={fallbackText} readOnly value={currentMessage} rows={8} className="w-full min-w-0 rounded-lg border bg-white p-3 text-sm text-[#07134b]" />
+        </div>}
+      </>} />}
+    <div data-consultation-details>
+      <ConsultationCustomerDetails visible={visible} values={customer} onChange={setCustomer} onSend={submitValidated}
+        heading="Completá tus datos" description="Usaremos esta información para identificar tu consulta"
+        headerIcon={<span data-query-icon aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round"><circle cx="12" cy="8" r="4" /><path d="M4 21v-2a8 8 0 0 1 16 0v2" /></svg></span>}>
+        <div ref={setActionsTarget} data-send-slot />
+      </ConsultationCustomerDetails>
+      {visible && <p data-consultation-terms>Esta solicitud permite consultar un presupuesto; no confirma una compra.</p>}
+    </div>
+  </div>;
 }

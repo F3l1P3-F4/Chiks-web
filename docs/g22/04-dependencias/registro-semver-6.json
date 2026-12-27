@@ -1,0 +1,26 @@
+{
+  "version": "6.3.2",
+  "dist": {
+    "shasum": "f50413fbe5a686c6379385b2e8789b61c124a3c7",
+    "tarball": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+    "fileCount": 6,
+    "integrity": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg5NNWjyHh/5DboFFqbdbvYNIvZouQpxXyeMPoTOh0vdPYKlf0ZswdQ==",
+    "signatures": [
+      {
+        "sig": "MEYCIQDdQoEQFyvUVihTCMmdA+SKm7qubkj2umXRSwaGA6zAOwIhAN911p30pVNcHUSNylLU2067IJRAYoODfd7J4w2NHnlT",
+        "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+      },
+      {
+        "sig": "MEQCIBXmjbabk5uDGRw1rysDTd+GEwRuNsa9h94S4VRC9CURAiA0Kd4Yf99MUJOF99poreflyo8lAAu7W9tY9wNyWKxjNQ==",
+        "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+      }
+    ],
+    "attestations": {
+      "url": "https://registry.npmjs.org/-/npm/v1/attestations/semver@6.3.2",
+      "provenance": {
+        "predicateType": "https://slsa.dev/provenance/v1"
+      }
+    },
+    "unpackedSize": 74173
+  }
+}

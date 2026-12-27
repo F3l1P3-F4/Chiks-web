@@ -1,0 +1,765 @@
+{
+  "browser": {
+    "views": 79,
+    "widths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "overflow": [],
+    "console": [],
+    "exceptions": [],
+    "httpErrors": [],
+    "tests": [
+      {
+        "name": "Categoría directa indumentaria",
+        "passed": true,
+        "count": 3,
+        "links": [
+          {
+            "href": "/productos/indumentaria/remeras-personalizadas",
+            "text": "Remeras Personalizadas"
+          },
+          {
+            "href": "/productos/ficha/camperas",
+            "text": "Camperas"
+          },
+          {
+            "href": "/productos/ficha/conjuntos-deportivos",
+            "text": "Conjuntos Deportivos"
+          }
+        ]
+      },
+      {
+        "name": "Categoría directa merchandising",
+        "passed": true,
+        "count": 11,
+        "links": [
+          {
+            "href": "/productos/ficha/gorras",
+            "text": "Gorras"
+          },
+          {
+            "href": "/productos/ficha/tazas",
+            "text": "Tazas"
+          },
+          {
+            "href": "/productos/ficha/buzos-y-hoodies",
+            "text": "Buzos y Hoodies"
+          },
+          {
+            "href": "/productos/ficha/llaveros",
+            "text": "Llaveros"
+          },
+          {
+            "href": "/productos/ficha/neceseres",
+            "text": "Neceseres"
+          },
+          {
+            "href": "/productos/ficha/banderas",
+            "text": "BanderasGeneral"
+          },
+          {
+            "href": "/productos/ficha/regalos-empresariales",
+            "text": "Regalos Empresariales"
+          },
+          {
+            "href": "/productos/ficha/botineros",
+            "text": "Botineros"
+          },
+          {
+            "href": "/productos/ficha/mochilas",
+            "text": "Mochilas"
+          },
+          {
+            "href": "/productos/ficha/toallones",
+            "text": "Toallones"
+          },
+          {
+            "href": "/productos/ficha/banderas-deportivas",
+            "text": "BanderasPara clubes"
+          }
+        ]
+      },
+      {
+        "name": "Categoría directa grafica",
+        "passed": true,
+        "count": 9,
+        "links": [
+          {
+            "href": "/productos/ficha/lonas",
+            "text": "Lonas"
+          },
+          {
+            "href": "/productos/ficha/banners",
+            "text": "Banners"
+          },
+          {
+            "href": "/productos/ficha/vinilos",
+            "text": "Vinilos"
+          },
+          {
+            "href": "/productos/ficha/microperforados",
+            "text": "Microperforados"
+          },
+          {
+            "href": "/productos/ficha/backlite",
+            "text": "Backlite"
+          },
+          {
+            "href": "/productos/ficha/marquesinas",
+            "text": "Marquesinas"
+          },
+          {
+            "href": "/productos/ficha/vidrieras",
+            "text": "Vidrieras"
+          },
+          {
+            "href": "/productos/ficha/ploteo-vehicular",
+            "text": "Ploteo Vehicular"
+          },
+          {
+            "href": "/productos/ficha/stands-y-carteleria",
+            "text": "Stands y Cartelería"
+          }
+        ]
+      },
+      {
+        "name": "Acceso a las 23 fichas desde catálogo",
+        "passed": true,
+        "missing": [],
+        "distinct": 23
+      },
+      {
+        "name": "Escape menú móvil",
+        "passed": true
+      },
+      {
+        "name": "Indicador cierra menú móvil",
+        "passed": true
+      },
+      {
+        "name": "Carrusel clubes-y-equipos 320",
+        "passed": true,
+        "products": [
+          "conjuntos-deportivos",
+          "remeras-personalizadas",
+          "botineros",
+          "banderas-deportivas",
+          "mochilas",
+          "toallones",
+          "gorras",
+          "camperas",
+          "banderas"
+        ],
+        "pages": 9,
+        "perPage": 1,
+        "current": 1
+      },
+      {
+        "name": "Carrusel comercios 320",
+        "passed": true,
+        "products": [
+          "vinilos",
+          "marquesinas",
+          "vidrieras",
+          "ploteo-vehicular",
+          "microperforados",
+          "backlite"
+        ],
+        "pages": 6,
+        "perPage": 1,
+        "current": 1
+      },
+      {
+        "name": "Carrusel eventos 320",
+        "passed": true,
+        "products": [
+          "banners",
+          "stands-y-carteleria",
+          "tazas",
+          "gorras",
+          "remeras-personalizadas",
+          "buzos-y-hoodies",
+          "llaveros",
+          "lonas"
+        ],
+        "pages": 8,
+        "perPage": 1,
+        "current": 1
+      },
+      {
+        "name": "Carrusel empresas 320",
+        "passed": true,
+        "products": [
+          "remeras-personalizadas",
+          "regalos-empresariales",
+          "buzos-y-hoodies",
+          "tazas",
+          "camperas",
+          "llaveros",
+          "neceseres",
+          "ploteo-vehicular",
+          "vinilos"
+        ],
+        "pages": 9,
+        "perPage": 1,
+        "current": 1
+      },
+      {
+        "name": "Carrusel obras 320",
+        "passed": true,
+        "products": [
+          "lonas",
+          "banners",
+          "stands-y-carteleria",
+          "vinilos"
+        ],
+        "pages": 4,
+        "perPage": 1,
+        "current": 1
+      },
+      {
+        "name": "Carrusel clubes-y-equipos 390",
+        "passed": true,
+        "products": [
+          "conjuntos-deportivos",
+          "remeras-personalizadas",
+          "botineros",
+          "banderas-deportivas",
+          "mochilas",
+          "toallones",
+          "gorras",
+          "camperas",
+          "banderas"
+        ],
+        "pages": 9,
+        "perPage": 1,
+        "current": 1
+      },
+      {
+        "name": "Carrusel comercios 390",
+        "passed": true,
+        "products": [
+          "vinilos",
+          "marquesinas",
+          "vidrieras",
+          "ploteo-vehicular",
+          "microperforados",
+          "backlite"
+        ],
+        "pages": 6,
+        "perPage": 1,
+        "current": 1
+      },
+      {
+        "name": "Carrusel eventos 390",
+        "passed": true,
+        "products": [
+          "banners",
+          "stands-y-carteleria",
+          "tazas",
+          "gorras",
+          "remeras-personalizadas",
+          "buzos-y-hoodies",
+          "llaveros",
+          "lonas"
+        ],
+        "pages": 8,
+        "perPage": 1,
+        "current": 1
+      },
+      {
+        "name": "Carrusel empresas 390",
+        "passed": true,
+        "products": [
+          "remeras-personalizadas",
+          "regalos-empresariales",
+          "buzos-y-hoodies",
+          "tazas",
+          "camperas",
+          "llaveros",
+          "neceseres",
+          "ploteo-vehicular",
+          "vinilos"
+        ],
+        "pages": 9,
+        "perPage": 1,
+        "current": 1
+      },
+      {
+        "name": "Carrusel obras 390",
+        "passed": true,
+        "products": [
+          "lonas",
+          "banners",
+          "stands-y-carteleria",
+          "vinilos"
+        ],
+        "pages": 4,
+        "perPage": 1,
+        "current": 1
+      },
+      {
+        "name": "Carrusel clubes-y-equipos 768",
+        "passed": true,
+        "products": [
+          "conjuntos-deportivos",
+          "remeras-personalizadas",
+          "botineros",
+          "banderas-deportivas",
+          "mochilas",
+          "toallones",
+          "gorras",
+          "camperas",
+          "banderas"
+        ],
+        "pages": 5,
+        "perPage": 2,
+        "current": 1
+      },
+      {
+        "name": "Carrusel comercios 768",
+        "passed": true,
+        "products": [
+          "vinilos",
+          "marquesinas",
+          "vidrieras",
+          "ploteo-vehicular",
+          "microperforados",
+          "backlite"
+        ],
+        "pages": 3,
+        "perPage": 2,
+        "current": 1
+      },
+      {
+        "name": "Carrusel eventos 768",
+        "passed": true,
+        "products": [
+          "banners",
+          "stands-y-carteleria",
+          "tazas",
+          "gorras",
+          "remeras-personalizadas",
+          "buzos-y-hoodies",
+          "llaveros",
+          "lonas"
+        ],
+        "pages": 4,
+        "perPage": 2,
+        "current": 1
+      },
+      {
+        "name": "Carrusel empresas 768",
+        "passed": true,
+        "products": [
+          "remeras-personalizadas",
+          "regalos-empresariales",
+          "buzos-y-hoodies",
+          "tazas",
+          "camperas",
+          "llaveros",
+          "neceseres",
+          "ploteo-vehicular",
+          "vinilos"
+        ],
+        "pages": 5,
+        "perPage": 2,
+        "current": 1
+      },
+      {
+        "name": "Carrusel obras 768",
+        "passed": true,
+        "products": [
+          "lonas",
+          "banners",
+          "stands-y-carteleria",
+          "vinilos"
+        ],
+        "pages": 2,
+        "perPage": 2,
+        "current": 1
+      },
+      {
+        "name": "Carrusel clubes-y-equipos 1440",
+        "passed": true,
+        "products": [
+          "conjuntos-deportivos",
+          "remeras-personalizadas",
+          "botineros",
+          "banderas-deportivas",
+          "mochilas",
+          "toallones",
+          "gorras",
+          "camperas",
+          "banderas"
+        ],
+        "pages": 3,
+        "perPage": 3,
+        "current": 1
+      },
+      {
+        "name": "Carrusel comercios 1440",
+        "passed": true,
+        "products": [
+          "vinilos",
+          "marquesinas",
+          "vidrieras",
+          "ploteo-vehicular",
+          "microperforados",
+          "backlite"
+        ],
+        "pages": 2,
+        "perPage": 3,
+        "current": 1
+      },
+      {
+        "name": "Carrusel eventos 1440",
+        "passed": true,
+        "products": [
+          "banners",
+          "stands-y-carteleria",
+          "tazas",
+          "gorras",
+          "remeras-personalizadas",
+          "buzos-y-hoodies",
+          "llaveros",
+          "lonas"
+        ],
+        "pages": 3,
+        "perPage": 3,
+        "current": 1
+      },
+      {
+        "name": "Carrusel empresas 1440",
+        "passed": true,
+        "products": [
+          "remeras-personalizadas",
+          "regalos-empresariales",
+          "buzos-y-hoodies",
+          "tazas",
+          "camperas",
+          "llaveros",
+          "neceseres",
+          "ploteo-vehicular",
+          "vinilos"
+        ],
+        "pages": 3,
+        "perPage": 3,
+        "current": 1
+      },
+      {
+        "name": "Carrusel obras 1440",
+        "passed": true,
+        "products": [
+          "lonas",
+          "banners",
+          "stands-y-carteleria",
+          "vinilos"
+        ],
+        "pages": 2,
+        "perPage": 3,
+        "current": 1
+      },
+      {
+        "name": "Deslizamiento táctil sintetizado en carrusel",
+        "passed": false,
+        "before": 0,
+        "after": 0
+      },
+      {
+        "name": "Miniaturas de Remeras",
+        "passed": true,
+        "thumbs": 2
+      },
+      {
+        "name": "FAQ desplegable",
+        "passed": true,
+        "questions": 10
+      },
+      {
+        "name": "Cinco galerías con destino",
+        "passed": true,
+        "galleries": [
+          "/trabajos-realizados/indumentaria-personalizada",
+          "/trabajos-realizados/grafica-comercial",
+          "/trabajos-realizados/produccion-de-eventos",
+          "/trabajos-realizados/merchandising-personalizado",
+          "/trabajos-realizados/grafica-para-obras"
+        ]
+      }
+    ],
+    "syntheticGestureFailureExplained": true
+  },
+  "regressions": {
+    "selector": {
+      "production": true,
+      "views": [
+        {
+          "width": 320,
+          "cases": [
+            {
+              "count": 0,
+              "empty": true
+            },
+            {
+              "count": 1,
+              "panelHeight": 420,
+              "stableWhileSwitching": true,
+              "singleVisible": true,
+              "automaticFallback": true,
+              "overflow": false
+            },
+            {
+              "count": 2,
+              "panelHeight": 420,
+              "stableWhileSwitching": true,
+              "singleVisible": true,
+              "automaticFallback": true,
+              "overflow": false
+            },
+            {
+              "count": 5,
+              "panelHeight": 420,
+              "stableWhileSwitching": true,
+              "singleVisible": true,
+              "automaticFallback": true,
+              "overflow": false
+            },
+            {
+              "count": 10,
+              "panelHeight": 420,
+              "stableWhileSwitching": true,
+              "singleVisible": true,
+              "automaticFallback": true,
+              "overflow": false
+            }
+          ],
+          "draftAndFilePreserved": true,
+          "keyboardExit": true
+        },
+        {
+          "width": 390,
+          "cases": [
+            {
+              "count": 0,
+              "empty": true
+            },
+            {
+              "count": 1,
+              "panelHeight": 420,
+              "stableWhileSwitching": true,
+              "singleVisible": true,
+              "automaticFallback": true,
+              "overflow": false
+            },
+            {
+              "count": 2,
+              "panelHeight": 420,
+              "stableWhileSwitching": true,
+              "singleVisible": true,
+              "automaticFallback": true,
+              "overflow": false
+            },
+            {
+              "count": 5,
+              "panelHeight": 420,
+              "stableWhileSwitching": true,
+              "singleVisible": true,
+              "automaticFallback": true,
+              "overflow": false
+            },
+            {
+              "count": 10,
+              "panelHeight": 420,
+              "stableWhileSwitching": true,
+              "singleVisible": true,
+              "automaticFallback": true,
+              "overflow": false
+            }
+          ],
+          "draftAndFilePreserved": true,
+          "keyboardExit": true
+        },
+        {
+          "width": 768,
+          "cases": [
+            {
+              "count": 0,
+              "empty": true
+            },
+            {
+              "count": 1,
+              "panelHeight": 420,
+              "stableWhileSwitching": true,
+              "singleVisible": true,
+              "automaticFallback": true,
+              "overflow": false
+            },
+            {
+              "count": 2,
+              "panelHeight": 420,
+              "stableWhileSwitching": true,
+              "singleVisible": true,
+              "automaticFallback": true,
+              "overflow": false
+            },
+            {
+              "count": 5,
+              "panelHeight": 420,
+              "stableWhileSwitching": true,
+              "singleVisible": true,
+              "automaticFallback": true,
+              "overflow": false
+            },
+            {
+              "count": 10,
+              "panelHeight": 420,
+              "stableWhileSwitching": true,
+              "singleVisible": true,
+              "automaticFallback": true,
+              "overflow": false
+            }
+          ],
+          "draftAndFilePreserved": true,
+          "keyboardExit": true
+        },
+        {
+          "width": 1440,
+          "cases": [
+            {
+              "count": 0,
+              "empty": true
+            },
+            {
+              "count": 1,
+              "panelHeight": 420,
+              "stableWhileSwitching": true,
+              "singleVisible": true,
+              "automaticFallback": true,
+              "overflow": false
+            },
+            {
+              "count": 2,
+              "panelHeight": 420,
+              "stableWhileSwitching": true,
+              "singleVisible": true,
+              "automaticFallback": true,
+              "overflow": false
+            },
+            {
+              "count": 5,
+              "panelHeight": 420,
+              "stableWhileSwitching": true,
+              "singleVisible": true,
+              "automaticFallback": true,
+              "overflow": false
+            },
+            {
+              "count": 10,
+              "panelHeight": 420,
+              "stableWhileSwitching": true,
+              "singleVisible": true,
+              "automaticFallback": true,
+              "overflow": false
+            }
+          ],
+          "draftAndFilePreserved": true,
+          "keyboardExit": true
+        }
+      ],
+      "console": [],
+      "exceptions": [],
+      "externalRequests": [],
+      "passed": true
+    },
+    "send": {
+      "production": true,
+      "views": [
+        {
+          "width": 320,
+          "mobile": true,
+          "requiredName": true,
+          "liveMessage": true,
+          "optionalEmail": true,
+          "filePreserved": true,
+          "products": 2,
+          "overflow": false,
+          "empty": true
+        },
+        {
+          "width": 390,
+          "mobile": true,
+          "requiredName": true,
+          "liveMessage": true,
+          "optionalEmail": true,
+          "filePreserved": true,
+          "products": 2,
+          "overflow": false,
+          "empty": true
+        },
+        {
+          "width": 768,
+          "mobile": false,
+          "requiredName": true,
+          "liveMessage": true,
+          "optionalEmail": true,
+          "filePreserved": true,
+          "products": 2,
+          "overflow": false,
+          "empty": true
+        },
+        {
+          "width": 1440,
+          "mobile": false,
+          "requiredName": true,
+          "liveMessage": true,
+          "optionalEmail": true,
+          "filePreserved": true,
+          "products": 2,
+          "overflow": false,
+          "empty": true
+        }
+      ],
+      "exceptions": [],
+      "console": [],
+      "externalRequests": [],
+      "passed": true
+    },
+    "remeras": [
+      {
+        "name": "Modelo y material libres mediante Otra preferencia; asesoramiento",
+        "passed": true
+      },
+      {
+        "name": "Talles propios, cantidades positivas y total automático",
+        "passed": true
+      },
+      {
+        "name": "Tarjetas de técnica/color, asesoramiento y frente más espalda",
+        "passed": true
+      },
+      {
+        "name": "V10.1: celular y escritorio, controles por teclado",
+        "passed": true
+      },
+      {
+        "name": "Guardar, recargar y recuperar todas las elecciones en Mi consulta",
+        "passed": true
+      },
+      {
+        "name": "Editar una configuración y cancelar otro borrador sin sobrescribir",
+        "passed": true
+      }
+    ],
+    "lonas": [
+      {
+        "name": "Lonas: medidas, unidad, asesoramiento, recarga y edición desde Mi consulta",
+        "passed": true
+      }
+    ]
+  },
+  "catalogProducts": 23
+}

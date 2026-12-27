@@ -1,0 +1,111 @@
+{
+  "exitCode": 1,
+  "errors": 1,
+  "warnings": 7,
+  "files": [
+    {
+      "file": "docs/a02/preview.mjs",
+      "errors": 1,
+      "warnings": 0,
+      "messages": [
+        {
+          "rule": "@next/next/no-assign-module-variable",
+          "line": 19,
+          "severity": 2,
+          "message": "Do not assign to the variable `module`. See: https://nextjs.org/docs/messages/no-assign-module-variable"
+        }
+      ]
+    },
+    {
+      "file": "docs/g21/herramientas/soporte-exportado.mjs",
+      "errors": 0,
+      "warnings": 1,
+      "messages": [
+        {
+          "rule": "@typescript-eslint/no-unused-vars",
+          "line": 6,
+          "severity": 1,
+          "message": "'http' is defined but never used."
+        }
+      ]
+    },
+    {
+      "file": "docs/g22/01-mi-consulta/herramientas/soporte-exportado.mjs",
+      "errors": 0,
+      "warnings": 1,
+      "messages": [
+        {
+          "rule": "@typescript-eslint/no-unused-vars",
+          "line": 6,
+          "severity": 1,
+          "message": "'http' is defined but never used."
+        }
+      ]
+    },
+    {
+      "file": "docs/g22/01-mi-consulta/lcp-seguimiento/herramientas/soporte-exportado.mjs",
+      "errors": 0,
+      "warnings": 1,
+      "messages": [
+        {
+          "rule": "@typescript-eslint/no-unused-vars",
+          "line": 6,
+          "severity": 1,
+          "message": "'http' is defined but never used."
+        }
+      ]
+    },
+    {
+      "file": "docs/g22/02-remeras/herramientas/soporte-f04.mjs",
+      "errors": 0,
+      "warnings": 1,
+      "messages": [
+        {
+          "rule": "@typescript-eslint/no-unused-vars",
+          "line": 6,
+          "severity": 1,
+          "message": "'http' is defined but never used."
+        }
+      ]
+    },
+    {
+      "file": "docs/g22/03-inicio/herramientas/capturar.mjs",
+      "errors": 0,
+      "warnings": 1,
+      "messages": [
+        {
+          "rule": "@typescript-eslint/no-unused-vars",
+          "line": 3,
+          "severity": 1,
+          "message": "'pause' is defined but never used."
+        }
+      ]
+    },
+    {
+      "file": "docs/g22/05-cierre/herramientas/soporte-exportado.mjs",
+      "errors": 0,
+      "warnings": 1,
+      "messages": [
+        {
+          "rule": "@typescript-eslint/no-unused-vars",
+          "line": 6,
+          "severity": 1,
+          "message": "'http' is defined but never used."
+        }
+      ]
+    },
+    {
+      "file": "docs/g22/05-cierre/herramientas/soporte-f04.mjs",
+      "errors": 0,
+      "warnings": 1,
+      "messages": [
+        {
+          "rule": "@typescript-eslint/no-unused-vars",
+          "line": 6,
+          "severity": 1,
+          "message": "'http' is defined but never used."
+        }
+      ]
+    }
+  ]
+}

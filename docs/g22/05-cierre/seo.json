@@ -1,0 +1,338 @@
+{
+  "contentPages": 49,
+  "sitemapUrls": 43,
+  "robotsExists": false,
+  "brokenLinks": [],
+  "badAnchors": [],
+  "missingAssets": [],
+  "duplicateTitles": [],
+  "duplicateDescriptions": [],
+  "pagesWithUniqueH1": 49,
+  "missingDescription": [],
+  "missingOg": [
+    "/mi-consulta",
+    "/trabajos-realizados/grafica-comercial",
+    "/trabajos-realizados/grafica-para-obras",
+    "/trabajos-realizados/indumentaria-personalizada",
+    "/trabajos-realizados/merchandising-personalizado",
+    "/trabajos-realizados/produccion-de-eventos"
+  ],
+  "canonicalMismatches": [],
+  "noindex": [
+    "/mi-consulta",
+    "/trabajos-realizados/grafica-comercial",
+    "/trabajos-realizados/grafica-para-obras",
+    "/trabajos-realizados/indumentaria-personalizada",
+    "/trabajos-realizados/merchandising-personalizado",
+    "/trabajos-realizados/produccion-de-eventos"
+  ],
+  "sitemapIncludesNoindex": [],
+  "staticReachable": 46,
+  "weaklyLinked": [
+    "/productos/ficha/bandas",
+    "/productos/ficha/egresados",
+    "/productos/indumentaria"
+  ],
+  "headingSkips": [
+    {
+      "route": "/productos/ficha/bandas",
+      "from": {
+        "level": 1,
+        "text": "Bandas"
+      },
+      "to": {
+        "level": 3,
+        "text": "Enlaces rápidos"
+      }
+    },
+    {
+      "route": "/trabajos-realizados",
+      "from": {
+        "level": 1,
+        "text": "Trabajos realizados"
+      },
+      "to": {
+        "level": 3,
+        "text": "Enlaces rápidos"
+      }
+    }
+  ],
+  "schema": [
+    {
+      "route": "/contacto",
+      "type": "BreadcrumbList",
+      "items": 2
+    },
+    {
+      "route": "/faq",
+      "type": "BreadcrumbList",
+      "items": 2
+    },
+    {
+      "route": "/mi-consulta",
+      "type": "BreadcrumbList",
+      "items": 2
+    },
+    {
+      "route": "/nosotros",
+      "type": "BreadcrumbList",
+      "items": 2
+    },
+    {
+      "route": "/productos/ficha/backlite",
+      "type": "BreadcrumbList",
+      "items": 5
+    },
+    {
+      "route": "/productos/ficha/bandas",
+      "type": "BreadcrumbList",
+      "items": 4
+    },
+    {
+      "route": "/productos/ficha/banderas-deportivas",
+      "type": "BreadcrumbList",
+      "items": 5
+    },
+    {
+      "route": "/productos/ficha/banderas",
+      "type": "BreadcrumbList",
+      "items": 5
+    },
+    {
+      "route": "/productos/ficha/banners",
+      "type": "BreadcrumbList",
+      "items": 5
+    },
+    {
+      "route": "/productos/ficha/botineros",
+      "type": "BreadcrumbList",
+      "items": 5
+    },
+    {
+      "route": "/productos/ficha/buzos-y-hoodies",
+      "type": "BreadcrumbList",
+      "items": 5
+    },
+    {
+      "route": "/productos/ficha/camperas",
+      "type": "BreadcrumbList",
+      "items": 5
+    },
+    {
+      "route": "/productos/ficha/conjuntos-deportivos",
+      "type": "BreadcrumbList",
+      "items": 5
+    },
+    {
+      "route": "/productos/ficha/deportiva",
+      "type": "BreadcrumbList",
+      "items": 4
+    },
+    {
+      "route": "/productos/ficha/egresados",
+      "type": "BreadcrumbList",
+      "items": 4
+    },
+    {
+      "route": "/productos/ficha/empresarial",
+      "type": "BreadcrumbList",
+      "items": 4
+    },
+    {
+      "route": "/productos/ficha/gorras",
+      "type": "BreadcrumbList",
+      "items": 5
+    },
+    {
+      "route": "/productos/ficha/llaveros",
+      "type": "BreadcrumbList",
+      "items": 5
+    },
+    {
+      "route": "/productos/ficha/lonas",
+      "type": "BreadcrumbList",
+      "items": 5
+    },
+    {
+      "route": "/productos/ficha/marquesinas",
+      "type": "BreadcrumbList",
+      "items": 5
+    },
+    {
+      "route": "/productos/ficha/microperforados",
+      "type": "BreadcrumbList",
+      "items": 5
+    },
+    {
+      "route": "/productos/ficha/mochilas",
+      "type": "BreadcrumbList",
+      "items": 5
+    },
+    {
+      "route": "/productos/ficha/neceseres",
+      "type": "BreadcrumbList",
+      "items": 5
+    },
+    {
+      "route": "/productos/ficha/personalizada",
+      "type": "BreadcrumbList",
+      "items": 4
+    },
+    {
+      "route": "/productos/ficha/ploteo-vehicular",
+      "type": "BreadcrumbList",
+      "items": 5
+    },
+    {
+      "route": "/productos/ficha/regalos-empresariales",
+      "type": "BreadcrumbList",
+      "items": 5
+    },
+    {
+      "route": "/productos/ficha/stands-y-carteleria",
+      "type": "BreadcrumbList",
+      "items": 5
+    },
+    {
+      "route": "/productos/ficha/tazas",
+      "type": "BreadcrumbList",
+      "items": 5
+    },
+    {
+      "route": "/productos/ficha/toallones",
+      "type": "BreadcrumbList",
+      "items": 5
+    },
+    {
+      "route": "/productos/ficha/vidrieras",
+      "type": "BreadcrumbList",
+      "items": 5
+    },
+    {
+      "route": "/productos/ficha/vinilos",
+      "type": "BreadcrumbList",
+      "items": 5
+    },
+    {
+      "route": "/productos/grafica",
+      "type": "BreadcrumbList",
+      "items": 3
+    },
+    {
+      "route": "/productos/indumentaria/remeras-personalizadas",
+      "type": "BreadcrumbList",
+      "items": 5
+    },
+    {
+      "route": "/productos/indumentaria",
+      "type": "BreadcrumbList",
+      "items": 3
+    },
+    {
+      "route": "/productos/merchandising",
+      "type": "BreadcrumbList",
+      "items": 3
+    },
+    {
+      "route": "/productos",
+      "type": "BreadcrumbList",
+      "items": 2
+    },
+    {
+      "route": "/soluciones/clubes-y-equipos",
+      "type": "BreadcrumbList",
+      "items": 3
+    },
+    {
+      "route": "/soluciones/comercios",
+      "type": "BreadcrumbList",
+      "items": 3
+    },
+    {
+      "route": "/soluciones/empresas",
+      "type": "BreadcrumbList",
+      "items": 3
+    },
+    {
+      "route": "/soluciones/eventos",
+      "type": "BreadcrumbList",
+      "items": 3
+    },
+    {
+      "route": "/soluciones/obras",
+      "type": "BreadcrumbList",
+      "items": 3
+    },
+    {
+      "route": "/soluciones",
+      "type": "BreadcrumbList",
+      "items": 2
+    },
+    {
+      "route": "/trabajos-realizados/grafica-comercial",
+      "type": "BreadcrumbList",
+      "items": 3
+    },
+    {
+      "route": "/trabajos-realizados/grafica-para-obras",
+      "type": "BreadcrumbList",
+      "items": 3
+    },
+    {
+      "route": "/trabajos-realizados/indumentaria-personalizada",
+      "type": "BreadcrumbList",
+      "items": 3
+    },
+    {
+      "route": "/trabajos-realizados/merchandising-personalizado",
+      "type": "BreadcrumbList",
+      "items": 3
+    },
+    {
+      "route": "/trabajos-realizados/produccion-de-eventos",
+      "type": "BreadcrumbList",
+      "items": 3
+    },
+    {
+      "route": "/trabajos-realizados",
+      "type": "BreadcrumbList",
+      "items": 2
+    }
+  ],
+  "markedPending": [
+    "/contacto",
+    "/faq",
+    "/nosotros",
+    "/productos/ficha/backlite",
+    "/productos/ficha/banderas-deportivas",
+    "/productos/ficha/banderas",
+    "/productos/ficha/banners",
+    "/productos/ficha/botineros",
+    "/productos/ficha/buzos-y-hoodies",
+    "/productos/ficha/camperas",
+    "/productos/ficha/conjuntos-deportivos",
+    "/productos/ficha/gorras",
+    "/productos/ficha/llaveros",
+    "/productos/ficha/marquesinas",
+    "/productos/ficha/microperforados",
+    "/productos/ficha/mochilas",
+    "/productos/ficha/neceseres",
+    "/productos/ficha/personalizada",
+    "/productos/ficha/ploteo-vehicular",
+    "/productos/ficha/regalos-empresariales",
+    "/productos/ficha/stands-y-carteleria",
+    "/productos/ficha/tazas",
+    "/productos/ficha/toallones",
+    "/productos/ficha/vidrieras",
+    "/productos/ficha/vinilos",
+    "/productos/indumentaria/remeras-personalizadas",
+    "/productos/indumentaria",
+    "/productos"
+  ],
+  "commercialContradictions": {
+    "faqReview": true,
+    "faqUploadDenied": true,
+    "contactReview": true,
+    "contactMetadata": "Prepará la información de tu proyecto para consultar a Las Chikas Design. Los canales de contacto todavía están pendientes de confirmación."
+  }
+}
